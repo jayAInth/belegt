@@ -1,0 +1,44 @@
+# Kustomization file for easy deployment management
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: workflow-automator
+
+# Common labels applied to all resources
+commonLabels:
+  app: workflow-automator
+  managed-by: kustomize
+
+# Resources to include in the deployment
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - secrets.yaml
+  - persistent-volumes.yaml
+  - postgres-deployment.yaml
+  - redis-deployment.yaml
+  - languagetool-deployment.yaml
+  - backend-deployment.yaml
+  - frontend-deployment.yaml
+  - celery-deployment.yaml
+  - ingress.yaml
+
+# Image customization - update these for your registry
+images:
+  - name: workflow-automator-backend
+    newName: your-registry/workflow-automator-backend
+    newTag: latest
+  - name: workflow-automator-frontend
+    newName: your-registry/workflow-automator-frontend
+    newTag: latest
+
+# Config generation (optional - for dynamic config)
+# configMapGenerator:
+#   - name: workflow-automator-config
+#     behavior: merge
+#     literals:
+#       - ENVIRONMENT=production
+
+# Patches for environment-specific changes
+# patches:
+#   - path: patches/production-replicas.yaml

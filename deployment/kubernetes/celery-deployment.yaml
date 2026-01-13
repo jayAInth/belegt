@@ -1,0 +1,156 @@
+# Celery Worker for background task processing
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: celery-worker
+  namespace: workflow-automator
+  labels:
+    app: workflow-automator
+    component: celery-worker
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: workflow-automator
+      component: celery-worker
+  template:
+    metadata:
+      labels:
+        app: workflow-automator
+        component: celery-worker
+    spec:
+      containers:
+        - name: celery-worker
+          image: workflow-automator-backend:latest
+          imagePullPolicy: Always
+          command:
+            - celery
+            - -A
+            - workers.celery_app
+            - worker
+            - --loglevel=info
+            - --concurrency=4
+          envFrom:
+            - configMapRef:
+                name: workflow-automator-config
+            - secretRef:
+                name: workflow-automator-secrets
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: workflow-automator-secrets
+                  key: DATABASE_URL
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: workflow-automator-secrets
+                  key: REDIS_URL
+            - name: CELERY_BROKER_URL
+              value: "redis://redis:6379/1"
+            - name: CELERY_RESULT_BACKEND
+              value: "redis://redis:6379/2"
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "2Gi"
+              cpu: "1000m"
+          volumeMounts:
+            - name: reports-storage
+              mountPath: /app/output/reports
+          livenessProbe:
+            exec:
+              command:
+                - celery
+                - -A
+                - workers.celery_app
+                - inspect
+                - ping
+                - -d
+                - celery@$HOSTNAME
+            initialDelaySeconds: 60
+            periodSeconds: 30
+            timeoutSeconds: 10
+            failureThreshold: 3
+      volumes:
+        - name: reports-storage
+          persistentVolumeClaim:
+            claimName: reports-pvc
+---
+# Celery Beat for scheduled tasks
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: celery-beat
+  namespace: workflow-automator
+  labels:
+    app: workflow-automator
+    component: celery-beat
+spec:
+  replicas: 1  # Only one beat scheduler should run
+  selector:
+    matchLabels:
+      app: workflow-automator
+      component: celery-beat
+  template:
+    metadata:
+      labels:
+        app: workflow-automator
+        component: celery-beat
+    spec:
+      containers:
+        - name: celery-beat
+          image: workflow-automator-backend:latest
+          imagePullPolicy: Always
+          command:
+            - celery
+            - -A
+            - workers.celery_app
+            - beat
+            - --loglevel=info
+          envFrom:
+            - configMapRef:
+                name: workflow-automator-config
+            - secretRef:
+                name: workflow-automator-secrets
+          env:
+            - name: CELERY_BROKER_URL
+              value: "redis://redis:6379/1"
+            - name: CELERY_RESULT_BACKEND
+              value: "redis://redis:6379/2"
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "200m"
+---
+# HorizontalPodAutoscaler for Celery workers
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: celery-worker-hpa
+  namespace: workflow-automator
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: celery-worker
+  minReplicas: 2
+  maxReplicas: 8
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 80

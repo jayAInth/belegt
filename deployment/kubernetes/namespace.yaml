@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: workflow-automator
+  labels:
+    app: workflow-automator
+    environment: production

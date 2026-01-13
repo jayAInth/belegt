@@ -1,0 +1,52 @@
+# Persistent Volume Claims for GDPR-compliant on-premise data storage
+---
+# PostgreSQL data storage
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: postgres-pvc
+  namespace: workflow-automator
+  labels:
+    app: workflow-automator
+    component: postgres
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 10Gi
+  storageClassName: standard  # Adjust based on your cluster
+---
+# Redis data storage
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: redis-pvc
+  namespace: workflow-automator
+  labels:
+    app: workflow-automator
+    component: redis
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 2Gi
+  storageClassName: standard
+---
+# Reports storage (PDF output)
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: reports-pvc
+  namespace: workflow-automator
+  labels:
+    app: workflow-automator
+    component: backend
+spec:
+  accessModes:
+    - ReadWriteMany  # Multiple backend pods may need access
+  resources:
+    requests:
+      storage: 20Gi
+  storageClassName: standard

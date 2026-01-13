@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: workflow-automator-config
+  namespace: workflow-automator
+data:
+  ENVIRONMENT: "production"
+  DEBUG: "false"
+  API_HOST: "0.0.0.0"
+  API_PORT: "8000"
+  GDPR_MODE: "true"
+  AUDIT_LOGGING: "true"
+  ANONYMIZE_LOGS: "true"
+  DATA_RETENTION_DAYS: "30"
+  LLM_PROVIDER: "deepseek"
+  USE_DUCKDUCKGO_FALLBACK: "true"
+  SPACY_MODEL: "de_core_news_lg"
+  LANGUAGETOOL_ENABLED: "true"
+  LANGUAGETOOL_URL: "http://languagetool:8081"
+  PDF_OUTPUT_DIR: "/app/output/reports"
+  MAX_ITERATIONS: "4"
+  MIN_ITERATIONS: "2"
+  QUALITY_THRESHOLD: "0.93"
+  COMPLETENESS_THRESHOLD: "0.95"
