@@ -89,7 +89,7 @@ async function post<T>(path: "start" | "step", body: unknown, signal: AbortSigna
   let lines: string[];
   try {
     const res = await fetch(`/api/run/${path}`, { method: "POST", signal, headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
-    lines = (await res.text()).trim().split("\n");
+    lines = (await res.text()).split("\n").filter((l) => l.trim()); // empty lines only keep the connection open
   } catch (e) {
     if (signal.aborted) throw e;
     throw new StepError("network");
