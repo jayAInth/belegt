@@ -126,8 +126,8 @@ uv run python evals/score.py --check     # saved results match summary and READM
 cd web && npm ci && npm run lint && npm run typecheck && npm test && npm run build
 ```
 
-The site in `web/` is a static export of the saved runs. For AWS Amplify, connect the
-repository and set the root directory to `web`. The settings are in `web/amplify.jsonc`.
+The site in `web/` is a static export of the saved runs. AWS Amplify
+builds it after each change on the main branch (`npm ci`, `npm run build`, output `out`).
 
 Set `OTEL_EXPORTER_OTLP_ENDPOINT` and install the `otel` extra to send traces that follow the
 OpenTelemetry GenAI conventions.
