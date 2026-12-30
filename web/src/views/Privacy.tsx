@@ -9,8 +9,8 @@ export function Privacy({ lang }: { lang: Lang }) {
       <h2>{t("Was gesendet wird", "What is sent")}</h2>
       <p>
         {t(
-          "Ihre Frage, die Links und eingefügte Texte gehen an unseren Server. Der Server öffnet die Links und schickt die Frage und Ausschnitte der Seiten an einen KI-Dienst: [Owner: AI provider]. Der Dienst erzeugt daraus den Bericht. Ihre IP-Adresse geben wir weder an ihn noch an die gelesenen Seiten weiter.",
-          "Your question, the links and pasted texts go to our server. The server opens the links and sends the question and parts of the pages to an AI service: [Owner: AI provider]. The service produces the report from them. We pass your IP address neither to it nor to the pages that are read.",
+          "Ihre Frage, die Links und eingefügte Texte gehen an unseren Server. Der Server öffnet die Links und schickt die Frage und Ausschnitte der Seiten an einen KI-Dienst: Groq (USA) oder, wenn dessen Gratis-Kontingent voll ist, OpenRouter (USA), das den Text an den Betreiber des Modells weitergibt. Der Dienst erzeugt daraus den Bericht. Ihre IP-Adresse geben wir weder an ihn noch an die gelesenen Seiten weiter.",
+          "Your question, the links and pasted texts go to our server. The server opens the links and sends the question and parts of the pages to an AI service: Groq (USA) or, when its free plan is full, OpenRouter (USA), which passes the text on to the company that runs the model. The service produces the report from them. We pass your IP address neither to it nor to the pages that are read.",
         )}
       </p>
       <p>{t("Geben Sie keine persönlichen oder vertraulichen Daten ein.", "Do not enter personal or confidential data.")}</p>
@@ -35,7 +35,7 @@ export function Privacy({ lang }: { lang: Lang }) {
         )}
       </p>
       <h2>{t("Kontakt", "Contact")}</h2>
-      <p>[Owner: contact details]</p>
+      <p>Jayanth Balaji Uppu, <a href="mailto:j.uppu@yahoo.com">j.uppu@yahoo.com</a></p>
     </DocPage>
   );
 }
