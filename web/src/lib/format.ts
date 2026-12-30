@@ -1,3 +1,4 @@
+import type { Lang } from "./lang";
 import type { Report, Run } from "./types";
 
 /** Link that makes browsers scroll to the quote on the source page. */
@@ -14,16 +15,16 @@ export function percent(part: number, whole: number): string {
   return whole === 0 ? "n/a" : `${Math.round((100 * part) / whole)}%`;
 }
 
-export function count(value: number): string {
-  return value.toLocaleString("en-US");
+export function count(value: number, lang: Lang): string {
+  return value.toLocaleString(lang === "de" ? "de-DE" : "en-US");
 }
 
-export function date(iso: string): string {
-  return new Date(iso).toLocaleDateString("en-GB", {
+export function date(iso: string, lang: Lang): string {
+  return new Date(iso).toLocaleDateString(lang === "de" ? "de-DE" : "en-GB", {
     day: "numeric",
     month: "long",
     year: "numeric",
-    timeZone: "UTC",
+    timeZone: "Europe/Berlin",
   });
 }
 

@@ -1,19 +1,60 @@
 # Belegt
 
-Agents research a German B2B market question on real web pages and write a German report in which
-every factual sentence carries a quote that was found on the page it links to.
+**Open the app: [belegt.amplify.app](https://belegt.amplify.app)**
 
-![A saved report with one citation open](docs/screenshot.png)
+A web app that turns a question about the German market and one to three public pages into a German
+report. Every fact shows the quote it rests on, and nothing can be downloaded before a person has
+released it.
+
+![Three panels: the source with the quoted passage marked, the report with numbered citations, the check of every sentence](docs/screens/desktop-result.png)
 
 *Belegt* is German for "backed by evidence".
 
-## Quick start
+## What the app does
+
+The app is a notebook with three panels: sources, report and checks.
+
+1. You add up to three links or copied text and ask a question, or take a prepared one.
+2. The server reads the pages and asks a language model for quotes. Code looks up each quote on its page.
+3. The model writes a draft from the confirmed quotes only. Code checks every sentence: a fact needs a
+   quote, and every number must be in it. What fails may be rewritten once, then it is removed and listed.
+4. A number in the text opens the source at the quoted words. The checks panel lists every sentence by result.
+   You take out what you do not want and release the report.
+5. You copy it, print it, save it as PDF, or download it as a web page or Markdown.
+
+A page that cannot be read is named with the reason, and you can paste its text. Pasted text is marked
+as not checked online. Your reports are kept in your browser only. The interface is German with an English
+switch; the reports are German.
+
+### Run the app
+
+You need Node 24.
+
+```bash
+git clone https://github.com/jayAInth/belegt.git belegt
+cd belegt/web
+npm ci
+npm run dev        # http://localhost:3000, saved reports work without any key
+```
+
+For new reports copy `web/.env.example` to `web/.env.local` and fill in any OpenAI-compatible endpoint
+that supports `response_format` with a JSON schema. A public site also needs `QUOTA_TABLE` (a DynamoDB
+table) and `LIVE_SECRET`. Without them it refuses new reports instead of running without a limit. The
+example file explains every setting.
+
+By default a visitor gets 10 reports a day and all visitors together 150.
+
+## The Python version
+
+The repository also holds a Python library and command line tool. It has the research graph with four
+model roles that the app was compared with, web search, PDFs, and runs that survive a crash. Prompts and
+rules are shared: both read `src/belegt/shared/`, and both are tested with the cases in `tests/shared/`.
+
+### Quick start
 
 You need Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/jayAInth/belegt.git belegt
-cd belegt
 uv sync
 uv run belegt demo
 ```
@@ -44,6 +85,21 @@ Interrupted, failed or over budget? `belegt resume RUN_ID` continues from the la
 
 ## How it works
 
+The web app takes the short path, in separate requests because the host stops a request after 60 seconds:
+
+```mermaid
+flowchart LR
+  read[read each page] --> extract([find quotes<br/>per page]) --> look[look up<br/>each quote] --> write([write]) --> check[check quotes<br/>and numbers]
+  check -- failed --> repair([rewrite once]) --> again[check again,<br/>remove the rest]
+  check --> person{{person<br/>decides}}
+  again --> person --> download
+```
+
+The browser carries the state between the requests. What the server must trust is signed, so nobody can
+swap the text of a page, bring their own quotes or use a step as a free writing service.
+
+The Python graph has more steps:
+
 ```mermaid
 flowchart LR
   plan([plan]) --> search --> open[open pages<br/>parallel]
@@ -68,6 +124,10 @@ Rounded steps call a model; the others are plain code.
 The reasons, and what was rejected, are in [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Measured results
+
+**These numbers belong to the Python version and another model than the saved web reports.** The web app
+has not been evaluated in this way. It splits one call into quotes, draft and one correction, so it is
+close to the best row below but not the same.
 
 Eight German market questions with two or three public pages each (Destatis, Bundesnetzagentur,
 Kraftfahrt-Bundesamt, BSI, ministries, IHK Köln). The graph and a single agent used the same stored
@@ -107,7 +167,21 @@ The graph's reviewer step was corrected after its first runs on six of the topic
 To recompute the tables from the saved reports: `uv run python evals/score.py`. To repeat the runs:
 `uv run --env-file .env python evals/run.py`, then `evals/judge.py` with a larger `LLM_MODEL`.
 
+### The web app so far
+
+Four saved runs with real pages, 2026-12-30, model `claude-sonnet-5-6`, one try each, in
+`web/src/examples/`. They found 46 quotes, all of them on the pages. No sentence failed
+the last check. This is a trial, not a measurement of quality. Repeat it against a
+running server with `BASE_URL=http://localhost:3000 npm run record`.
+
 ## Limits
+
+- The code check cannot see a sentence that misstates a real quote. During development the model once
+  wrote "is forecast" about a figure the page reports as fact. Giving it today's date fixed that case, not
+  the class. This is why a person must release the report.
+- The web app reads HTML and plain text only: no PDFs, no pages that need a login or a script. It waits up
+  to 60 seconds when a site asks for pauses. Pauses are kept within a run, not between two visitors.
+- Numbers are read in German notation. On English pages "37,500" would be read as 37.5.
 
 - A quote proves that a page says something, not that it is true.
 - Search is tested against the documented response format only, not against the live service.
@@ -123,11 +197,14 @@ To recompute the tables from the saved reports: `uv run python evals/score.py`. 
 ```bash
 uv run ruff check && uv run mypy && uv run pytest
 uv run python evals/score.py --check     # saved results match summary and README
-cd web && npm ci && npm run lint && npm run typecheck && npm test && npm run build
+
+cd web
+npm run lint && npm run typecheck && npm test && npm run build
+npx playwright install chromium && npm run test:e2e   # uses a stand-in for the AI service, no key
 ```
 
-The site in `web/` is a static export of the saved runs. AWS Amplify
-builds it after each change on the main branch (`npm ci`, `npm run build`, output `out`).
+The site is a Next.js app with route handlers. It needs a host that runs Node, for example AWS Amplify with
+server-side rendering (build output `.next`). `web/src/lib/live` holds the parts for limits, signing and model calls.
 
 Set `OTEL_EXPORTER_OTLP_ENDPOINT` and install the `otel` extra to send traces that follow the
 OpenTelemetry GenAI conventions.

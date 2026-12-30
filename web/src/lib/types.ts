@@ -12,6 +12,8 @@ export type Source = {
   title: string;
   publisher: string;
   fetched_at: string;
+  /** "pasted": the visitor supplied the text, so nothing was checked on the web. Missing in older saved runs. */
+  origin?: "web" | "pasted";
 };
 export type Report = {
   question: string;
@@ -21,7 +23,7 @@ export type Report = {
   sections: { heading: string; sentences: Sentence[] }[];
   sources: Source[];
   removed: Sentence[];
-  approval: { reviewer: string } | null;
+  approval: { reviewer: string; at?: string } | null;
 };
 export type RunEvent = {
   seq: number;
@@ -66,4 +68,14 @@ export type Summary = {
   run_dates: string[];
   topics: { topic: string; question: string; held_out: boolean; systems: Record<SystemId, Score> }[];
   totals: Record<"all" | "held_out", Record<SystemId, Score>>;
+};
+/** A saved run of the web app, written by `scripts/record-examples.ts`. */
+export type Example = {
+  id: string;
+  saved_at: string;
+  requests: number;
+  retries: number;
+  quotes: number;
+  rejected: number;
+  report: Report;
 };

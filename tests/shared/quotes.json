@@ -1,0 +1,70 @@
+{
+ "page": "Im Jahr 2026 nutzten 37 % der Unternehmen „künstliche Intelligenz“ – mehr als zuvor. Große Straßen brauchen 15 % mehr Geld.",
+ "cases": [
+  {
+   "why": "other quotation marks",
+   "quote": "nutzten 37 % der Unternehmen „künstliche Intelligenz“",
+   "found": "nutzten 37 % der Unternehmen „künstliche Intelligenz"
+  },
+  {
+   "why": "plain quotation marks and dash",
+   "quote": "nutzten 37 % der Unternehmen \"künstliche Intelligenz\" - mehr",
+   "found": "nutzten 37 % der Unternehmen „künstliche Intelligenz“ – mehr"
+  },
+  {
+   "why": "case and spaces",
+   "quote": "  NUTZTEN 37 %  der\nUnternehmen ",
+   "found": "nutzten 37 % der Unternehmen"
+  },
+  {
+   "why": "decomposed umlaut",
+   "quote": "nutzten 37 % der Unternehmen „künstliche",
+   "found": "nutzten 37 % der Unternehmen „künstliche"
+  },
+  {
+   "why": "soft hyphen",
+   "quote": "der Unter­nehmen künstliche",
+   "found": null
+  },
+  {
+   "why": "sharp s and ss",
+   "quote": "GROSSE STRASSEN brauchen 15 %",
+   "found": "Große Straßen brauchen 15 %"
+  },
+  {
+   "why": "changed number",
+   "quote": "nutzten 38 % der Unternehmen künstliche Intelligenz",
+   "found": null
+  },
+  {
+   "why": "shortened",
+   "quote": "nutzten 37 % [...] mehr als zuvor.",
+   "found": null
+  },
+  {
+   "why": "starts inside a number",
+   "quote": "7 % der Unternehmen „künstliche",
+   "found": null
+  },
+  {
+   "why": "starts inside another number",
+   "quote": "5 % mehr Geld. Mehr davon",
+   "found": null
+  },
+  {
+   "why": "too short",
+   "quote": "37 % der",
+   "found": null
+  },
+  {
+   "why": "empty",
+   "quote": "",
+   "found": null
+  },
+  {
+   "why": "changed word",
+   "quote": "nutzten 37 % aller Unternehmen",
+   "found": null
+  }
+ ]
+}

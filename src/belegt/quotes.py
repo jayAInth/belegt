@@ -1,21 +1,18 @@
-"""Checks that need no model: is the quote on the page, are the numbers in the quote?"""
+"""Checks that need no model: is the quote on the page, are the numbers in the quote?
+
+`web/src/lib/report/quotes.ts` does the same for the web app. `tests/shared` tests both.
+"""
 
 import re
 import unicodedata
 
 from .models import Sentence
+from .shared import load
 
-MIN_QUOTE_CHARS = 20
-MAX_QUOTE_CHARS = 400
-
-_FOLD = str.maketrans(
-    {
-        "„": '"', "“": '"', "”": '"', "«": '"', "»": '"', "‟": '"',
-        "‚": "'", "‘": "'", "’": "'", "´": "'", "`": "'",
-        "–": "-", "—": "-", "‐": "-", "‑": "-", "−": "-",
-        "\u00ad": None, "\u200b": None, "\ufeff": None,
-    }
-)  # fmt: skip
+_RULES = load("rules")
+MIN_QUOTE_CHARS: int = _RULES["min_quote_chars"]
+MAX_QUOTE_CHARS: int = _RULES["max_quote_chars"]
+_FOLD = str.maketrans(_RULES["fold"])
 
 
 def _normalise(text: str) -> tuple[str, list[int]]:
@@ -67,19 +64,13 @@ def surroundings(quote: str, page: str, before: int = 700, after: int = 300) -> 
     return flat[max(0, start - before) : start + len(quote) + after]
 
 
-_WORDS = {
-    "zwei": "2", "drei": "3", "vier": "4", "fünf": "5", "sechs": "6", "sieben": "7",
-    "acht": "8", "neun": "9", "zehn": "10", "elf": "11", "zwölf": "12",
-}  # fmt: skip
+_WORDS: dict[str, str] = _RULES["number_words"]
 _NUMBER = re.compile(
     r"(?<![A-Za-zÄÖÜäöüß\d])(?<![A-Za-z]-)"  # not in CO2 or NIS-2
     r"(?:\d{1,3}(?:[. ]\d{3})+(?:,\d+)?(?!\d)"  # 1.234.567 or 58 900
     r"|\d+(?:[.,]\d+)?)"
 )
-_MONTHS = {
-    "januar": 1, "februar": 2, "märz": 3, "april": 4, "mai": 5, "juni": 6, "juli": 7,
-    "august": 8, "september": 9, "oktober": 10, "november": 11, "dezember": 12,
-}  # fmt: skip
+_MONTHS: dict[str, int] = _RULES["months"]
 _NAMED_DATE = re.compile(r"(\d{1,2})\. ?(" + "|".join(_MONTHS) + r")\b", re.IGNORECASE)
 _NUMERIC_DATE = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.(?=(?:19|20)\d\d\b)")
 _YEAR = re.compile(r"(19|20)\d\d")

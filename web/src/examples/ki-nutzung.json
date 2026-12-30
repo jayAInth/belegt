@@ -1,0 +1,209 @@
+{
+ "id": "ki-nutzung",
+ "saved_at": "2026-12-30T20:20:40.408Z",
+ "requests": 5,
+ "retries": 0,
+ "quotes": 5,
+ "rejected": 0,
+ "report": {
+  "question": "Wie verbreitet ist künstliche Intelligenz in deutschen Unternehmen, und wofür wird sie genutzt?",
+  "title": "Künstliche Intelligenz in deutschen Unternehmen 2026: Verbreitung und Einsatzzwecke",
+  "model": "claude-sonnet-5-6",
+  "created_at": "2026-12-30T20:20:40.408Z",
+  "sections": [
+   {
+    "heading": "Kurzantwort",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "2026 nutzen 37 % der Unternehmen in Deutschland mit mindestens 10 Beschäftigten Technologien der künstlichen Intelligenz (KI).",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Mehr als jedes dritte Unternehmen (37 %) in Deutschland mit mindestens 10 Beschäftigten nutzt im Jahr 2026 Technologien der künstlichen Intelligenz (KI).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Unternehmen, die KI einsetzen, nutzen die Technologien vorrangig für Marketing oder Vertrieb (35 %), für die Organisation von Verwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %).",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Diese Technologien werden vorrangig für Marketing oder Vertrieb (35 %), zur Organisation von Unternehmensverwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %) genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Verbreitung und Unternehmensgröße",
+    "sentences": [
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Innerhalb eines Jahres ist die KI-Nutzung um 11 Prozentpunkte gestiegen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "ist damit innerhalb eines Jahres die Nutzung von KI um 11 Prozentpunkte gestiegen. 2025 nutzte etwa jedes vierte Unternehmen (26 %) KI.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "2025 nutzte etwa jedes vierte Unternehmen (26 %) KI.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "ist damit innerhalb eines Jahres die Nutzung von KI um 11 Prozentpunkte gestiegen. 2025 nutzte etwa jedes vierte Unternehmen (26 %) KI.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Von den Großunternehmen nutzen 73 % KI.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "So nutzen 73 % der Großunternehmen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Bei den mittleren Unternehmen mit 50 bis 249 Beschäftigten sind es 49 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "So nutzen 73 % der Großunternehmen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Unter den kleinen Unternehmen mit 10 bis 49 Beschäftigten setzen 33 % KI ein.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "So nutzen 73 % der Großunternehmen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Eingesetzte Technologien",
+    "sentences": [
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Unter den KI-nutzenden Unternehmen setzen 59 % Technologien zur Erzeugung von Bildern, Videos, Ton und Audio ein.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Technologien zur Analyse von Schriftsprache verwenden 54 % dieser Unternehmen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Spracherkennung nutzen 45 % der Unternehmen, die KI einsetzen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Einordnung für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Anbieter sollten in der B2B-Ansprache nach Unternehmensgröße unterscheiden, da Vorerfahrung mit KI bei Großunternehmen eher vorauszusetzen ist als bei kleinen Unternehmen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "So nutzen 73 % der Großunternehmen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Weil Marketing und Vertrieb zu den vorrangigen Einsatzfeldern zählen, dürfte es sich für Verantwortliche in diesen Bereichen lohnen, den eigenen KI-Einsatz mit dem Markt abzugleichen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Diese Technologien werden vorrangig für Marketing oder Vertrieb (35 %), zur Organisation von Unternehmensverwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %) genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+    "title": "Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T20:20:25.835Z",
+    "origin": "web"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ }
+}

@@ -4,6 +4,7 @@
     "lib": [
       "dom",
       "dom.iterable",
+      "dom.asynciterable",
       "esnext"
     ],
     "strict": true,
@@ -25,9 +26,13 @@
     "paths": {
       "@/*": [
         "./src/*"
+      ],
+      "@shared/*": [
+        "../src/belegt/shared/*"
       ]
     },
-    "allowJs": true
+    "allowJs": true,
+    "allowImportingTsExtensions": true
   },
   "include": [
     "next-env.d.ts",
@@ -37,7 +42,6 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules",
-    "out"
+    "node_modules"
   ]
 }

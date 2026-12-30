@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { count } from "@/lib/format";
+import { type Lang, words } from "@/lib/lang";
+import { problemText } from "@/lib/desk/messages";
 import type { RunEvent } from "@/lib/types";
 
 type Step = RunEvent & { calls: number; tokens: number };
@@ -28,7 +30,9 @@ function toSteps(events: RunEvent[]): Step[] {
   return steps;
 }
 
-export function Timeline({ events }: { events: RunEvent[] }) {
+/** The log of a saved run, step by step. Its entries were written in English. */
+export function Timeline({ lang, events }: { lang: Lang; events: RunEvent[] }) {
+  const t = words(lang);
   const steps = toSteps(events);
   const [shown, setShown] = useState(steps.length);
   const [playing, setPlaying] = useState(false);
@@ -52,16 +56,16 @@ export function Timeline({ events }: { events: RunEvent[] }) {
     <div className="timeline">
       <div className="controls">
         <button type="button" onClick={toggle}>
-          {playing ? "Pause" : "Replay"}
+          {playing ? "Pause" : t("Abspielen", "Replay")}
         </button>
         <label>
-          <span className="visually-hidden">Step</span>
+          <span className="visually-hidden">{t("Schritt", "Step")}</span>
           <input
             type="range"
             min={1}
             max={steps.length}
             value={shown}
-            aria-valuetext={`Step ${shown} of ${steps.length}`}
+            aria-valuetext={t(`Schritt ${shown} von ${steps.length}`, `Step ${shown} of ${steps.length}`)}
             onChange={(e) => {
               setPlaying(false);
               setShown(Number(e.target.value));
@@ -69,7 +73,7 @@ export function Timeline({ events }: { events: RunEvent[] }) {
           />
         </label>
         <output>
-          Step {shown}/{steps.length}, {count(used)} tokens
+          {t("Schritt", "Step")} {shown}/{steps.length}, {count(used, lang)} Tokens
         </output>
       </div>
       <ol>
@@ -79,9 +83,9 @@ export function Timeline({ events }: { events: RunEvent[] }) {
           const subQuestion = s.data.sub_question as string | undefined;
           return (
             <li key={s.seq} data-shown={i < shown} data-current={i === shown - 1 || undefined}>
-              <span className="agent">{s.agent}</span>
+              <span className="agent" lang="en">{s.agent}</span>
               <div>
-                <p>{s.summary}</p>
+                <p lang="en">{s.summary}</p>
                 {subQuestion && (
                   <p className="small" lang="de">
                     {subQuestion}
@@ -96,19 +100,19 @@ export function Timeline({ events }: { events: RunEvent[] }) {
                 )}
                 {failed.length > 0 && (
                   <details>
-                    <summary>Show what failed</summary>
-                    <ul className="failed" lang="de">
+                    <summary>{t("Zeigen, was durchfiel", "Show what failed")}</summary>
+                    <ul className="removed">
                       {failed.map((f) => (
                         <li key={f.text}>
-                          <q>{f.text}</q>
-                          <span>{f.problems.join("; ")}</span>
+                          <q lang="de">{f.text}</q>
+                          <span>{f.problems.map((p) => problemText(lang, p)).join(" ")}</span>
                         </li>
                       ))}
                     </ul>
                   </details>
                 )}
               </div>
-              <span className="tokens">{s.tokens > 0 ? count(s.tokens) : ""}</span>
+              <span className="tokens">{s.tokens > 0 ? count(s.tokens, lang) : ""}</span>
             </li>
           );
         })}

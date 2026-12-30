@@ -37,12 +37,14 @@ from .passages import select
 from .quotes import check_sentence, find_quote, surroundings
 from .search import SearchError, SearchProvider
 from .session import Session
+from .shared import load
 from .store import now
 
 MAX_SUB_QUESTIONS = 4
-EXTRACT_CHARS = 14_000
-MIN_VERIFIED_FACTS = 3
-MAX_REVISIONS = 1
+_RULES = load("rules")
+EXTRACT_CHARS: int = _RULES["extract_chars"]
+MIN_VERIFIED_FACTS: int = _RULES["min_verified_facts"]
+MAX_REVISIONS: int = _RULES["max_revisions"]
 
 
 class Evidence(TypedDict):

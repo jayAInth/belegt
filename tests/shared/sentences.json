@@ -1,0 +1,48 @@
+[
+ {
+  "why": "good fact",
+  "kind": "fact",
+  "text": "Es waren 37 %.",
+  "quotes": [
+   "nutzten 37 % der Unternehmen"
+  ],
+  "problems": []
+ },
+ {
+  "why": "invented growth",
+  "kind": "fact",
+  "text": "Die Branche wächst mit 15 % jährlich.",
+  "quotes": [
+   "Die Branche wächst mit 15 %"
+  ],
+  "problems": [
+   "quote not found on S1",
+   "number 15 is not in the cited quote"
+  ]
+ },
+ {
+  "why": "no citation",
+  "kind": "fact",
+  "text": "Der Markt wächst.",
+  "quotes": [],
+  "problems": [
+   "no citation"
+  ]
+ },
+ {
+  "why": "number in an assessment",
+  "kind": "assessment",
+  "text": "Das dürfte 40 % mehr Umsatz bringen.",
+  "quotes": [],
+  "problems": [
+   "assessment contains a number"
+  ]
+ },
+ {
+  "why": "year in an assessment",
+  "kind": "assessment",
+  "text": "Ab 2027 lohnt sich das.",
+  "quotes": [],
+  "problems": []
+ }
+]

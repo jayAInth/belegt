@@ -1,0 +1,232 @@
+{
+ "id": "glasfaser",
+ "saved_at": "2026-12-30T20:18:48.979Z",
+ "requests": 6,
+ "retries": 0,
+ "quotes": 16,
+ "rejected": 0,
+ "report": {
+  "question": "Wie weit ist der Glasfaserausbau in Deutschland, und was bremst ihn?",
+  "title": "Glasfaserausbau in Deutschland: Stand und Bremsfaktoren",
+  "model": "claude-sonnet-5-6",
+  "created_at": "2026-12-30T20:18:48.979Z",
+  "sections": [
+   {
+    "heading": "Kurzantwort und Stand",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Ende Juni 2026 hatten 52,1 % der Haushalte in Deutschland Zugang zu einem Glasfaseranschluss.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Ende Juni 2026 hatten 52,1 % der Haushalte Zugang zu einem Glasfaseranschluss.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Gebremst wird vor allem auf der Nachfrageseite die Buchung: Haushalte, die Glasfaser nutzen könnten, entscheiden sich oftmals gegen einen Anschluss, was zum Teil an fehlenden Informationen liegt.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Oftmals entscheiden sie sich jedoch dagegen, einen Anschluss zu buchen; das liegt zum Teil an fehlenden Informationen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Als Beispiele für Maßnahmen gegen bestehende Hindernisse nennt das BMDS schlankere Planungs- und Genehmigungsverfahren, mehr Informationen zu den Vorteilen von Glasfaser und den Ausbau bis in jedes Gebäude und jede Wohnung.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Beispiele dafür sind: Planungs- und Genehmigungsverfahren verschlanken, mehr Informationen zu den Vorteilen von Glasfaser vermitteln und den Ausbau bis in jedes Gebäude und jede Wohnung vorantreiben",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Das BMDS hält es zudem für ganz wichtig, mehr Transparenz darüber zu schaffen, wie Kupfer- auf Glasfasernetze umgestellt werden können.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Ganz wichtig ist es zudem, mehr Transparenz zu schaffen, wenn es um die Frage geht, wie Kupfer- auf Glasfasernetze umgestellt werden können.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Ausbaulücken und Anbieterstruktur",
+    "sentences": [
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Bis Mitte 2024 war die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt worden.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Laut einem Bericht zum Ausbaustand bis Mitte 2024 lag der Großteil der Haushalte ohne Glasfaserversorgung in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Demselben Berichtsstand zufolge blieben Unternehmen der Kategorie „Incumbent“ am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschlossen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss verfügten.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorie „Incumbent“ bleiben am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Der Bericht sieht zudem eine hohe Fragmentierung des deutschen Festnetzmarkts: 196 Unternehmen versorgten jeweils weniger als 10.000 Haushalte und leisteten zusammen etwas mehr als 3 % der Glasfaserversorgung.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Demgegenüber versorgen knapp zwei Drittel der Unternehmen (196) jeweils weniger als 10.000 Haushalte und leisten zusammen etwas mehr als 3 % der Glasfaserversorgung. Das macht hohe Fragmentierung auf dem deutschen Festnetzmarkt deutlich.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Förderung und Regulierung",
+    "sentences": [
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Die Gigabitförderung soll seit 2015 auch in Regionen ohne privatwirtschaftlichen Ausbau leistungsfähiges Internet bereitstellen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unsere Gigabitförderung treibt seit 2015 den flächendeckenden Ausbau von Gigabitnetzen in ganz Deutschland voran. Ziel ist es, auch in Regionen ohne privatwirtschaftlichen Ausbau leistungsfähiges Internet bereitzustellen",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Das BMDS hat eine Weiterentwicklung des nationalen Telekommunikationsrechtsrahmens im Bereich der Inhouse-Infrastruktur bereits angestoßen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Sie bilden unter anderem eine Grundlage für die Weiterentwicklung des nationalen Telekommunikationsrechtsrahmens im Bereich der Inhouse-Infrastruktur, die das BMDS bereits angestoßen hat.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Einordnung für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Anbieter sollten Glasfaser nach unserer Einschätzung nicht allein über die Verfügbarkeit vermarkten, sondern mit verständlicher Aufklärung über Nutzen und Buchung die Nachfrage gezielt ansprechen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Oftmals entscheiden sie sich jedoch dagegen, einen Anschluss zu buchen; das liegt zum Teil an fehlenden Informationen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Beispiele dafür sind: Planungs- und Genehmigungsverfahren verschlanken, mehr Informationen zu den Vorteilen von Glasfaser vermitteln und den Ausbau bis in jedes Gebäude und jede Wohnung vorantreiben",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Für die Vertriebsplanung dürfte sich ein Blick auf städtische und halbstädtische Gemeinden lohnen, wobei bestehende Kabelanschlüsse als Wettbewerbsfaktor zu prüfen wären.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorie „Incumbent“ bleiben am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser",
+    "title": "Glasfaser",
+    "publisher": "bmds.bund.de",
+    "fetched_at": "2026-12-30T20:18:19.290Z",
+    "origin": "web"
+   },
+   {
+    "id": "S2",
+    "url": "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland",
+    "title": "Neuer Bericht zum Stand des Glasfaserausbaus in Deutschland",
+    "publisher": "bmds.bund.de",
+    "fetched_at": "2026-12-30T20:18:19.561Z",
+    "origin": "web"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ }
+}

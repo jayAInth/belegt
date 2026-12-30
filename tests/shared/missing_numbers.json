@@ -1,0 +1,73 @@
+[
+ {
+  "why": "year from the page",
+  "sentence": "2026 waren es 37 %.",
+  "quotes": [
+   "Anteil lag bei 37 %"
+  ],
+  "page": "Bericht 2026. Der Anteil lag bei 37 %. An anderer Stelle stehen 15 %.",
+  "missing": []
+ },
+ {
+  "why": "on the page but not in the quote",
+  "sentence": "Es waren 15 %.",
+  "quotes": [
+   "Anteil lag bei 37 %"
+  ],
+  "page": "Bericht 2026. Der Anteil lag bei 37 %. An anderer Stelle stehen 15 %.",
+  "missing": [
+   "15"
+  ]
+ },
+ {
+  "why": "year not on the page",
+  "sentence": "2024 waren es 37 %.",
+  "quotes": [
+   "Anteil lag bei 37 %"
+  ],
+  "page": "Bericht 2026. Der Anteil lag bei 37 %. An anderer Stelle stehen 15 %.",
+  "missing": [
+   "2024"
+  ]
+ },
+ {
+  "why": "number word",
+  "sentence": "Nach 3 Monaten",
+  "quotes": [
+   "innerhalb von drei Monaten"
+  ],
+  "page": "",
+  "missing": []
+ },
+ {
+  "why": "number word with umlaut",
+  "sentence": "Nach 5 oder 12 Tagen",
+  "quotes": [
+   "nach fünf oder zwölf Tagen"
+  ],
+  "page": "",
+  "missing": []
+ },
+ {
+  "why": "number word inside another word",
+  "sentence": "Es sind 3 Betriebe.",
+  "quotes": [
+   "Es sind dreißig Betriebe."
+  ],
+  "page": "",
+  "missing": [
+   "3"
+  ]
+ },
+ {
+  "why": "rounded",
+  "sentence": "Rund 38 %",
+  "quotes": [
+   "Es waren 37,6 %"
+  ],
+  "page": "",
+  "missing": [
+   "38"
+  ]
+ }
+]

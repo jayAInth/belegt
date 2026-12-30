@@ -1,0 +1,51 @@
+[
+ {
+  "text": "58 900 Gebäude, 1.234,5 GW und 73,60 %",
+  "numbers": [
+   "1234.5",
+   "58900",
+   "73.6"
+  ]
+ },
+ {
+  "text": "CO2 und NIS-2 nach § 14a",
+  "numbers": [
+   "14"
+  ]
+ },
+ {
+  "text": "am 31. Oktober 2026",
+  "numbers": [
+   "10",
+   "2026",
+   "31"
+  ]
+ },
+ {
+  "text": "am 31.10.2026",
+  "numbers": [
+   "10",
+   "2026",
+   "31"
+  ]
+ },
+ {
+  "text": "am 3. März 2025 und im 2. Quartal",
+  "numbers": [
+   "2",
+   "2025",
+   "3"
+  ]
+ },
+ {
+  "text": "0,5 % und 05 Tage",
+  "numbers": [
+   ".5",
+   "5"
+  ]
+ },
+ {
+  "text": "keine Zahl",
+  "numbers": []
+ }
+]
