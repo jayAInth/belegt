@@ -1,0 +1,59 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "949189c8b4513a79210153ebaed9870624e4eb2bcb6ba2787da8c50a4121fe80",
+ "usage": {
+  "input_tokens": 22928,
+  "output_tokens": 1428
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "52,2 % (privat) gegenüber 28,3 % (gewerblich) BEV-Anteil im November 2026 belegt den Vergleich."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Der Wert von 52,2 % für private Pkw-Neuzulassungen steht wörtlich im Ausschnitt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Der BEV-Anteil von 28,3 % bei gewerblichen Haltern im November 2026 steht wörtlich im Ausschnitt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Plug-in-Hybrid-Anteile von 14,8 % (gewerblich) und 8,0 % (privat) sind belegt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung nennt 261.709 neu zugelassene Pkw im November 2026."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung nennt das Plus von 23,5 % bei privaten Neuzulassungen im Zusammenhang aller Pkw."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Der Rückgang der gewerblichen Neuzulassungen um 5,6 % bezieht sich laut Ausschnitt auf Pkw insgesamt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "99.389 BEV-Neuzulassungen und ein Plus von 78,3 % stehen wörtlich im Ausschnitt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die erkennbare Empfehlung folgt aus den deutlich verschiedenen Anteilen (52,2 % gegenüber 28,3 %) ohne neue Tatsachen."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die erkennbare Empfehlung stützt sich auf den belegten höheren Plug-in-Hybrid-Anteil bei gewerblichen Haltern (14,8 % gegenüber 8,0 %)."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die erkennbare Empfehlung knüpft an den belegten Rückgang der gewerblichen Neuzulassungen um 5,6 % an und schiebt keine unbelegte Tatsache unter."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Der zitierte Ausschnitt nennt für die Haltergruppen nur Anteile, und die Empfehlung, absolute Zahlen zu beschaffen, folgt daraus."
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "5e7ad7417ef012752cb09558785f35197624cdca6a7a009bd34ea59591447d1c",
+ "usage": {
+  "input_tokens": 24396,
+  "output_tokens": 1363
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Anteil, Jahr, Land und Größengrenze stehen so in der Pressemitteilung."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Der Anstieg um 11 Prozentpunkte und der Vorjahreswert von 26 % sind direkt belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Alle Anteile und Größenklassen stimmen mit der Quelle überein."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Zuwächse je Größenklasse stehen wörtlich in der Quelle."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und beruht auf belegten Fakten (Zuwachs in allen Klassen, kleine Unternehmen mit 33 % am niedrigsten)."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Technologien und Anteile entsprechen der Quelle."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Einsatzfelder und Anteile sind wörtlich belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Marketing oder Vertrieb ist mit 35 % das am häufigsten genannte Feld, und die Empfehlung ist als Folgerung erkennbar."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die 18 % mit dieser Bezugsgruppe stehen in der Pressemitteilung."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Bezugsgruppe und die drei höchsten Anteile sind durch Pressemitteilung und Tabelle belegt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die weiteren Gründe und ihre Anteile stimmen mit der Quelle überein."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Tabelle bestätigt 18 % \"Nicht sinnvoll\" bezogen auf die Unternehmen, die den Einsatz erwogen haben, aber nicht nutzen."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die drei genannten Hürden sind die am häufigsten genannten Gründe, und die Empfehlung ist als Folgerung erkennbar."
+  }
+ }
+}

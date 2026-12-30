@@ -1,0 +1,690 @@
+{
+ "system": "graph",
+ "topic": "solar",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 71888,
+  "output_tokens": 41969,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "df27ae4341e1",
+  "question": "Wie entwickeln sich Solarstrom und Solarzubau in Deutschland 2026, und welche Regeln gelten für Unternehmen mit eigenen Solaranlagen?",
+  "title": "Solarstrom in Deutschland 2026: starkes Wachstum bei der Erzeugung und klare Regeln für Eigenanlagen",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:31+00:00",
+  "sections": [
+   {
+    "heading": "Entwicklung der Solarstromerzeugung",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Die Stromerzeugung aus Photovoltaik stieg gegenüber dem Vorjahresquartal um 19,9 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Auch die Stromerzeugung aus Photovoltaik legte zu: Gegenüber dem Vorjahresquartal stieg sie um 19,9 % und war mit einem Anteil von 26,4 % der zweitwichtigste Energieträger",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Mit einem Anteil von 26,4 % war Solarstrom der zweitwichtigste Energieträger nach Windkraft, die mit 28,3 % vorn lag.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Auch die Stromerzeugung aus Photovoltaik legte zu: Gegenüber dem Vorjahresquartal stieg sie um 19,9 % und war mit einem Anteil von 26,4 % der zweitwichtigste Energieträger",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Damit blieb Windkraft mit einem Anteil von 28,3 % wichtigster Energieträger in der inländischen Stromerzeugung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Photovoltaik war mit einem Anteil von 26,4 % der zweitwichtigste Energieträger.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Auch die Stromerzeugung aus Photovoltaik legte zu: Gegenüber dem Vorjahresquartal stieg sie um 19,9 % und war mit einem Anteil von 26,4 % der zweitwichtigste Energieträger",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Photovoltaik erreichte einen neuen Höchstwert für ein 3. Quartal; Destatis führt dies auf den kontinuierlichen Ausbau der Anlagen und günstige Wetterbedingungen zurück.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "was neben dem kontinuierlichen Ausbau der Anlagen auch auf günstige Wetterbedingungen zurückzuführen ist.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Beide Technologien erreichten damit neue Höchstwerte für ein 3.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Erneuerbare Energien insgesamt stiegen im selben Quartal um 12,2 % und erreichten 65,4 % des inländisch produzierten Stroms.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Die Stromerzeugung aus erneuerbaren Energien stieg dabei um 12,2 % und erreichte mit einem Anteil von 65,4 % des inländisch produzierten Stroms",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Die Angaben sind vorläufige Ergebnisse des Statistischen Bundesamts und beziehen sich nur auf das 3. Quartal 2026, nicht auf das ganze Jahr.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Wie das Statistische Bundesamt (Destatis) nach vorläufigen Ergebnissen mitteilt",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Beide Technologien erreichten damit neue Höchstwerte für ein 3.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Solarzubau und Ausbaupfad",
+    "sentences": [
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Die Bundesnetzagentur schätzt den Zubau für November 2026 auf insgesamt 1.412,5 MW, davon 1.226,5 MW registrierte Leistung und 186 MW für noch nicht gemeldete Inbetriebnahmen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Damit ergibt sich der Gesamtwert von 1.226,5 MW + 186 MW = 1.412,5 MW.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Für November 2026 schätzt die Bundesnetzagentur den Zubau der solaren Strahlungsenergie auf insgesamt 1.412,5 MW.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Damit ergibt sich der Gesamtwert von 1.226,5 MW + 186 MW = 1.412,5 MW.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Abb. 1: Monatlicher Nettozubau Solare Strahlungsenergie",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Die Bundesnetzagentur stellt den monatlichen Nettozubau der Solarenergie von November 2025 bis November 2026 einem Ausbaupfad gegenüber.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Abb. 1: Monatlicher Nettozubau Solare Strahlungsenergie",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Die Ausbauziele für die Solarenergie stammen laut Fußnote aus dem EEG bzw. dem WindSeeG.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "*: Die Ausbauziele wurden dem EEG bzw. WindSeeG entnommen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Für Anbieter spricht die anhaltende Dynamik bei Erzeugung und Zubau dafür, Angebote für Unternehmen mit eigenen Anlagen gezielt zu schärfen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Auch die Stromerzeugung aus Photovoltaik legte zu: Gegenüber dem Vorjahresquartal stieg sie um 19,9 % und war mit einem Anteil von 26,4 % der zweitwichtigste Energieträger",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "was neben dem kontinuierlichen Ausbau der Anlagen auch auf günstige Wetterbedingungen zurückzuführen ist.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Abb. 1: Monatlicher Nettozubau Solare Strahlungsenergie",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Regeln für Unternehmen mit eigenen Solaranlagen",
+    "sentences": [
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Jede EE-Anlage, also auch eine Solaranlage, muss innerhalb eines Monats nach Inbetriebnahme im Marktstammdatenregister registriert werden.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Jede EE-Anlage muss innerhalb eines Monats nach ihrer Inbetriebnahme im Marktstammdatenregister (MaStR) registriert werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Ein Verstoß allein gegen die Registrierungspflicht im Marktstammdatenregister führt noch nicht zu einer Sanktionszahlung; die bis Ende 2022 geltende Vorgängerregelung (§ 52 EEG 2021) war insoweit strenger.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Im Unterschied zu der bis Ende 2022 geltenden – insoweit strengeren – Vorgängerregelung (§ 52 EEG 2021) führt ein Verstoß allein gegen die Registrierungspflicht im Marktstammdatenregister noch nicht zu einer Sanktionszahlung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A14",
+      "kind": "fact",
+      "text": "Der Betreiber kann den erzeugten EE-Strom zur Eigenversorgung (bzw. zur direkten Belieferung anderer Verbraucher) innerhalb der Kundenanlage mit Überschusseinspeisung in das Netz nutzen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "zur Eigenversorgung (bzw. zur direkten Belieferung anderer Verbraucher) innerhalb der Kundenanlage mit Überschusseinspeisung in das Netz",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A15",
+      "kind": "fact",
+      "text": "Bei EE-Anlagen bis 100 kW Leistung kann der Betreiber die Marktprämie in Anspruch nehmen und seine Stromeinspeisung an einen Direktvermarkter verkaufen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Bei EE-Anlagen bis 100 kW Leistung kann der Betreiber entweder den ins Netz eingespeisten EE-Strom",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "die Marktprämie in Anspruch und verkauft seine Stromeinspeisung an einen Direktvermarkter, kümmert sich dieser um die Abnahme, Bilanzierung und Vermarktung des eingespeisten EE-Stroms.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A16",
+      "kind": "fact",
+      "text": "Bei Überschusseinspeisung gilt jeweils der gewöhnliche Fördersatz; bei Volleinspeisung kann ein erhöhter Fördersatz in Anspruch genommen werden.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Für den Fall einer Überschusseinspeisung gilt jeweils der gewöhnliche Fördersatz. Bei einer Volleinspeisung kann ein erhöhter Fördersatz in Anspruch genommen werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A17",
+      "kind": "fact",
+      "text": "Förder- und Abschlagszahlungen werden nur fällig, wenn der Betreiber die abrechnungserforderlichen Angaben an den Netzbetreiber gemeldet und die Anlage im Marktstammdatenregister registriert hat.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Förderzahlungen (und Abschlagszahlungen) werden jedoch nur fällig, wenn der Anlagenbetreiber seinerseits insbesondere alle abrechnungserforderlichen Angaben an den Netzbetreiber mitgeteilt und seine EE-Anlage im Marktstammdatenregister registriert hat (§ 26 Abs. 2 EEG; § 23 MaStRV).",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Konsequenzen für Unternehmen",
+    "sentences": [
+     {
+      "id": "A18",
+      "kind": "assessment",
+      "text": "Unternehmen sollten MaStR-Registrierung und Datenmeldung fest im Anlagenprozess verankern, weil Förderzahlungen daran hängen, auch wenn eine Sanktion nur bei Doppelverstoß greift.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Jede EE-Anlage muss innerhalb eines Monats nach ihrer Inbetriebnahme im Marktstammdatenregister (MaStR) registriert werden.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Die Förderzahlungen (und Abschlagszahlungen) werden jedoch nur fällig, wenn der Anlagenbetreiber seinerseits insbesondere alle abrechnungserforderlichen Angaben an den Netzbetreiber mitgeteilt und seine EE-Anlage im Marktstammdatenregister registriert hat (§ 26 Abs. 2 EEG; § 23 MaStRV).",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Im Unterschied zu der bis Ende 2022 geltenden – insoweit strengeren – Vorgängerregelung (§ 52 EEG 2021) führt ein Verstoß allein gegen die Registrierungspflicht im Marktstammdatenregister noch nicht zu einer Sanktionszahlung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+    "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:17:39+00:00",
+    "snapshot": "3c2847f8842d0367"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile",
+    "title": "EE-Statistik MaStR",
+    "publisher": "www.bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:38:46+00:00",
+    "snapshot": "87f3c4de1accbb4c"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/start.html",
+    "title": "Solaranlagen und andere EE-Anlagen",
+    "publisher": "bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:14:36+00:00",
+    "snapshot": "023ec5eaee29b42e"
+   }
+  ],
+  "removed": [],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1458,
+   "output_tokens": 749,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Wie entwickelt sich die Stromerzeugung aus Solarenergie in Deutschland im Jahr 2026, und welchen Anteil hat Solarstrom am Strommix?",
+     "Wie entwickelt sich der Zubau an Photovoltaikanlagen in Deutschland 2026 (installierte Leistung, Neuanlagen, Ausbauziele)?",
+     "Welche rechtlichen Regeln gelten 2026 für Unternehmen mit eigenen Solaranlagen (z. B. EEG-Einspeisevergütung, Eigenverbrauch, Netzanschluss, Meldepflicht im Marktstammdatenregister)?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+    "characters": 5701
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: EE-Statistik MaStR",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile",
+    "characters": 28771
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Solaranlagen und andere EE-Anlagen",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/start.html",
+    "characters": 58812
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9514,
+   "output_tokens": 3233,
+   "model_calls": 1
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "5 quotes confirmed on the page, 1 rejected",
+   "data": {
+    "sub_question": "Wie entwickelt sich die Stromerzeugung aus Solarenergie in Deutschland im Jahr 2026, und welchen Anteil hat Solarstrom am Strommix?",
+    "confirmed": 5,
+    "rejected": 1
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9598,
+   "output_tokens": 4751,
+   "model_calls": 1
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "6 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie entwickelt sich der Zubau an Photovoltaikanlagen in Deutschland 2026 (installierte Leistung, Neuanlagen, Ausbauziele)?",
+    "confirmed": 6,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9592,
+   "output_tokens": 4053,
+   "model_calls": 1
+  },
+  {
+   "seq": 11,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche rechtlichen Regeln gelten 2026 für Unternehmen mit eigenen Solaranlagen (z. B. EEG-Einspeisevergütung, Eigenverbrauch, Netzanschluss, Meldepflicht im Marktstammdatenregister)?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5308,
+   "output_tokens": 7580,
+   "model_calls": 1
+  },
+  {
+   "seq": 13,
+   "agent": "writer",
+   "step": "write",
+   "summary": "18 sentences from 18 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 17671,
+   "output_tokens": 9272,
+   "model_calls": 1
+  },
+  {
+   "seq": 15,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "8 sentences passed, 10 failed",
+   "data": {
+    "failed_code_checks": 4,
+    "failed_review": 6,
+    "failed": [
+     {
+      "text": "Solarstrom wächst 2026 deutlich: Im 3. Quartal 2026 stieg die Photovoltaik-Stromerzeugung gegenüber dem Vorjahresquartal um 19,9 %.",
+      "problems": [
+       "number 3 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Ihr Anteil an der Netzeinspeisung betrug 26,4 % nach 24,4 % im Vorjahr.",
+      "problems": [
+       "number 24.4 is not in the cited quote",
+       "number 26.4 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Destatis führt den Zuwachs und den neuen Höchstwert für ein 3. Quartal auf den kontinuierlichen Ausbau der Anlagen und günstige Wetterbedingungen zurück.",
+      "problems": [
+       "reviewer: Die Zitate führen Ausbau und Wetter nur für die neuen Höchstwerte von Wind und Photovoltaik an. Dass Destatis den Zuwachs (12,2 % bei erneuerbaren Energien insgesamt) auf diese Ursachen zurückführt, steht nicht in den Zitaten. Der Satz weitet die Aussage auf den Zuwachs aus."
+      ]
+     },
+     {
+      "text": "Die Angaben sind vorläufig und beziehen sich nur auf das 3. Quartal 2026, nicht auf das Gesamtjahr.",
+      "problems": [
+       "number 3 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Diese Zahl steht im Kontext des Solar-Diagramms der Quelle, wird dort aber nicht ausdrücklich als Solar bezeichnet.",
+      "problems": [
+       "reviewer: Die Fußnote ordnet den registrierten Anteil (1.226,5 MW) ausdrücklich der solaren Strahlungsenergie zu, die 186 MW dem 'diesem Energieträger', und das Diagramm trägt den Titel 'Solare Strahlungsenergie'. Die Behauptung, die Zahl werde nicht ausdrücklich als Solar bezeichnet, wird von den Zitaten nicht getragen."
+      ]
+     },
+     {
+      "text": "Die Ausbauziele stammen laut Fußnote aus dem EEG bzw. WindSeeG, der monatliche Ausbaupfad ergibt sich aus der Differenz zur aktuellen Gesamtleistung.",
+      "problems": [
+       "reviewer: Die Fußnote berechnet den Ausbaupfad als (Ausbauziel − aktuelle Gesamtleistung) geteilt durch die verbleibenden Monate. Der Satz nennt nur die Differenz und lässt die Division durch die Monate weg, obwohl der Pfad monatlich ist. Die Quelle für die Ausbauziele (EEG bzw. WindSeeG) stimmt."
+      ]
+     },
+     {
+      "text": "Nach aktueller Regelung (§ 52 Abs. 1 Nr. 11 EEG 2023) wird eine Sanktion nur bei einem Doppelverstoß gegen Registrierungspflicht und EEG-Jahresmeldung ausgelöst; ein reiner Registrierungsverstoß führt nicht mehr dazu.",
+      "problems": [
+       "number 1 is not in the cited quote",
+       "number 11 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Der Betreiber kann den erzeugten Strom zur Volleinspeisung, zur Eigenversorgung mit Überschusseinspeisung oder zum vollständigen Verbrauch innerhalb der Kundenanlage (Nulleinspeisung) nutzen.",
+      "problems": [
+       "reviewer: Zitat 1 nennt nur die Option Eigenversorgung mit Überschusseinspeisung. Volleinspeisung und Nulleinspeisung stehen nur in der Umgebung, nicht in einem Zitat. Der Satz wird daher nicht vollständig durch die Zitate getragen."
+      ]
+     },
+     {
+      "text": "Bei EE-Anlagen bis 100 kW kann der Betreiber den eingespeisten Strom dem Netzbetreiber überlassen und die Einspeisevergütung nutzen oder an einen Direktvermarkter verkaufen und die Marktprämie erhalten.",
+      "problems": [
+       "reviewer: Zitat 1 bricht bei 'entweder den ins Netz eingespeisten EE-Strom' ab. Einspeisevergütung, Direktvermarkter und Marktprämie stehen nur in der Umgebung, nicht in einem Zitat."
+      ]
+     },
+     {
+      "text": "Die Förderhöhe richtet sich nach dem Inbetriebnahmedatum; bei Volleinspeisung kann ein erhöhter Fördersatz in Anspruch genommen werden, bei reiner Überschusseinspeisung gilt der gewöhnliche.",
+      "problems": [
+       "reviewer: Zitat 1 stützt die Fördersätze für Volleinspeisung und Überschusseinspeisung. Dass sich die Förderhöhe nach dem Inbetriebnahmedatum richtet, steht nur in der Umgebung und in keinem Zitat."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 6857,
+   "output_tokens": 8043,
+   "model_calls": 1
+  },
+  {
+   "seq": 17,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "10 of 10 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 11890,
+   "output_tokens": 4288,
+   "model_calls": 1
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "18 sentences passed, 0 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 0,
+    "failed": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 0, facts left: 16",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 22,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 18 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

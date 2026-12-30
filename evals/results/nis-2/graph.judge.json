@@ -1,0 +1,71 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "3e96b13df6aef1856c3b23d61f2cfdfed2698d4b2f329a0d1ae2f5c180cf4bc2",
+ "usage": {
+  "input_tokens": 23946,
+  "output_tokens": 1550
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Datum, Gesamtzahl und Aufteilung stehen so auf der BSI-Seite."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die Seite nennt zum 30.09.2026 genau 20.373 Registrierungen inklusive Nebenniederlassungen/cross border."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Das BSI nennt ca. 29.500 besonders wichtige und wichtige Einrichtungen mit erstmaligen gesetzlichen Pflichten."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Folgerung ist als Einschätzung erkennbar und stützt sich auf die Differenz zwischen 20.141 Registrierungen und ca. 29.500 Einrichtungen."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Pflicht steht wortgleich auf der Seite."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Seite weist die Verantwortung für Umsetzung und Überwachung der Maßnahmen der Geschäftsleitung zu."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die Seite nennt mindestens zehn Maßnahmen mit Verweis auf § 30 Absatz 2 BSIG."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Meldepflicht steht ausdrücklich auf der Seite."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Fristen von 24 Stunden, 72 Stunden und 30 Tagen nach Kenntniserlangung stimmen mit der Seite überein."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Dreimonatsfrist nach erstmaliger oder erneuter Betroffenheit ist belegt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und folgt aus der belegten Verantwortung der Geschäftsleitung."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung bezeichnet das BSI als Aufsichtsbehörde für die NIS-2-betroffenen Einrichtungen."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die laufende Durchsetzungsinitiative mit gezielter Ansprache ist belegt."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Laut Seite sind konkrete Schritte zur Einleitung von Bußgeldverfahren bei Versäumnissen der Registrierungspflicht angelaufen."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Die aktive Durchsetzung ist belegt und die Prüfempfehlung eine erkennbare, passende Folgerung."
+  }
+ }
+}

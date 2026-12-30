@@ -1,0 +1,83 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "c894f5e3b0fd3ae8d2af3fc130b8dfbbbf84371909b3362741ac01afd07ef28b",
+ "usage": {
+  "input_tokens": 27671,
+  "output_tokens": 2333
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Die Seite sagt ausdrücklich, dass inländische Unternehmer seit dem 1. Januar 2025 E-Rechnungen empfangen können müssen."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Zeitraum und Wahlrecht aller Rechnungsaussteller stehen wörtlich in den FAQ."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Der Satz steht wörtlich so auf der Seite."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Schwelle, Bezugsjahr und Wegfall ab 1. Januar 2027 sind ausdrücklich belegt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Seite nennt die grundsätzliche Verbindlichkeit für die erfassten inländischen B2B-Umsätze ab dem 1. Januar 2028."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Entspricht der Seite, wobei das »grundsätzlich« den Vorbehalt gesetzlicher Ausnahmen abdeckt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "B2C-Umsätze und derzeit grenzüberschreitende B2B-Umsätze werden ausdrücklich als nicht erfasst genannt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Grenze von 250 Euro Gesamtbetrag und Zulässigkeit der sonstigen Rechnung sind wörtlich belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Ausnahme für Fahrausweise ist ausdrücklich genannt."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Ausnahme für nach § 4 Nummer 8 bis 29 UStG steuerfreie Umsätze steht so auf der Seite."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Ausnahme der Kleinunternehmer von der Ausstellungspflicht ist wörtlich belegt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Empfangspflicht der Kleinunternehmer seit dem 1. Januar 2025 ist ausdrücklich genannt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die FAQ sagen, dass für den Empfang keine Ausnahmen vorgesehen sind."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die Seite sagt, dass die Übergangsregelungen die Ausstellung und nicht den Empfang betreffen."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt erkennbar aus der seit 2025 bestehenden Empfangspflicht ohne Übergangsregelung."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Folgerung passt zum belegten Wegfall der Übergangsregelung ab 2027 bei mehr als 800.000 Euro Vorjahresumsatz, auch wenn die Schwelle hier nur als »größerer Umsatz« umschrieben ist."
+  },
+  "A17": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und passt zur grundsätzlichen Pflicht mit einzeln aufgezählten Ausnahmen."
+  },
+  "A18": {
+   "grade": "supported",
+   "reason": "Das Zustimmungserfordernis für sonstige elektronische Rechnungen ist belegt und die Empfehlung folgt erkennbar daraus."
+  }
+ }
+}

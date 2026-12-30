@@ -1,0 +1,345 @@
+{
+ "system": "single",
+ "topic": "waermepumpen",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 11541,
+  "output_tokens": 14217,
+  "model_calls": 1
+ },
+ "report": {
+  "run_id": "afc3c75a87dd",
+  "question": "Wie stark setzen sich Wärmepumpen im deutschen Wohnungsneubau durch, und in welchen Gebäudearten gibt es noch Potenzial?",
+  "title": "Wärmepumpen im deutschen Wohnungsneubau: starke Durchsetzung, Potenzial vor allem im Mehrfamilienbau und im Bestand",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Durchsetzung im Neubau",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Im Jahr 2025 nutzten 73,6 % der rund 58 900 fertiggestellten Wohngebäude in Deutschland Wärmepumpen hauptsächlich zur Erzeugung der Heizenergie.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Knapp drei Viertel (73,6 %) der rund 58 900 im Jahr 2025 fertiggestellten Wohngebäude in Deutschland nutzen hauptsächlich Wärmepumpen zur Erzeugung der Heizenergie.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "2015 lag dieser Anteil bei 31,4 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Binnen zehn Jahren hat er sich mehr als verdoppelt: 2015 waren Wärmepumpen in 31,4 % der 105 600 fertiggestellten Wohngebäude die hauptsächliche Heiztechnik.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Bei den 2025 genehmigten Wohngebäuden sollen 83,0 % hauptsächlich mit Wärmepumpen heizen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "In den allermeisten Fällen handelt es sich um Wärmepumpen: Sie sollen in 83,0 % der genehmigten Neubauten als Hauptheizung zum Einsatz kommen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "87,0 % der 62 100 im Jahr 2025 genehmigten Wohngebäude sollen hauptsächlich mit erneuerbarer Energie beheizt werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "assessment",
+      "text": "Im Neubau ist die Wärmepumpe inzwischen weitgehend Standardlösung, sodass sich der Wettbewerb eher auf Systemlösungen und Beratung verlagert als auf die Grundsatzfrage Wärmepumpe ja oder nein.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Knapp drei Viertel (73,6 %) der rund 58 900 im Jahr 2025 fertiggestellten Wohngebäude in Deutschland nutzen hauptsächlich Wärmepumpen zur Erzeugung der Heizenergie.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "In den allermeisten Fällen handelt es sich um Wärmepumpen: Sie sollen in 83,0 % der genehmigten Neubauten als Hauptheizung zum Einsatz kommen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Unterschiede nach Gebäudeart",
+    "sentences": [
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "In 77,9 % aller 2025 fertiggestellten Einfamilienhäuser und in 78,4 % der neugebauten Zweifamilienhäuser wurde hauptsächlich eine Wärmepumpe genutzt.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "In 77,9 % aller 2025 fertiggestellten Einfamilienhäuser und in 78,4 % der neugebauten Zweifamilienhäuser wurde hauptsächlich eine Wärmepumpe zur Erzeugung der Heizenergie genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Bei Neubauten mit drei oder mehr Wohnungen lag der Anteil 2025 bei 52,7 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Deutlich seltener war deren Einsatz in Neubauten mit drei oder mehr Wohnungen (52,7 %).",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Knapp drei Viertel (73,6 %) der rund 58 900 im Jahr 2025 fertiggestellten Wohngebäude in Deutschland nutzen hauptsächlich Wärmepumpen zur Erzeugung der Heizenergie.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "assessment",
+      "text": "Der größte verbleibende Spielraum für Wärmepumpen-Anbieter im Neubau liegt im Mehrfamilienbau, wo die Durchdringung deutlich niedriger ist als im Ein- und Zweifamilienhausbau.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Deutlich seltener war deren Einsatz in Neubauten mit drei oder mehr Wohnungen (52,7 %).",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "In 77,9 % aller 2025 fertiggestellten Einfamilienhäuser und in 78,4 % der neugebauten Zweifamilienhäuser wurde hauptsächlich eine Wärmepumpe zur Erzeugung der Heizenergie genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Gas und Fernwärme im Neubau",
+    "sentences": [
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Erdgas war 2025 mit 10,5 % der fertiggestellten Wohngebäude die zweitwichtigste Hauptenergiequelle.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Als zweitwichtigste Hauptenergiequelle wurde im Jahr 2025 Erdgas eingesetzt – in 10,5 % der fertiggestellten Wohngebäude.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Bei den 2025 genehmigten Wohngebäuden hat Erdgas einen Anteil von 2,2 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Erdgas als häufigster konventioneller Energieträger spielt mit einem Anteil von 2,2 % auch bei der Planung neuer Wohngebäude eine immer kleinere Rolle.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "87,0 % der 62 100 im Jahr 2025 genehmigten Wohngebäude sollen hauptsächlich mit erneuerbarer Energie beheizt werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Fernwärme ist die drittwichtigste Hauptenergiequelle neuer Wohngebäude und hatte 2025 einen Anteil von 8,3 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Nach Wärmepumpen und Gasheizungen ist Fernwärme die drittwichtigste Hauptenergiequelle, die zum Heizen neuer Wohngebäude eingesetzt wird (2025: 8,3 %).",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Bestand als offene Baustelle",
+    "sentences": [
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "Im Bestand wurden laut Zensus 2022 mehr als die Hälfte (53,9 %) der Gebäude mit Wohnraum mit Erdgas beheizt.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei den bestehenden Gebäuden mit Wohnraum dominiert dagegen Erdgas als primärer Energieträger: Nach Ergebnissen des Zensus 2022 wurden mehr als die Hälfte (53,9 %) der bestehenden Gebäude mit Wohnraum mit Erdgas beheizt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Heizöl kam im Bestand laut Zensus 2022 in rund einem Viertel (24,7 %) der Gebäude mit Wohnraum zum Einsatz.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei rund einem Viertel (24,7 %) der Gebäude mit Wohnraum kam Heizöl zum Einsatz.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Nach Ergebnissen des Zensus 2022 wurden mehr als die Hälfte (53,9 %) der bestehenden Gebäude mit Wohnraum mit Erdgas beheizt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Solar- oder Geothermie, Umwelt- oder Abluftwärme wurden laut Zensus 2022 in 4,2 % der bestehenden Gebäude mit Wohnraum genutzt, in der Regel mit Hilfe von Wärmepumpen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Mit Solar- oder Geothermie, Umwelt- oder Abluftwärme (in der Regel mit Hilfe von Wärmepumpen) wurden 4,2 % der bestehenden Gebäude mit Wohnraum beheizt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A14",
+      "kind": "assessment",
+      "text": "Das größere langfristige Potenzial liegt wahrscheinlich im Gebäudebestand, weil dort Gas und Heizöl noch dominieren; Vertrieb und Marketing sollten daher Modernisierungsanlässe in den Mittelpunkt stellen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei den bestehenden Gebäuden mit Wohnraum dominiert dagegen Erdgas als primärer Energieträger: Nach Ergebnissen des Zensus 2022 wurden mehr als die Hälfte (53,9 %) der bestehenden Gebäude mit Wohnraum mit Erdgas beheizt.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei rund einem Viertel (24,7 %) der Gebäude mit Wohnraum kam Heizöl zum Einsatz.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_N038_31_51.html",
+    "title": "Rund drei Viertel der im Jahr 2025 errichteten Wohngebäude heizen mit Wärmepumpen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:15:21+00:00",
+    "snapshot": "cac44343a0105d87"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/06/PD25_N031_31_51.html",
+    "title": "Mehr als zwei Drittel der im Jahr 2024 errichteten Wohngebäude heizen mit Wärmepumpen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:15:51+00:00",
+    "snapshot": "7c0cfed424a09c3a"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html",
+    "title": "5,7 % der Bevölkerung konnten 2025 aus Geldmangel ihre Wohnung nicht angemessen warmhalten",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:16:21+00:00",
+    "snapshot": "efde085129059be3"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Rund drei Viertel der im Jahr 2025 errichteten Wohngebäude heizen mit Wärmepumpen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_N038_31_51.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 2,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Mehr als zwei Drittel der im Jahr 2024 errichteten Wohngebäude heizen mit Wärmepumpen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/06/PD25_N031_31_51.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: 5,7 % der Bevölkerung konnten 2025 aus Geldmangel ihre Wohnung nicht angemessen warmhalten",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "agent",
+   "step": "report",
+   "summary": "model call: DirectReport",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 11541,
+   "output_tokens": 14217,
+   "model_calls": 1
+  },
+  {
+   "seq": 5,
+   "agent": "agent",
+   "step": "report",
+   "summary": "14 sentences written",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

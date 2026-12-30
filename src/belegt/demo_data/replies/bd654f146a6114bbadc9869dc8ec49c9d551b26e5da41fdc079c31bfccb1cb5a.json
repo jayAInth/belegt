@@ -1,0 +1,6 @@
+{
+ "model": "claude-haiku-5-5",
+ "content": "{\"findings\":[{\"source\":\"S2\",\"claim\":\"Als wichtigste Hürde nennen 62 % der befragten Betriebe, die bisher keinen Roboter mieten, fehlendes Fachwissen für die Einrichtung.\",\"quote\":\"Als wichtigste Hürde nannten 62 % der befragten Betriebe fehlendes Fachwissen für die Einrichtung.\"},{\"source\":\"S2\",\"claim\":\"48 % der befragten Betriebe nennen unklare Haftung bei Unfällen als Hürde, 29 % zu hohe monatliche Kosten.\",\"quote\":\"48 % nannten unklare Haftung bei Unfällen, 29 % zu hohe monatliche Kosten.\"},{\"source\":\"S2\",\"claim\":\"Besonders gefragt sind Verträge, die Einrichtung und Schulung einschließen.\",\"quote\":\"Besonders gefragt sind Verträge, die Einrichtung und Schulung einschließen.\"},{\"source\":\"S2\",\"claim\":\"Die Umfrage des Verbands im Mai 2026 umfasst 310 Betriebe, die bisher keinen Roboter mieten.\",\"quote\":\"Der Verband befragte im Mai 2026 insgesamt 310 Betriebe, die bisher keinen Roboter mieten.\"}]}",
+ "input_tokens": 2749,
+ "output_tokens": 1615
+}

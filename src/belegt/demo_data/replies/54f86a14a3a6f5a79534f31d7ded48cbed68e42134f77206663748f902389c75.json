@@ -1,0 +1,6 @@
+{
+ "model": "claude-haiku-5-5",
+ "content": "{\"replacements\":[{\"id\":\"A2\",\"kind\":\"fact\",\"text\":\"Der Anteil der Betriebe in Musterland, die mindestens einen gemieteten Roboter einsetzten, stieg von 13,9 % im Jahr 2025 auf 18,4 % im Jahr 2026.\",\"evidence\":[\"E1\"]},{\"id\":\"A6\",\"kind\":\"fact\",\"text\":\"RoboLeih vermietet Lagerroboter ab einer Laufzeit von 6 Monaten; Einrichtung und Schulung sind im Mietpreis enthalten.\",\"evidence\":[\"E6\"]},{\"id\":\"A12\",\"kind\":\"assessment\",\"text\":\"Anbieter sollten Einrichtung und unklare Haftung bei Unfällen ausdrücklich im Angebot klären, um Betriebe ohne Mieterfahrung zu erreichen.\",\"evidence\":[\"E9\",\"E10\"]},{\"id\":\"A13\",\"kind\":\"fact\",\"text\":\"Die Angaben stammen aus einer erfundenen Befragung von 2 400 Betrieben im April 2026.\",\"evidence\":[\"E3\"]},{\"id\":\"A14\",\"kind\":\"fact\",\"text\":\"Die Angaben zur Befragung werden als erfunden bezeichnet.\",\"evidence\":[\"E3\"]}]}",
+ "input_tokens": 3967,
+ "output_tokens": 1762
+}

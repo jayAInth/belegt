@@ -1,0 +1,79 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "8e5c29b54ae6d8637d1efb5adc73b1e54113496e4b5e95ef368e99c69490d279",
+ "usage": {
+  "input_tokens": 27233,
+  "output_tokens": 1610
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Zahl, Stichtag und Bezug stehen wörtlich auf der Seite."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die Aufteilung in 13.252 wE und 6.837 bwE ist belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Die Seite nennt ca. 29.500 Einrichtungen mit erstmals gesetzlichen Pflichten."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Das Datum des Inkrafttretens ist belegt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Alle drei Pflichten werden für die erfassten Einrichtungen genannt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Der zweistufige Prozess über MUK und BSI-Portal ist belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die Dreimonatsfrist steht wörtlich auf der Seite."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die drei Meldefristen sind wörtlich belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Seite nennt mindestens zehn Maßnahmen gemäß § 30 Absatz 2 BSIG."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Verantwortung der Geschäftsleitung für Umsetzung und Überwachung ist belegt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Durchsetzungsinitiative mit gezielter Ansprache ist belegt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die angelaufenen Schritte zu Bußgeldverfahren sind wörtlich belegt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die künftige Zusatzabfrage im nächsten Jahr ist belegt."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung bezeichnet das BSI als Aufsichtsbehörde für die NIS-2-betroffenen Einrichtungen."
+  },
+  "A15": {
+   "grade": "partly",
+   "reason": "Die Lücke zwischen ca. 29.500 und 20.141 legt nicht registrierte Unternehmen als Zielgruppe nahe, doch dass diese \"klar abgrenzbar\" sei, folgt aus einer bloßen Differenz geschätzter und registrierter Zahlen nicht."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und stützt sich auf belegte Bußgeldschritte, die künftige Abfrage und die Registrierungsfrist."
+  },
+  "A17": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt nachvollziehbar aus der belegten Verantwortung der Geschäftsleitung."
+  }
+ }
+}

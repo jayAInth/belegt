@@ -1,0 +1,6 @@
+{
+ "model": "claude-haiku-5-5",
+ "content": "{\"sub_questions\":[{\"question\":\"Wie groß ist der Markt für Mietroboter in Musterland, und wie entwickelt sich sein Volumen und Wachstum über die letzten Jahre?\",\"search_query\":\"Markt Mietroboter Musterland Marktvolumen Wachstum\"},{\"question\":\"Welche Anbieter und Geschäftsmodelle gibt es für Mietroboter in Musterland, und welche Einsatzbereiche und Preismodelle dominieren im B2B-Bereich?\",\"search_query\":\"Anbieter Mietroboter Musterland Geschäftsmodell Einsatzbereiche B2B\"},{\"question\":\"Welche Hürden hindern Unternehmen in Musterland am Einsatz von Mietrobotern, etwa bei Kosten, Vertrauen, Technik, Regulierung oder Integration?\",\"search_query\":\"Hemmnisse Einsatz Mietroboter Unternehmen Musterland Umfrage\"}]}",
+ "input_tokens": 1447,
+ "output_tokens": 930
+}

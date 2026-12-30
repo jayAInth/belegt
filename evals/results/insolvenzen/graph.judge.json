@@ -1,0 +1,71 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "f4c35c60e2f39126b80cd794a10d241d7da5f76b19d09fb0a9f7b68076044504",
+ "usage": {
+  "input_tokens": 31637,
+  "output_tokens": 1502
+ },
+ "grades": {
+  "A2": {
+   "grade": "supported",
+   "reason": "Zahl, Veränderungsrate und Zeitraum stehen so im Ausschnitt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "12 812 Fälle und +6,7 % für Januar bis Juni 2026 sind belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Der Ausschnitt nennt genau 13 253 Fälle im 1. Halbjahr 2013 als letzten höheren Wert."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "2 266 Fälle und +15,8 % zum Vorjahresmonat sind belegt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "2 200 Fälle und +13,4 % zum Vorjahresmonat sind belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Beide Forderungssummen und die Zeiträume stimmen mit dem Ausschnitt überein."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Destatis begründet den Rückgang im Ausschnitt genau so."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die verzögerte Erfassung und der Abstand von annähernd drei Monaten in vielen Fällen sind belegt."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Verkehr und Lagerei hat laut Ausschnitt mit 108,9 je 10 000 Unternehmen die höchste Häufigkeit."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Werte 89,3 für das Gastgewerbe und 80,9 für das Baugewerbe sind belegt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Der Gesamtwert von 54,9 je 10 000 Unternehmen für die ersten drei Quartale 2026 ist belegt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Rangfolge und alle drei Werte für das 1. Halbjahr 2026 sind belegt."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar, und die drei Abschnitte führen in beiden Zeiträumen die Rangfolge an."
+  },
+  "A16": {
+   "grade": "partly",
+   "reason": "Die verzögerte Erfassung ist belegt, die pauschale Tatsache, dass frühe Warnsignale für Lieferanten fehlen, steht so jedoch nicht im Ausschnitt."
+  },
+  "A17": {
+   "grade": "partly",
+   "reason": "Steigende Fallzahl und sinkende Forderungen sind belegt, doch der Ausschnitt spricht nur von mehr wirtschaftlich bedeutenden Unternehmen im Vorjahr, nicht davon, dass einzelne große Insolvenzen das Volumen stark verschieben."
+  }
+ }
+}

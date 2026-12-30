@@ -1,0 +1,67 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "9fafa4d617c93ac25015e94733dc62f222595dddef761c1ab735b96d39b8c2bb",
+ "usage": {
+  "input_tokens": 23867,
+  "output_tokens": 2373
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung nennt für das 3. Quartal 2026 ein Plus von 12,2 % bei der Stromerzeugung aus erneuerbaren Energien gegenüber dem Vorjahresquartal."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Der Anstieg des Anteils erneuerbarer Energien auf 65,4 % (von 64,4 %) ist direkt belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Die Fußnote nennt genau 1.226,5 MW bis zum 14.12.2026 registrierten Nettozubau Solar für November 2026."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Der Anstieg der Kohleverstromung um 15,8 % und der Anteil von 21,3 % stehen wörtlich im Ausschnitt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Exporte +28,7 % und Importe -28,3 % sind direkt belegt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die drei Nutzungsarten entsprechen inhaltlich der Aufzählung in der FAQ."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die FAQ sagt, dass sich die Höhe des Fördersatzes nach dem Inbetriebnahmedatum richtet."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die FAQ belegt die Zuordnung bei unter 200 kW zur unentgeltlichen Abnahme ohne EEG-Förderung."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die mögliche Sanktionszahlung bei Verstößen gegen die Registrierungspflichten steht wörtlich in der FAQ."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Der Satz gibt die FAQ-Aussage zur Registrierung durch Installateur oder Verkäufer wieder."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar, und die Ausschnitte nennen Sanktionen sowohl zur MaStR-Registrierung als auch zur Zuordnung zu einer Veräußerungsform."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt erkennbar aus der belegten Abhängigkeit des Fördersatzes vom Inbetriebnahmedatum."
+  },
+  "A13": {
+   "grade": "partly",
+   "reason": "Der Förderaspekt ist belegt, ein Aufwandsvergleich der Optionen jedoch kaum, und die unentgeltliche Abnahme (nur unter 200 kW, eine Veräußerungsform für eingespeisten Strom) wird ungenau als gleichrangige Alternative zur Eigenversorgung dargestellt."
+  },
+  "A14": {
+   "grade": "partly",
+   "reason": "Zubau und steigender Anteil sind belegt, die zitierten Seiten geben aber nichts zur Eigenversorgung von Unternehmen her, sodass die Folgerung daraus nicht trägt."
+  }
+ }
+}

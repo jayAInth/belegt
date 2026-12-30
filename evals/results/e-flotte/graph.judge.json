@@ -1,0 +1,59 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "29aaa49fc50b0eaffaa89277a1b5d106a2092d5230c0a224fc6cfbe7aa167d91",
+ "usage": {
+  "input_tokens": 26980,
+  "output_tokens": 1736
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Monat, Anteile (52,2 und 28,3 Prozent) und Haltergruppen stehen so auf der Seite."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "14,8 Prozent gewerblich und 8,0 Prozent privat für November 2026 sind belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Der BEV-Anteil von 28,3 Prozent bei gewerblichen Haltern ist wörtlich belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "99.389 Einheiten, +78,3 Prozent gegenüber November 2025 und 38,0 Prozent Anteil an allen Neuzulassungen (ohne Einschränkung auf Haltergruppen) sind belegt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Pressemitteilung nennt +23,5 Prozent und 40,5 Prozent Anteil für private Neuzulassungen."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Der Rückgang der gewerblichen Neuzulassungen um 5,6 Prozent ist belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "261.709 Pkw und +4,4 Prozent sind belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Tabelle weist für Elektro-Antrieb zusammen 50,0 Prozent und +48,5 Prozent aus, und die Summe der drei Antriebsarten ergibt genau diesen Wert."
+  },
+  "A10": {
+   "grade": "partly",
+   "reason": "Der Anstieg seit zehn Jahren ist belegt, dass er sich auf alle Elektroantriebe bezieht, sagt die Seite aber nicht ausdrücklich."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Einschätzung folgt erkennbar aus den BEV-Anteilen von 52,2 gegenüber 28,3 Prozent."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und stützt sich auf den deutlich niedrigeren BEV-Anteil im gewerblichen Segment."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt aus den deutlich unterschiedlichen BEV-Anteilen und fügt keine unbelegte Tatsache hinzu."
+  }
+ }
+}

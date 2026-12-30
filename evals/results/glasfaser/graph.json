@@ -1,0 +1,646 @@
+{
+ "system": "graph",
+ "topic": "glasfaser",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 66344,
+  "output_tokens": 38954,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "62098e74b7fe",
+  "question": "Wie weit ist der Glasfaserausbau in Deutschland, wer baut aus, und wo liegt noch Potenzial für Anbieter?",
+  "title": "Glasfaserausbau in Deutschland: Stand, Akteure und Potenzial für Anbieter",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:31+00:00",
+  "sections": [
+   {
+    "heading": "Stand des Ausbaus",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Ende Juni 2026 hatten 52,1 % der Haushalte in Deutschland Zugang zu einem Glasfaseranschluss.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Ende Juni 2026 hatten 52,1 % der Haushalte Zugang zu einem Glasfaseranschluss.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Bis Mitte 2024 hatte sich die Glasfaserversorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt (Stand Breitbandatlas Juni 2024).",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Seit 2021 hat der Ausbau laut Bericht deutlich an Tempo gewonnen; das entspricht einem Zuwachs von 1,8 Mio. Haushalten pro Halbjahr.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Das entspricht einem Zuwachs von 1,8 Mio. Haushalten pro Halbjahr.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Der Glasfaserausbau in Deutschland hat seit 2021 deutlich an Geschwindigkeit gewonnen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Wer baut aus",
+    "sentences": [
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Insgesamt haben 302 Telekommunikationsunternehmen eine Glasfaserversorgung an den Breitbandatlas des Bundes gemeldet.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Insgesamt haben 302 Telekommunikationsunternehmen eine Glasfaserversorgung an den Breitbandatlas des Bundes gemeldet.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Die Kategorien Incumbent, Stadtwerke (über 10.000 Anschlüsse) und Investorenmodelle realisieren zusammen fast 80 % der aktuellen Glasfaserversorgung.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die drei Kategorien „Incumbent“, „Stadtwerke“ (> 10.000 Anschlüsse) und „Investorenmodelle“ realisieren zusammen fast 80 % der aktuellen Glasfaserversorgung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Investorenmodelle, Stadtwerke und Sonstige Privatunternehmen bauen eher flächendeckend aus und erreichen eine durchschnittliche eigenwirtschaftliche Ausbauquote von über 70 % der Haushalte einer Gemeinde.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorien „Investorenmodelle“, „Stadtwerke“ und „Sonstige Privatunternehmen“ bauen eher als Unternehmen anderer Kategorien flächendeckend aus. Sie erreichen eine durchschnittliche eigenwirtschaftliche Ausbauquote von über 70 % der Haushalte einer Gemeinde",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Sie erreichen eine durchschnittliche eigenwirtschaftliche Ausbauquote von über 70 % der Haushalte einer Gemeinde und schöpfen dabei das eigenwirtschaftliche Ausbaupotenzial in den Kommunen vollständig ab.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Incumbents und Private Energieversorger decken im Durchschnitt nur rund 45 % bzw. 56 % der Haushalte einer Gemeinde ab.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Demgegenüber decken die Kategorien „Incumbent“ und „Private Energieversorger“ im Durchschnitt lediglich rund 45 % bzw. 56 % der Haushalte einer Gemeinde ab.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Der geförderte Ausbau macht knapp 12 % der bisherigen Glasfaserversorgung aus; rund 88 % der Anschlüsse wurden ohne staatliche Förderung gebaut.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Anteil des geförderten Ausbaus an der bisherigen Glasfaserversorgung liegt bei knapp 12 % der Adressen. Die übrigen rund 88 % der Anschlüsse wurden ohne staatliche Förderung ausgebaut.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Wo Potenzial liegt",
+    "sentences": [
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Der Großteil der Haushalte ohne Glasfaserversorgung lebt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.); in ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.). In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "In ländlichen Gebieten soll ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt. Dort wird ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "Die Kategorie Incumbent bleibt am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließt häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorie „Incumbent“ bleiben am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Für Anbieter liegt eigenwirtschaftliches Potenzial vor allem in städtischen und halbstädtischen Gemeinden, in denen der Großteil der Haushalte ohne Glasfaserversorgung lebt; der Incumbent bleibt dabei am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.). In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Demgegenüber decken die Kategorien „Incumbent“ und „Private Energieversorger“ im Durchschnitt lediglich rund 45 % bzw. 56 % der Haushalte einer Gemeinde ab.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorie „Incumbent“ bleiben am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "assessment",
+      "text": "Im ländlichen Raum sollten Anbieter mit Förderprojekten rechnen, da dort ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden soll.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt. Dort wird ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Wettbewerb und Doppelausbau",
+    "sentences": [
+     {
+      "id": "A14",
+      "kind": "fact",
+      "text": "Der Ausbau durch ein marktbeherrschendes Unternehmen wie die Deutsche Telekom hat das Potenzial, Wettbewerb zu beeinträchtigen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Der Ausbau durch ein marktbeherrschendes Unternehmen – wie die Deutsche Telekom − hat dabei jedenfalls das Potenzial, Wettbewerb zu beeinträchtigen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A15",
+      "kind": "fact",
+      "text": "Gemäß den eingegangenen Meldungen startete die Telekom beim Doppelausbau verglichen mit anderen doppelt ausbauenden Netzbetreibern häufiger in zeitlicher Nähe zum Vertriebsstart eines zuerst aktiven Wettbewerbers.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Gemäß den eingegangenen Meldungen startete die Telekom − verglichen mit anderen doppelt ausbauenden Netzbetreibern – ihren Ausbau häufiger in zeitlicher Nähe zum Vertriebsstart eines zuerst aktiven Wettbewerbers",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A16",
+      "kind": "fact",
+      "text": "In Gebieten, in denen nur ein Ausbau eines einzigen Glasfasernetzes wirtschaftlich ist, kann Infrastrukturwettbewerb zu ineffizienten Marktergebnissen führen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Infrastrukturwettbewerb kann in Gebieten, in denen nur ein Ausbau eines einzigen Glasfasernetzes wirtschaftlich ist, zu ineffizienten Marktergebnissen führen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A17",
+      "kind": "assessment",
+      "text": "Doppelausbau bleibt damit ein Planungsrisiko für Anbieter, weshalb Ausbauentscheidungen die Aktivität marktbeherrschender Wettbewerber vorab einbeziehen sollten.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Infrastrukturwettbewerb kann in Gebieten, in denen nur ein Ausbau eines einzigen Glasfasernetzes wirtschaftlich ist, zu ineffizienten Marktergebnissen führen.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Der Ausbau durch ein marktbeherrschendes Unternehmen – wie die Deutsche Telekom − hat dabei jedenfalls das Potenzial, Wettbewerb zu beeinträchtigen.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Gemäß den eingegangenen Meldungen startete die Telekom − verglichen mit anderen doppelt ausbauenden Netzbetreibern – ihren Ausbau häufiger in zeitlicher Nähe zum Vertriebsstart eines zuerst aktiven Wettbewerbers",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser",
+    "title": "Glasfaser",
+    "publisher": "Bundesministerium für Digitales und Staatsmodernisierung",
+    "fetched_at": "2026-12-30T16:37:16+00:00",
+    "snapshot": "6ccf6f32bf676c14"
+   },
+   {
+    "id": "S2",
+    "url": "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland",
+    "title": "Neuer Bericht zum Stand des Glasfaserausbaus in Deutschland",
+    "publisher": "Bundesministerium für Digitales und Staatsmodernisierung",
+    "fetched_at": "2026-12-30T16:37:19+00:00",
+    "snapshot": "e2f69e0c1019c012"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250730_Doppelausbau.html",
+    "title": "Bundesnetzagentur veröffentlicht Abschlussbericht zum Doppelausbau-Monitoring",
+    "publisher": "bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:37:16+00:00",
+    "snapshot": "137609d179e39d66"
+   }
+  ],
+  "removed": [],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1445,
+   "output_tokens": 821,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Wie weit ist der Glasfaserausbau in Deutschland aktuell, gemessen an FTTH/FTTB-Anschlüssen und Versorgungsquote im Vergleich zu anderen EU-Ländern?",
+     "Welche Unternehmen bauen in Deutschland Glasfasernetze aus (Telekom, Netzbetreiber, Infrastrukturfonds, Stadtwerke, Kommunen) und wie verteilen sich ihre Anteile am Ausbau?",
+     "Wo liegt im deutschen Glasfasermarkt noch Potenzial für B2B-Anbieter, etwa in unversorgten weißen Flecken, Gewerbegebieten, Fördermitteln oder der Migration von Kupfer auf Glasfaser?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Glasfaser",
+   "data": {
+    "url": "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser",
+    "characters": 5494
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Neuer Bericht zum Stand des Glasfaserausbaus in Deutschland",
+   "data": {
+    "url": "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland",
+    "characters": 2792
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Bundesnetzagentur veröffentlicht Abschlussbericht zum Doppelausbau-Monitoring",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250730_Doppelausbau.html",
+    "characters": 3726
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 7950,
+   "output_tokens": 2725,
+   "model_calls": 1
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "6 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie weit ist der Glasfaserausbau in Deutschland aktuell, gemessen an FTTH/FTTB-Anschlüssen und Versorgungsquote im Vergleich zu anderen EU-Ländern?",
+    "confirmed": 6,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 7963,
+   "output_tokens": 4740,
+   "model_calls": 1
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "8 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche Unternehmen bauen in Deutschland Glasfasernetze aus (Telekom, Netzbetreiber, Infrastrukturfonds, Stadtwerke, Kommunen) und wie verteilen sich ihre Anteile am Ausbau?",
+    "confirmed": 8,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 7965,
+   "output_tokens": 7503,
+   "model_calls": 1
+  },
+  {
+   "seq": 11,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "8 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wo liegt im deutschen Glasfasermarkt noch Potenzial für B2B-Anbieter, etwa in unversorgten weißen Flecken, Gewerbegebieten, Fördermitteln oder der Migration von Kupfer auf Glasfaser?",
+    "confirmed": 8,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5840,
+   "output_tokens": 8648,
+   "model_calls": 1
+  },
+  {
+   "seq": 13,
+   "agent": "writer",
+   "step": "write",
+   "summary": "17 sentences from 21 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 19795,
+   "output_tokens": 8490,
+   "model_calls": 1
+  },
+  {
+   "seq": 15,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "11 sentences passed, 6 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 6,
+    "failed": [
+     {
+      "text": "Insgesamt haben 302 Telekommunikationsunternehmen eine Glasfaserversorgung an den Breitbandatlas des Bundes gemeldet; sie wurden in sieben Kategorien eingeteilt.",
+      "problems": [
+       "reviewer: Die Angabe „in sieben Kategorien eingeteilt“ steht in keinem Zitat, sondern nur in der Umgebung. Der Satzteil ist damit nicht durch ein Zitat belegt."
+      ]
+     },
+     {
+      "text": "Eigenwirtschaftliches Potenzial für Anbieter liegt vor allem in städtischen und halbstädtischen Gemeinden sowie bei Haushalten mit HFC-Anschluss, die der Incumbent bislang weniger ausschöpft.",
+      "problems": [
+       "reviewer: Assessment, aber inhaltlich falsch: Zitat 3 sagt, der Incumbent erschließt häufiger HFC-Haushalte. Der Satz behauptet dagegen, er schöpfe HFC-Haushalte weniger aus. Das ist ein Widerspruch zur Quelle."
+      ]
+     },
+     {
+      "text": "Im ländlichen Raum dürften eigenwirtschaftliche Projekte angesichts der geförderten Erschließung eher die Ausnahme sein, sodass Anbieter dort vor allem mit Förderprojekten konkurrieren.",
+      "problems": [
+       "reviewer: Assessment mit Schlussfolgerung, die im Zitat nicht steht. Zitat sagt nur „ein großer Teil“ der unversorgten Adressen wird gefördert. Dass eigenwirtschaftliche Projekte im ländlichen Raum die Ausnahme sind und Anbieter vor allem mit Förderprojekten konkurrieren, folgt daraus nicht."
+      ]
+     },
+     {
+      "text": "Der Ausbau durch ein marktbeherrschendes Unternehmen wie die Deutsche Telekom hat das Potenzial, Wettbewerb zu beeinträchtigen; die Bewertung erfolgt im Einzelfall.",
+      "problems": [
+       "reviewer: Zitat deckt nur den ersten Teil (Potenzial zur Wettbewerbsbeeinträchtigung). Die Aussage „Bewertung erfolgt im Einzelfall“ steht nur in der Umgebung, nicht in einem Zitat."
+      ]
+     },
+     {
+      "text": "Gemäß den eingegangenen Meldungen startete die Telekom beim Doppelausbau häufiger zeitnah zum Vertriebsstart eines zuerst aktiven Wettbewerbers als andere doppelt ausbauende Netzbetreiber; belastbare Rückschlüsse waren laut Bericht nicht möglich.",
+      "problems": [
+       "reviewer: Zitat deckt die zeitliche Nähe zum Vertriebsstart ab. Die Aussage „belastbare Rückschlüsse waren nicht möglich“ steht nur in der Umgebung, nicht in einem Zitat."
+      ]
+     },
+     {
+      "text": "In Gebieten, in denen nur ein einziges Glasfasernetz wirtschaftlich ist, kann Infrastrukturwettbewerb zu ineffizienten Marktergebnissen führen; für stärkere Markteingriffe sieht die Bundesnetzagentur derzeit keine Grundlage.",
+      "problems": [
+       "reviewer: Zitat deckt nur, dass Infrastrukturwettbewerb in Ein-Netz-Gebieten ineffizient sein kann. Die Aussage „keine Grundlage für stärkere Markteingriffe“ steht nur in der Umgebung, nicht in einem Zitat."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 6919,
+   "output_tokens": 3391,
+   "model_calls": 1
+  },
+  {
+   "seq": 17,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "6 of 6 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 8467,
+   "output_tokens": 2636,
+   "model_calls": 1
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "17 sentences passed, 0 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 0,
+    "failed": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 0, facts left: 14",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 22,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 17 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "80baa9ec398c6cf6393fd7cd1f4df17d1a48fd4ffcbd89207362d8eb2cf6446d",
+ "usage": {
+  "input_tokens": 29505,
+  "output_tokens": 1856
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Zahl, Zeitpunkt und Bezugsgruppe stehen wörtlich im Ausschnitt."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Anteil, Zeitraum, Verdopplung und Datenstand sind belegt."
+  },
+  "A3": {
+   "grade": "partly",
+   "reason": "Die Zahlen stimmen, aber der Zuwachs von 1,8 Mio. pro Halbjahr bezieht sich in der Quelle auf die Verdopplung in den zwei Jahren bis Mitte 2024, nicht auf die Beschleunigung seit 2021."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Aussage steht wörtlich im Ausschnitt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Kategorien, Schwelle und Anteil stimmen mit der Quelle überein."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Kategorien und die Ausbauquote von über 70 % sind belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Beide Werte und ihre Zuordnung sind belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Anteile von knapp 12 % und rund 88 % sind belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Alle drei Haushaltszahlen und Gemeindetypen stimmen."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Aussage steht so im Ausschnitt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Aussage steht so im Ausschnitt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Folgerung zum Potenzial passt zu den unversorgten Haushalten in Städten und Halbstädten, und die Aussage zum Incumbent ist belegt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt erkennbar aus der belegten Förderaussage für ländliche Gebiete."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die Aussage steht wörtlich im Ausschnitt."
+  },
+  "A15": {
+   "grade": "partly",
+   "reason": "Die Quelle formuliert dies als Alternative mit dem häufigeren Erschließen nur lukrativer Kerngebiete und betont, dass keine belastbaren Rückschlüsse möglich waren; beides fehlt."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Aussage steht wörtlich im Ausschnitt."
+  },
+  "A17": {
+   "grade": "supported",
+   "reason": "Die Einschätzung ist als Folgerung erkennbar und passt zu den Angaben über Doppelausbau und mögliche Wettbewerbsbeeinträchtigung durch marktbeherrschende Unternehmen."
+  }
+ }
+}

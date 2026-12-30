@@ -1,0 +1,329 @@
+{
+ "system": "single",
+ "topic": "e-flotte",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 17689,
+  "output_tokens": 18411,
+  "model_calls": 1
+ },
+ "report": {
+  "run_id": "c4e1311756fa",
+  "question": "Wie entwickelt sich der Absatz von Elektroautos an gewerbliche Halter in Deutschland im Vergleich zu privaten Käufern?",
+  "title": "Elektroautos bei privaten und gewerblichen Haltern: Anteile im November 2026",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Antwort: Privatkunden haben einen deutlich höheren Elektroanteil",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Der Anteil reiner Elektroautos an den Neuzulassungen lag im November 2026 bei privaten Haltern deutlich höher als bei gewerblichen Haltern.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Im November 2026 lag der BEV-Anteil an den privaten Pkw-Neuzulassungen bei 52,2 Prozent.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Bei gewerblichen Haltern lag der BEV-Anteil im selben Monat bei 28,3 Prozent.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Bei Plug-in-Hybriden liegt der Anteil bei gewerblichen Haltern mit 14,8 Prozent über dem privaten Wert von 8,0 Prozent.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Gesamtmarkt und BEV-Entwicklung im November 2026",
+    "sentences": [
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Im November 2026 wurden 261.709 Pkw neu zugelassen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "261.709 Personenkraftwagen (Pkw) wurden im",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Fahrzeugzulassungen im November 2026",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Die privaten Pkw-Neuzulassungen insgesamt stiegen im November 2026 um 23,5 Prozent; die Angabe umfasst Pkw insgesamt, nicht nur Elektroautos.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die Anzahl der privaten Neuzulassungen stieg um 23,5 Prozent,",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Fahrzeugzulassungen im November 2026",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Gewerbliche Pkw-Neuzulassungen insgesamt nahmen im November 2026 um -5,6 Prozent ab; auch diese Angabe umfasst nicht nur Elektroautos.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "gewerbliche Neuzulassungen nahmen um -5,6 Prozent ab.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Fahrzeugzulassungen im November 2026",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Die Neuzulassungen von Elektro-Pkw (BEV) legten im November 2026 mit 99.389 Einheiten um 78,3 Prozent zu.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die Neuzulassungszahlen der Elektro-Pkw (BEV) legten im November 2026 mit",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "99.389 Einheiten um 78,3 Prozent zu.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Einordnung für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A9",
+      "kind": "assessment",
+      "text": "Unternehmenskunden und Privatkunden sollten im Elektrosegment getrennt angesprochen werden, weil ihre Anteile deutlich auseinanderliegen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "assessment",
+      "text": "Im Flottengeschäft lohnt sich ein Angebot, das Plug-in-Hybride neben reinen Elektroautos umfasst, weil der Plug-in-Hybrid-Anteil dort höher liegt als bei Privatkunden.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Da die gewerblichen Neuzulassungen insgesamt zurückgehen, sollten Vertrieb und Marketing Flottenkunden gezielt ansprechen, statt auf allgemeines Marktwachstum zu setzen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "gewerbliche Neuzulassungen nahmen um -5,6 Prozent ab.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Fahrzeugzulassungen im November 2026",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Die Belege zeigen nur Anteile je Haltergruppe; für eine Absatzplanung sollten absolute Zahlen je Gruppe vor einer Entscheidung beschafft werden.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.kba.de/DE/Statistik/Elektromobilitaet/elektromobilitaet_node.html",
+    "title": "Elektromobilität",
+    "publisher": "KBAWEB",
+    "fetched_at": "2026-12-30T16:18:11+00:00",
+    "snapshot": "8d02fae122adf9fa"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2026/pm_48_2026_fahrzeugzulassungen_11_2026.pdf?__blob=publicationFile&v=8",
+    "title": "www.kba.de",
+    "publisher": "www.kba.de",
+    "fetched_at": "2026-12-30T16:28:29+00:00",
+    "snapshot": "e52edd0b3a607800"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Nr1Segmente/2026/pm49_2026_nr1_seg_11_26_komplett.html",
+    "title": "Pressemitteilungen - Die Nummer 1 der Segmente und die Nummer 1 der alternativen Antriebsarten im November 2026",
+    "publisher": "KBAWEB",
+    "fetched_at": "2026-12-30T16:17:41+00:00",
+    "snapshot": "3a4b548263ae4341"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Elektromobilität",
+   "data": {
+    "url": "https://www.kba.de/DE/Statistik/Elektromobilitaet/elektromobilitaet_node.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 2,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: www.kba.de",
+   "data": {
+    "url": "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2026/pm_48_2026_fahrzeugzulassungen_11_2026.pdf?__blob=publicationFile&v=8"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Pressemitteilungen - Die Nummer 1 der Segmente und die Nummer 1 der alternativen Antriebsarten im November 2026",
+   "data": {
+    "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Nr1Segmente/2026/pm49_2026_nr1_seg_11_26_komplett.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "agent",
+   "step": "report",
+   "summary": "model call: DirectReport",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 17689,
+   "output_tokens": 18411,
+   "model_calls": 1
+  },
+  {
+   "seq": 5,
+   "agent": "agent",
+   "step": "report",
+   "summary": "12 sentences written",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

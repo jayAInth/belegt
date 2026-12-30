@@ -1,0 +1,584 @@
+{
+ "system": "graph",
+ "topic": "nis-2",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 56276,
+  "output_tokens": 22941,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "061ef596e551",
+  "question": "Wie viele Unternehmen in Deutschland sind von NIS-2 betroffen und registriert, welche Pflichten haben sie, und wie wird die Einhaltung durchgesetzt?",
+  "title": "NIS-2 in Deutschland: Registrierungen, Pflichten und Durchsetzung (Stand 30.09.2026)",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Registrierte und betroffene Einrichtungen",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Bis zum 30.09.2026 haben sich im BSI-Portal insgesamt 20.141 Einrichtungen nach NIS-2 registriert, davon 13.252 wichtige und 6.837 besonders wichtige Einrichtungen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bis zum 30.09.2026 haben sich dort insgesamt 20.141 Einrichtungen nach NIS-2 registriert. Davon waren 13.252 wE und 6.837 bwE.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Inklusive der Registrierungen von Nebenniederlassungen (cross border) beläuft sich die Gesamtzahl der NIS-2-Registrierungen im Stand 30.09.2026 auf 20.373.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bis zum 30.09.2026 haben sich dort insgesamt 20.141 Einrichtungen nach NIS-2 registriert. Davon waren 13.252 wE und 6.837 bwE.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Die Gesamtzahl der NIS-2-Registrierungen (NIS-2-Registrierung im Portal + Registrierung der Nebenniederlassung/cross border) beträgt 20.373, davon:",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Das BSI geht davon aus, dass für ca. 29.500 besonders wichtige und wichtige Einrichtungen erstmals gesetzliche Pflichten entstehen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Für ca. 29.500 nach der NIS-2-Richtlinie \"besonders wichtige\" und \"wichtige\" Einrichtungen ergeben sich erstmals gesetzliche Pflichten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "assessment",
+      "text": "Die Lücke zwischen den Registrierungen und der geschätzten Zahl betroffener Einrichtungen deutet auf ein erhebliches Ansprache-Potenzial für Beratungs- und Sicherheitsangebote hin.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bis zum 30.09.2026 haben sich dort insgesamt 20.141 Einrichtungen nach NIS-2 registriert. Davon waren 13.252 wE und 6.837 bwE.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Für ca. 29.500 nach der NIS-2-Richtlinie \"besonders wichtige\" und \"wichtige\" Einrichtungen ergeben sich erstmals gesetzliche Pflichten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Pflichten der betroffenen Unternehmen",
+    "sentences": [
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "NIS-2-betroffene Unternehmen müssen geeignete, verhältnismäßige und wirksame technische und organisatorische Maßnahmen ergreifen und dokumentieren.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Unternehmen sind nach NIS-2 verpflichtet, geeignete, verhältnismäßige und wirksame technische und organisatorische Maßnahmen zu ergreifen und zu dokumentieren.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Die Verantwortung für die Umsetzung und Überwachung der Risikomanagement-Maßnahmen liegt bei der Geschäftsleitung.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Verantwortung für die Umsetzung und Überwachung liegt bei der Geschäftsleitung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Die Risikomanagementmaßnahmen umfassen mindestens zehn Maßnahmen (vgl. § 30 Absatz 2 BSIG).",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Risikomanagementmaßnahmen umfassen mindestens folgende zehn Maßnahmen (vgl. § 30 Absatz 2 BSIG)",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Besonders wichtige und wichtige Einrichtungen müssen dem BSI erhebliche Sicherheitsvorfälle melden.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Besonders wichtige Einrichtungen\" und \"wichtige Einrichtungen\" müssen dem BSI erhebliche Sicherheitsvorfälle melden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Für Sicherheitsvorfall-Meldungen gelten nach Kenntniserlangung gestufte Fristen: 24 Stunden für die frühe Erstmeldung, 72 Stunden für eine Meldung und 30 Tage für die Abschluss- oder Folgemeldung.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Meldefristen: Nach Kenntniserlangung 24 Stunden für die frühe Erstmeldung, 72 Stunden für eine Meldung und 30 Tage für Abschlussmeldung/Folgemeldung",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Die Registrierung ist spätestens drei Monate nach erstmaliger oder erneuter NIS-2-Betroffenheit fällig.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Einrichtungen müssen sich spätestens drei Monate, nachdem sie erstmals oder erneut NIS-2-betroffen sind, registrieren.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Da die Geschäftsleitung die Verantwortung trägt, sollten Vertrieb und Marketing Entscheidungsträger auf Geschäftsleitungsebene ansprechen und nicht nur IT-Verantwortliche.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Verantwortung für die Umsetzung und Überwachung liegt bei der Geschäftsleitung.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Die Risikomanagementmaßnahmen umfassen mindestens folgende zehn Maßnahmen (vgl. § 30 Absatz 2 BSIG)",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Durchsetzung durch das BSI",
+    "sentences": [
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Das BSI ist Aufsichtsbehörde für die NIS-2-betroffenen Einrichtungen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) nimmt in beiden Bereichen eine Schlüsselposition ein: zum einen als Aufsichtsbehörde für die NIS-2-betroffenen Einrichtungen",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Das BSI führt eine Durchsetzungsinitiative, in der es gezielt registrierungspflichtige Einrichtungen anspricht.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Darüber hinaus läuft aktuell eine Durchsetzungsinitiative, in der das BSI gezielt Einrichtungen anspricht, die registrierungspflichtig sind.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A14",
+      "kind": "fact",
+      "text": "Bei Versäumnissen der Registrierungspflicht hat das BSI konkrete Schritte zur Einleitung von Bußgeldverfahren eingeleitet.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Als weitere Maßnahme der Durchsetzungsinitiative sind im BSI nun auch konkrete Schritte zur Einleitung von Bußgeldverfahren bei Versäumnissen der Registrierungspflicht angelaufen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A15",
+      "kind": "assessment",
+      "text": "Die Registrierungspflicht wird also aktiv durchgesetzt; Unternehmen sollten ihren Registrierungsstatus daher zeitnah prüfen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Darüber hinaus läuft aktuell eine Durchsetzungsinitiative, in der das BSI gezielt Einrichtungen anspricht, die registrierungspflichtig sind.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Als weitere Maßnahme der Durchsetzungsinitiative sind im BSI nun auch konkrete Schritte zur Einleitung von Bußgeldverfahren bei Versäumnissen der Registrierungspflicht angelaufen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen.html",
+    "title": "NIS-2 in Zahlen",
+    "publisher": "Bundesamt für Sicherheit in der Informationstechnik",
+    "fetched_at": "2026-12-30T16:14:31+00:00",
+    "snapshot": "5ee7e50aeb8967f4"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+    "title": "Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland",
+    "publisher": "Bundesamt für Sicherheit in der Informationstechnik",
+    "fetched_at": "2026-12-30T16:14:44+00:00",
+    "snapshot": "7473578ea04e0aa8"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html",
+    "title": "NIS-2-Pflichten",
+    "publisher": "Bundesamt für Sicherheit in der Informationstechnik",
+    "fetched_at": "2026-12-30T16:14:56+00:00",
+    "snapshot": "ed89e309211350cc"
+   }
+  ],
+  "removed": [],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1461,
+   "output_tokens": 643,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Wie viele Unternehmen in Deutschland fallen unter NIS-2 und haben sich bereits beim BSI registriert?",
+     "Welche konkreten Pflichten haben NIS-2-betroffene Unternehmen in Deutschland, etwa Risikomanagement, Meldepflichten und Verantwortung der Geschäftsleitung?",
+     "Wie wird die Einhaltung der NIS-2-Pflichten in Deutschland überwacht und durchgesetzt, insbesondere durch Aufsicht, Prüfungen und Bußgelder?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: NIS-2 in Zahlen",
+   "data": {
+    "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen.html",
+    "characters": 3390
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland",
+   "data": {
+    "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+    "characters": 4093
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: NIS-2-Pflichten",
+   "data": {
+    "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html",
+    "characters": 5914
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 8796,
+   "output_tokens": 2447,
+   "model_calls": 1
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "5 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie viele Unternehmen in Deutschland fallen unter NIS-2 und haben sich bereits beim BSI registriert?",
+    "confirmed": 5,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 8824,
+   "output_tokens": 3587,
+   "model_calls": 1
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "8 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche konkreten Pflichten haben NIS-2-betroffene Unternehmen in Deutschland, etwa Risikomanagement, Meldepflichten und Verantwortung der Geschäftsleitung?",
+    "confirmed": 8,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 8822,
+   "output_tokens": 2447,
+   "model_calls": 1
+  },
+  {
+   "seq": 11,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie wird die Einhaltung der NIS-2-Pflichten in Deutschland überwacht und durchgesetzt, insbesondere durch Aufsicht, Prüfungen und Bußgelder?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 4809,
+   "output_tokens": 4823,
+   "model_calls": 1
+  },
+  {
+   "seq": 13,
+   "agent": "writer",
+   "step": "write",
+   "summary": "15 sentences from 18 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 13375,
+   "output_tokens": 5919,
+   "model_calls": 1
+  },
+  {
+   "seq": 15,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "11 sentences passed, 4 failed",
+   "data": {
+    "failed_code_checks": 1,
+    "failed_review": 3,
+    "failed": [
+     {
+      "text": "Einschließlich der Registrierungen von Nebenniederlassungen (cross border) beläuft sich die Gesamtzahl der NIS-2-Registrierungen im Stand 30.09.2026 auf 20.373.",
+      "problems": [
+       "number 30 is not in the cited quote",
+       "number 9 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Das BSI geht davon aus, dass für ca. 29.500 besonders wichtige und wichtige Einrichtungen erstmals gesetzliche Pflichten entstehen; diese Schätzung liegt deutlich über der Zahl der Registrierungen.",
+      "problems": [
+       "reviewer: Die Schätzung von ca. 29.500 Einrichtungen steht im Zitat. Der Vergleich 'deutlich über der Zahl der Registrierungen' braucht aber die Registrierungszahl (20.141), die weder im Zitat noch in dessen Umgebung für A3 vorkommt."
+      ]
+     },
+     {
+      "text": "Die Risikomanagementmaßnahmen umfassen mindestens zehn Maßnahmen, u. a. Incident Response, Business Continuity, Lieferkettensicherheit und Multi-Faktor-Authentifizierung.",
+      "problems": [
+       "reviewer: Zitat 1 nennt zehn Mindestmaßnahmen, aber die sichtbare Liste endet vor den Punkten Lieferkettensicherheit und Multi-Faktor-Authentifizierung. Diese beiden Beispiele sind im Zitat bzw. seiner Umgebung nicht belegt."
+      ]
+     },
+     {
+      "text": "Das BSI ist Aufsichtsbehörde für die NIS-2-betroffenen Einrichtungen und koordiniert zugleich als CISO Bund die Cybersicherheit der Bundesverwaltung.",
+      "problems": [
+       "reviewer: Zitat 1 belegt nur die Rolle als Aufsichtsbehörde. Die Funktion als CISO Bund, die die Cybersicherheit der Bundesverwaltung koordiniert, steht nur in der Umgebung und nicht im Zitat selbst."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5359,
+   "output_tokens": 1639,
+   "model_calls": 1
+  },
+  {
+   "seq": 17,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "4 of 4 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 4830,
+   "output_tokens": 1436,
+   "model_calls": 1
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "15 sentences passed, 0 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 0,
+    "failed": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 0, facts left: 12",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 22,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 15 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}
