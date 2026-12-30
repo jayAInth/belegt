@@ -3,7 +3,7 @@ import { createHash, randomUUID } from "node:crypto";
 import rules from "@shared/rules.json";
 import { z } from "zod";
 import { LiveError } from "../live/errors";
-import { askJson, modelFor } from "../live/llm";
+import { askJson } from "../live/llm";
 import { takeStep } from "../live/quota";
 import { open, seal } from "../live/sign";
 import { select } from "../report/passages";
@@ -198,7 +198,7 @@ async function write(input: Input<"write">, signal: AbortSignal): Promise<WriteR
   for (const f of found) for (const item of f.items) evidence[`E${++n}`] = { ...item, source: f.page.slot };
   if (n === 0) throw refuse("no_evidence");
 
-  const { data } = await ask("page_write", { today: today(), question: defuse(run.question), evidence: lines(evidence, found) }, Draft, signal);
+  const { data, usage } = await ask("page_write", { today: today(), question: defuse(run.question), evidence: lines(evidence, found) }, Draft, signal);
   const pageYears = Object.fromEntries(found.map((f) => [f.page.slot, f.years]));
   let id = 0;
   const sections = data.sections.slice(0, 6).map((s) => ({
@@ -208,7 +208,7 @@ async function write(input: Input<"write">, signal: AbortSignal): Promise<WriteR
   const report: Report = {
     question: run.question,
     title: data.title.slice(0, 200),
-    model: modelFor() ?? "",
+    model: usage.model,
     created_at: new Date().toISOString(),
     sections,
     sources: found.map(({ page: { slot: id, ...page } }) => ({ id, ...page })),
