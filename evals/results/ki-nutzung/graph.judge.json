@@ -1,0 +1,71 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "37d7ee523a3a45b9b09bcaf6ad34c5217645ab3bcd6eb3c41bde2d73ed7a57b0",
+ "usage": {
+  "input_tokens": 25923,
+  "output_tokens": 1906
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Anteil, Jahr, Land und Größengrenze stehen so in der Pressemitteilung."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Der Anstieg um 11 Prozentpunkte und der Vorjahreswert von 26 % sind direkt belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Alle drei Anteile und Größenklassen stimmen mit der Quelle überein."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Zuwächse von 16, 13 und 10 Prozentpunkten sind wörtlich belegt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die erkennbare Folgerung passt zum belegten Zuwachs, auch bei kleinen Unternehmen, und fügt keine neue Tatsache hinzu."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Einsatzbereiche und Anteile entsprechen der Formulierung der Quelle."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Technologien, Anteile und Bezugsgruppe der KI-nutzenden Unternehmen sind belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Tabelle weist 27 % insgesamt und 44 % bei Großunternehmen unter den KI-Nutzern aus."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Tabelle nennt 35 % für die Erzeugung natürlicher Sprache inklusive Programmiercode."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Marketing und Vertrieb haben mit 35 % den höchsten genannten Anteil, und die Empfehlung ist als Folgerung erkennbar."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die drei Hürden und ihre Anteile sind korrekt wiedergegeben."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Tabelle belegt 72 % bei Großunternehmen und 64 % bei kleinen Unternehmen für fehlendes Wissen."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die Quelle nennt 18 % für die Unternehmen, die den Einsatz erwogen, KI aber nicht genutzt haben."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Fehlendes Wissen (65 %) und Datenschutzbedenken (61 %) sind die größten Hürden, und die Empfehlung folgt erkennbar daraus und aus der rechtlichen Unklarheit (60 %)."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Inkompatibilität ist als Hürde belegt, und die vorsichtig formulierte Folgerung passt dazu."
+  }
+ }
+}

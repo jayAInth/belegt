@@ -1,0 +1,351 @@
+{
+ "system": "single",
+ "topic": "solar",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 24410,
+  "output_tokens": 13494,
+  "model_calls": 1
+ },
+ "report": {
+  "run_id": "e960ba54d7bd",
+  "question": "Wie entwickeln sich Solarstrom und Solarzubau in Deutschland 2026, und welche Regeln gelten für Unternehmen mit eigenen Solaranlagen?",
+  "title": "Solarstrom und Solarzubau in Deutschland 2026: Marktlage und Regeln für Unternehmen mit eigenen Solaranlagen",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:31+00:00",
+  "sections": [
+   {
+    "heading": "Erzeugung und Zubau 2026",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Im 3. Quartal 2026 wurde 12,2 % mehr Strom aus erneuerbaren Energiequellen erzeugt als im Vorjahresquartal.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+        "found": false
+       }
+      ],
+      "problems": [
+       "quote not found on S1",
+       "number 12.2 is not in the cited quote",
+       "number 2026 is not in the cited quote",
+       "number 3 is not in the cited quote"
+      ]
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Im 3. Quartal 2026 stieg der Anteil erneuerbarer Energien auf 65,4 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Anteil erneuerbarer Energien steigt auf 65,4 %",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Stromerzeugung im 3. Quartal 2026",
+        "found": false
+       }
+      ],
+      "problems": [
+       "quote not found on S1",
+       "number 3 is not in the cited quote"
+      ]
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Im November 2026 wurden bis zum 14.12.2026 für solare Strahlungsenergie 1.226,5 MW Nettozubau registriert.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der bis zum 14.12.2026 registrierte Nettozubau beträgt im aktuellsten ausgewiesenen Monat (November 2026) für solare Strahlungsenergie 1.226,5 MW.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Die Stromerzeugung aus Kohle stieg im 3. Quartal 2026 um 15,8 % gegenüber dem Vorjahresquartal, ihr Anteil lag bei 21,3 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Die in Kohlekraftwerken erzeugte Strommenge stieg im 3. Quartal 2026 um 15,8 % gegenüber dem Vorjahresquartal und machte einen Anteil von 21,3 % der gesamten inländischen Stromproduktion aus.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Die Stromexporte stiegen im 3. Quartal 2026 um 28,7 %, die Stromimporte sanken um 28,3 %.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Stromexporte steigen um 28,7 %, Stromimporte sinken um 28,3 %",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Stromerzeugung im 3. Quartal 2026",
+        "found": false
+       }
+      ],
+      "problems": [
+       "quote not found on S1",
+       "number 3 is not in the cited quote"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Regeln für Anlagenbetreiber",
+    "sentences": [
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Der Anlagenbetreiber kann seinen erzeugten EE-Strom zur Volleinspeisung, zur Eigenversorgung mit Überschusseinspeisung oder vollständig innerhalb der Kundenanlage verbrauchen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Der Anlagenbetreiber kann seinen erzeugten EE-Strom folgendermaßen nutzen:",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "zum Verbrauch des gesamten EE-Stroms innerhalb der Kundenanlage",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Die Höhe des EEG-Fördersatzes richtet sich nach dem Datum der Inbetriebnahme der Anlage.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Höhe des Fördersatzes einer EE-Anlage richtet sich nach dem Datum ihrer Inbetriebnahme.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Anlagen mit einer installierten Leistung unter 200 kW können der unentgeltlichen Abnahme zugeordnet werden, wofür keine EEG-Förderung gezahlt wird.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Der Anlagenbetreiber kann die EE-Anlage (mit einer installierten Leistung < 200 kW) der „unentgeltlichen Abnahme“ zuordnen.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Auf die Zahlung einer EEG-Förderung wird in diesem Fall vollständig verzichtet",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Ein Verstoß gegen die Pflichten zur Registrierung im Marktstammdatenregister kann eine Sanktionszahlung nach sich ziehen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Ein Verstoß gegen die Pflichten zur Registrierung im Marktstammdatenregister kann unter anderem eine Sanktionszahlung nach sich ziehen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Häufig übernimmt der beauftragte Installateur oder Verkäufer die Registrierung im Marktstammdatenregister für seine Kundinnen und Kunden.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Häufig übernimmt der beauftragte Installateur (oder Verkäufer) der Solaranlage auch die Registrierung im Marktstammdatenregister für seine Kundinnen und Kunden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Folgerungen für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Vertriebsteams sollten Registrierung im Marktstammdatenregister und Zuordnung der Veräußerungsform schon im Angebot verbindlich klären, weil Versäumnisse Sanktionszahlungen auslösen können.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Ein Verstoß gegen die Pflichten zur Registrierung im Marktstammdatenregister kann unter anderem eine Sanktionszahlung nach sich ziehen.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Häufig übernimmt der beauftragte Installateur (oder Verkäufer) der Solaranlage auch die Registrierung im Marktstammdatenregister für seine Kundinnen und Kunden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Da der Fördersatz vom Inbetriebnahmedatum abhängt, sollten Angebote den Zeitpunkt der Inbetriebnahme als Entscheidungskriterium ausweisen.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Die Höhe des Fördersatzes einer EE-Anlage richtet sich nach dem Datum ihrer Inbetriebnahme.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "assessment",
+      "text": "Im Beratungsgespräch wird die Wahl zwischen Eigenversorgung, Volleinspeisung und unentgeltlicher Abnahme am besten als Abwägung von Aufwand und Förderung dargestellt.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Der Anlagenbetreiber kann seinen erzeugten EE-Strom folgendermaßen nutzen:",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Auf die Zahlung einer EEG-Förderung wird in diesem Fall vollständig verzichtet",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A14",
+      "kind": "assessment",
+      "text": "Der fortlaufende Zubau und der steigende Anteil erneuerbarer Energien sprechen dafür, Solarlösungen für Unternehmen im Marketing als Baustein der Eigenversorgung zu positionieren.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Anteil erneuerbarer Energien steigt auf 65,4 %",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Der bis zum 14.12.2026 registrierte Nettozubau beträgt im aktuellsten ausgewiesenen Monat (November 2026) für solare Strahlungsenergie 1.226,5 MW.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+    "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:17:39+00:00",
+    "snapshot": "3c2847f8842d0367"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile",
+    "title": "EE-Statistik MaStR",
+    "publisher": "www.bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:38:46+00:00",
+    "snapshot": "87f3c4de1accbb4c"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/start.html",
+    "title": "Solaranlagen und andere EE-Anlagen",
+    "publisher": "bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:14:36+00:00",
+    "snapshot": "023ec5eaee29b42e"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 2,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: EE-Statistik MaStR",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Solaranlagen und andere EE-Anlagen",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/start.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "agent",
+   "step": "report",
+   "summary": "model call: DirectReport",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 24410,
+   "output_tokens": 13494,
+   "model_calls": 1
+  },
+  {
+   "seq": 5,
+   "agent": "agent",
+   "step": "report",
+   "summary": "14 sentences written",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "id": "ki-nutzung",
+    "question": "Wie verbreitet ist künstliche Intelligenz in deutschen Unternehmen, wofür wird sie genutzt, und was hält Unternehmen davon ab?",
+    "urls": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+      "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html",
+      "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-gegen-nutzung-kuenstliche-intelligenz.html"
+    ],
+    "checklist": [
+      {
+        "fact": "37 % der Unternehmen nutzen 2026 KI",
+        "pattern": "\\b37 ?(%|Prozent)"
+      },
+      {
+        "fact": "2025 waren es 26 % (plus 11 Prozentpunkte)",
+        "pattern": "\\b26 ?(%|Prozent)|\\b11 Prozentpunkte"
+      },
+      {
+        "fact": "73 % der Großunternehmen",
+        "pattern": "\\b73 ?(%|Prozent)"
+      },
+      {
+        "fact": "33 % der kleinen Unternehmen",
+        "pattern": "\\b33 ?(%|Prozent)"
+      },
+      {
+        "fact": "Einsatz in Marketing oder Vertrieb 35 %",
+        "pattern": "(Marketing|Vertrieb).{0,80}\\b35 ?(%|Prozent)|\\b35 ?(%|Prozent).{0,80}(Marketing|Vertrieb)"
+      },
+      {
+        "fact": "Fehlendes Wissen 65 %",
+        "pattern": "\\b65 ?(%|Prozent)"
+      },
+      {
+        "fact": "Datenschutzbedenken 61 %",
+        "pattern": "\\b61 ?(%|Prozent)"
+      },
+      {
+        "fact": "Unklare rechtliche Folgen 60 %",
+        "pattern": "\\b60 ?(%|Prozent)"
+      }
+    ]
+  },
+  {
+    "id": "e-flotte",
+    "question": "Wie entwickelt sich der Absatz von Elektroautos an gewerbliche Halter in Deutschland im Vergleich zu privaten Käufern?",
+    "urls": [
+      "https://www.kba.de/DE/Statistik/Elektromobilitaet/elektromobilitaet_node.html",
+      "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2026/pm_48_2026_fahrzeugzulassungen_11_2026.pdf?__blob=publicationFile&v=8",
+      "https://www.kba.de/DE/Presse/Pressemitteilungen/Nr1Segmente/2026/pm49_2026_nr1_seg_11_26_komplett.html"
+    ],
+    "checklist": [
+      {
+        "fact": "BEV-Anteil bei gewerblichen Haltern 28,3 %",
+        "pattern": "\\b28,3 ?(%|Prozent)"
+      },
+      {
+        "fact": "BEV-Anteil bei privaten Neuzulassungen 52,2 %",
+        "pattern": "\\b52,2 ?(%|Prozent)"
+      },
+      {
+        "fact": "Plug-in-Hybride bei gewerblichen Haltern 14,8 %",
+        "pattern": "\\b14,8 ?(%|Prozent)"
+      },
+      {
+        "fact": "Gewerbliche Neuzulassungen minus 5,6 %",
+        "pattern": "\\b5,6 ?(%|Prozent)"
+      },
+      {
+        "fact": "Private Neuzulassungen plus 23,5 %",
+        "pattern": "\\b23,5 ?(%|Prozent)"
+      },
+      {
+        "fact": "261.709 neue Pkw im November 2026",
+        "pattern": "\\b261[. ]709\\b"
+      },
+      {
+        "fact": "BEV-Anteil an allen neuen Pkw 38,0 %",
+        "pattern": "\\b38(,0)? ?(%|Prozent)"
+      },
+      {
+        "fact": "Elektroantrieb im Kfz-Bestand 6,6 %",
+        "pattern": "Bestand.{0,120}\\b6,6 ?(%|Prozent)|\\b6,6 ?(%|Prozent).{0,120}[Bb]estand"
+      }
+    ]
+  },
+  {
+    "id": "e-rechnung",
+    "question": "Ab wann müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen ausstellen und empfangen, und welche Ausnahmen gelten?",
+    "urls": [
+      "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+      "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/recht/die-neue-erechnung-ab-2025-6260168"
+    ],
+    "checklist": [
+      {
+        "fact": "Empfang seit 1. Januar 2025 Pflicht",
+        "pattern": "1\\. ?(Januar|1\\.) ?2025.{0,160}(empf|Empf)|([Ee]mpf).{0,160}1\\. ?(Januar|1\\.) ?2025"
+      },
+      {
+        "fact": "Übergang für alle bis Ende 2026",
+        "pattern": "Ende 2026|31\\. ?(Dezember|12\\.) ?2026|2025 und 2026"
+      },
+      {
+        "fact": "Grenze 800.000 Euro Vorjahresumsatz",
+        "pattern": "800[. ]000"
+      },
+      {
+        "fact": "Pflicht für alle erfassten Umsätze ab 2028",
+        "pattern": "\\b2028\\b|Ende 2027|31\\. ?(Dezember|12\\.) ?2027"
+      },
+      {
+        "fact": "Ausnahme Kleinbeträge bis 250 Euro",
+        "pattern": "\\b250 ?(Euro|€)|Kleinbetr"
+      },
+      {
+        "fact": "Ausnahme Kleinunternehmer beim Ausstellen",
+        "pattern": "Kleinunternehmer"
+      },
+      {
+        "fact": "Einfaches PDF ist keine E-Rechnung",
+        "pattern": "PDF"
+      },
+      {
+        "fact": "E-Mail-Postfach genügt für den Empfang",
+        "pattern": "E-?Mail-?(Postfach|Konto|Adresse)"
+      }
+    ]
+  },
+  {
+    "id": "nis-2",
+    "question": "Wie viele Unternehmen in Deutschland sind von NIS-2 betroffen und registriert, welche Pflichten haben sie, und wie wird die Einhaltung durchgesetzt?",
+    "urls": [
+      "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen.html",
+      "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+      "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-Pflichten/nis-2-pflichten_node.html"
+    ],
+    "checklist": [
+      {
+        "fact": "Rund 29.500 betroffene Einrichtungen",
+        "pattern": "\\b29[. ]500\\b"
+      },
+      {
+        "fact": "20.141 registrierte Einrichtungen",
+        "pattern": "\\b20[. ]141\\b"
+      },
+      {
+        "fact": "13.252 wichtige Einrichtungen",
+        "pattern": "\\b13[. ]252\\b"
+      },
+      {
+        "fact": "6.837 besonders wichtige Einrichtungen",
+        "pattern": "\\b6[. ]837\\b"
+      },
+      {
+        "fact": "Verarbeitendes Gewerbe 4.739 Registrierungen",
+        "pattern": "\\b4[. ]739\\b"
+      },
+      {
+        "fact": "Registrierung binnen drei Monaten",
+        "pattern": "(drei|3) Monate"
+      },
+      {
+        "fact": "Erstmeldung binnen 24 Stunden",
+        "pattern": "\\b24[ -]Stunden"
+      },
+      {
+        "fact": "Bußgeldverfahren sind angelaufen",
+        "pattern": "Bußgeld"
+      }
+    ]
+  },
+  {
+    "id": "waermepumpen",
+    "question": "Wie stark setzen sich Wärmepumpen im deutschen Wohnungsneubau durch, und in welchen Gebäudearten gibt es noch Potenzial?",
+    "urls": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_N038_31_51.html",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/06/PD25_N031_31_51.html",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html"
+    ],
+    "checklist": [
+      {
+        "fact": "73,6 % der 2025 fertiggestellten Wohngebäude",
+        "pattern": "\\b73,6 ?(%|Prozent)"
+      },
+      {
+        "fact": "69,4 % im Jahr 2024",
+        "pattern": "\\b69,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "31,4 % im Jahr 2015",
+        "pattern": "\\b31,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "77,9 % der Einfamilienhäuser",
+        "pattern": "\\b77,9 ?(%|Prozent)"
+      },
+      {
+        "fact": "52,7 % bei drei oder mehr Wohnungen",
+        "pattern": "\\b52,7 ?(%|Prozent)"
+      },
+      {
+        "fact": "83,0 % der Genehmigungen 2025",
+        "pattern": "\\b83(,0)? ?(%|Prozent)"
+      },
+      {
+        "fact": "Erdgas 10,5 % der Fertigstellungen",
+        "pattern": "\\b10,5 ?(%|Prozent)"
+      },
+      {
+        "fact": "Bestand: 53,9 % heizen mit Gas",
+        "pattern": "\\b53,9 ?(%|Prozent)"
+      }
+    ]
+  },
+  {
+    "id": "solar",
+    "question": "Wie entwickeln sich Solarstrom und Solarzubau in Deutschland 2026, und welche Regeln gelten für Unternehmen mit eigenen Solaranlagen?",
+    "urls": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/start.html"
+    ],
+    "checklist": [
+      {
+        "fact": "Photovoltaik plus 19,9 % im 3. Quartal 2026",
+        "pattern": "\\b19,9 ?(%|Prozent)"
+      },
+      {
+        "fact": "Photovoltaik-Anteil 26,4 %",
+        "pattern": "\\b26,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "Anteil erneuerbarer Energien 65,4 %",
+        "pattern": "\\b65,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "Vorjahresanteil Photovoltaik 24,4 %",
+        "pattern": "\\b24,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "Registrierung im Marktstammdatenregister binnen eines Monats",
+        "pattern": "(ein(en|es|em)?|1) Monat"
+      },
+      {
+        "fact": "Einspeisevergütung bis 100 kW",
+        "pattern": "\\b100 ?(kW|Kilowatt)"
+      },
+      {
+        "fact": "Eigenversorgung und Überschusseinspeisung möglich",
+        "pattern": "Eigenversorgung|Eigenverbrauch|Überschusseinspeisung"
+      },
+      {
+        "fact": "Direktvermarktung oder Marktprämie",
+        "pattern": "Direktvermark|Marktprämie"
+      }
+    ]
+  },
+  {
+    "id": "insolvenzen",
+    "held_out": true,
+    "question": "Wie entwickeln sich Unternehmensinsolvenzen in Deutschland 2026, und in welchen Branchen ist das Ausfallrisiko für Lieferanten am höchsten?",
+    "urls": [
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_325_52411.html"
+    ],
+    "checklist": [
+      {
+        "fact": "September 2026 plus 13,4 %",
+        "pattern": "\\b13,4 ?(%|Prozent)"
+      },
+      {
+        "fact": "19 452 Fälle in den ersten drei Quartalen",
+        "pattern": "\\b19[. ]452\\b"
+      },
+      {
+        "fact": "Plus 7,3 % in den ersten drei Quartalen",
+        "pattern": "\\b7,3 ?(%|Prozent)"
+      },
+      {
+        "fact": "Forderungen 29,8 Milliarden Euro",
+        "pattern": "\\b29,8 ?(Milliarden|Mrd)"
+      },
+      {
+        "fact": "Vorjahr 40,1 Milliarden Euro",
+        "pattern": "\\b40,1 ?(Milliarden|Mrd)"
+      },
+      {
+        "fact": "Verkehr und Lagerei 108,9 je 10 000",
+        "pattern": "\\b108,9\\b"
+      },
+      {
+        "fact": "Gastgewerbe 89,3 je 10 000",
+        "pattern": "\\b89,3\\b"
+      },
+      {
+        "fact": "Baugewerbe 80,9 je 10 000",
+        "pattern": "\\b80,9\\b"
+      }
+    ]
+  },
+  {
+    "id": "glasfaser",
+    "held_out": true,
+    "question": "Wie weit ist der Glasfaserausbau in Deutschland, wer baut aus, und wo liegt noch Potenzial für Anbieter?",
+    "urls": [
+      "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser",
+      "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland",
+      "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250730_Doppelausbau.html"
+    ],
+    "checklist": [
+      {
+        "fact": "52,1 % der Haushalte Ende Juni 2026",
+        "pattern": "\\b52,1 ?(%|Prozent)"
+      },
+      {
+        "fact": "35,7 % Mitte 2024",
+        "pattern": "\\b35,7 ?(%|Prozent)"
+      },
+      {
+        "fact": "302 Unternehmen melden Glasfaser",
+        "pattern": "\\b302\\b"
+      },
+      {
+        "fact": "88 % ohne Förderung oder 12 % gefördert",
+        "pattern": "\\b(88|12) ?(%|Prozent)"
+      },
+      {
+        "fact": "15,1 Mio. unversorgte Haushalte in Städten",
+        "pattern": "\\b15,1 ?(Mio|Million)"
+      },
+      {
+        "fact": "2,9 Mio. unversorgte Haushalte auf dem Land",
+        "pattern": "\\b2,9 ?(Mio|Million)"
+      },
+      {
+        "fact": "Drei Kategorien mit fast 80 % der Versorgung",
+        "pattern": "\\b80 ?(%|Prozent)"
+      },
+      {
+        "fact": "539 gemeldete Fälle von Doppelausbau",
+        "pattern": "\\b539\\b"
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "2c0b3148245feb54f869e0855c8e2e0c95cb0ef732d6554c05c405721967a433",
+ "usage": {
+  "input_tokens": 29551,
+  "output_tokens": 2542
+ },
+ "grades": {
+  "A1": {
+   "grade": "partly",
+   "reason": "Der Stichtag 1. Januar 2028 und das Ende der Übergangsregelungen sind belegt, aber die pauschale Ausstellungspflicht lässt das „grundsätzlich“ und die Ausnahmen (z. B. Kleinunternehmer) weg."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Der Satz steht wörtlich im Ausschnitt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Grenze, Bezugsjahr und Frist entsprechen dem Ausschnitt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die FAQ nennen genau diese Regelung mit denselben Daten."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die besondere EDI-Übergangsregelung bis Ende 2027 ist ausdrücklich genannt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Der Satz steht wörtlich im Ausschnitt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die FAQ belegen Pflicht, Datum und das Ausreichen eines E-Mail-Postfachs."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Beide Seiten belegen, dass die Übergangsregelungen nur die Ausstellung betreffen und beim Empfang keine Ausnahmen vorgesehen sind."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Der Ausschnitt nennt B2C und derzeit grenzüberschreitende B2B-Umsätze als nicht erfasst."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Ausnahme für nach § 4 Nr. 8 bis 29 UStG steuerfreie Umsätze steht so im Ausschnitt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Betrag, Vorschriften und Formate entsprechen dem Ausschnitt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die FAQ nennen Leistungen von Kleinunternehmern nach § 34a UStDV als von der E-Rechnungsausstellung ausgenommen."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die FAQ führen diese Ausnahme ausdrücklich auf."
+  },
+  "A15": {
+   "grade": "partly",
+   "reason": "Die fehlende Übergangsfrist beim Empfang ist belegt, doch die Einordnung als die unmittelbar relevante Pflicht blendet die für Unternehmen über 800.000 Euro ab 1. Januar 2027 greifende Ausstellungspflicht aus."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und stützt sich auf den belegten Wegfall der Übergangsregelung für 2027 oberhalb der Umsatzgrenze."
+  },
+  "A17": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt erkennbar aus der belegten Nichterfassung von B2C- und grenzüberschreitenden Umsätzen."
+  }
+ }
+}

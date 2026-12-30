@@ -1,0 +1,364 @@
+{
+ "system": "single",
+ "topic": "glasfaser",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 8360,
+  "output_tokens": 9840,
+  "model_calls": 1
+ },
+ "report": {
+  "run_id": "6268f1dbb8b9",
+  "question": "Wie weit ist der Glasfaserausbau in Deutschland, wer baut aus, und wo liegt noch Potenzial für Anbieter?",
+  "title": "Glasfaserausbau in Deutschland: Stand, Akteure und Potenzial",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:31+00:00",
+  "sections": [
+   {
+    "heading": "Stand des Ausbaus",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Ende Juni 2026 hatten 52,1 % der Haushalte Zugang zu einem Glasfaseranschluss.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Ende Juni 2026 hatten 52,1 % der Haushalte Zugang zu einem Glasfaseranschluss.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Bis Mitte 2024 wurde die Versorgung der privaten Haushalte innerhalb von zwei Jahren auf rund 35,7 % nahezu verdoppelt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Das entspricht einem Zuwachs von 1,8 Mio. Haushalten pro Halbjahr.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Das entspricht einem Zuwachs von 1,8 Mio. Haushalten pro Halbjahr.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Wer baut aus",
+    "sentences": [
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Insgesamt haben 302 Telekommunikationsunternehmen eine Glasfaserversorgung an den Breitbandatlas des Bundes gemeldet.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Insgesamt haben 302 Telekommunikationsunternehmen eine Glasfaserversorgung an den Breitbandatlas des Bundes gemeldet.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Die drei Kategorien „Incumbent“, „Stadtwerke“ (> 10.000 Anschlüsse) und „Investorenmodelle“ realisieren zusammen fast 80 % der aktuellen Glasfaserversorgung.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die drei Kategorien „Incumbent“, „Stadtwerke“ (> 10.000 Anschlüsse) und „Investorenmodelle“ realisieren zusammen fast 80 % der aktuellen Glasfaserversorgung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Demgegenüber versorgen knapp zwei Drittel der Unternehmen (196) jeweils weniger als 10.000 Haushalte und leisten zusammen etwas mehr als 3 % der Glasfaserversorgung.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Demgegenüber versorgen knapp zwei Drittel der Unternehmen (196) jeweils weniger als 10.000 Haushalte und leisten zusammen etwas mehr als 3 % der Glasfaserversorgung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Der Anteil des geförderten Ausbaus an der bisherigen Glasfaserversorgung liegt bei knapp 12 % der Adressen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Anteil des geförderten Ausbaus an der bisherigen Glasfaserversorgung liegt bei knapp 12 % der Adressen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Die übrigen rund 88 % der Anschlüsse wurden ohne staatliche Förderung ausgebaut.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die übrigen rund 88 % der Anschlüsse wurden ohne staatliche Förderung ausgebaut.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Die Kategorien „Incumbent“ und „Private Energieversorger“ decken im Durchschnitt lediglich rund 45 % bzw. 56 % der Haushalte einer Gemeinde ab.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Demgegenüber decken die Kategorien „Incumbent“ und „Private Energieversorger“ im Durchschnitt lediglich rund 45 % bzw. 56 % der Haushalte einer Gemeinde ab.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Wo Potenzial liegt",
+    "sentences": [
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "In ländlichen Gebieten sind noch 2,9 Mio. Haushalte unversorgt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Dort wird ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Dort wird ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Oftmals entscheiden sich Haushalte trotz verfügbarem Glasfaseranschluss dagegen, einen Anschluss zu buchen; das liegt zum Teil an fehlenden Informationen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Oftmals entscheiden sie sich jedoch dagegen, einen Anschluss zu buchen; das liegt zum Teil an fehlenden Informationen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Einschätzung für Anbieter",
+    "sentences": [
+     {
+      "id": "A14",
+      "kind": "assessment",
+      "text": "Für private Anbieter liegt das größte verbleibende eigenwirtschaftliche Potenzial vermutlich in städtischen und halbstädtischen Gemeinden, während der ländliche Raum stark über die Förderung erschlossen wird.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Der Großteil der Haushalte ohne Glasfaserversorgung liegt in städtischen (15,1 Mio.) und halbstädtischen Gemeinden (8,9 Mio.).",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Dort wird ein großer Teil der noch unversorgten Adressen in absehbarer Zeit durch die Förderung erschlossen werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A15",
+      "kind": "assessment",
+      "text": "Unternehmen mit geringer Abdeckung pro Gemeinde, insbesondere Incumbents, lassen Spielraum; Kooperationen oder Übernahmen kleiner Anbieter können zugleich die hohe Fragmentierung des Marktes verringern.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen der Kategorie „Incumbent“ bleiben am weitesten hinter dem eigenwirtschaftlichen Ausbaupotenzial zurück und erschließen häufiger Haushalte, die bereits über einen gigabitfähigen Kabelfernsehanschluss (HFC) verfügen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Demgegenüber versorgen knapp zwei Drittel der Unternehmen (196) jeweils weniger als 10.000 Haushalte und leisten zusammen etwas mehr als 3 % der Glasfaserversorgung.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A16",
+      "kind": "assessment",
+      "text": "Da viele Haushalte trotz verfügbarem Anschluss nicht buchen, dürften Vertrieb und Marketing mit neutraler Aufklärung über die Vorteile von Glasfaser eine wirksame Hebelwirkung haben.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Oftmals entscheiden sie sich jedoch dagegen, einen Anschluss zu buchen; das liegt zum Teil an fehlenden Informationen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A17",
+      "kind": "assessment",
+      "text": "In Gebieten, in denen nur ein Netz wirtschaftlich ist, besteht das Risiko von Doppelausbau; Anbieter sollten die Wettbewerbssituation vor Ausbauentscheidungen sorgfältig prüfen, da stärkere staatliche Eingriffe derzeit nicht vorgesehen sind.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Infrastrukturwettbewerb kann in Gebieten, in denen nur ein Ausbau eines einzigen Glasfasernetzes wirtschaftlich ist, zu ineffizienten Marktergebnissen führen.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Für stärkere Markteingriffe sieht die Bundesnetzagentur jedoch aktuell keine Grundlage.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser",
+    "title": "Glasfaser",
+    "publisher": "Bundesministerium für Digitales und Staatsmodernisierung",
+    "fetched_at": "2026-12-30T16:37:16+00:00",
+    "snapshot": "6ccf6f32bf676c14"
+   },
+   {
+    "id": "S2",
+    "url": "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland",
+    "title": "Neuer Bericht zum Stand des Glasfaserausbaus in Deutschland",
+    "publisher": "Bundesministerium für Digitales und Staatsmodernisierung",
+    "fetched_at": "2026-12-30T16:37:19+00:00",
+    "snapshot": "e2f69e0c1019c012"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250730_Doppelausbau.html",
+    "title": "Bundesnetzagentur veröffentlicht Abschlussbericht zum Doppelausbau-Monitoring",
+    "publisher": "bundesnetzagentur.de",
+    "fetched_at": "2026-12-30T16:37:16+00:00",
+    "snapshot": "137609d179e39d66"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Glasfaser",
+   "data": {
+    "url": "https://bmds.bund.de/themen/digitale-infrastrukturen/glasfaser"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 2,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Neuer Bericht zum Stand des Glasfaserausbaus in Deutschland",
+   "data": {
+    "url": "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/neuer-bericht-zum-stand-des-glasfaserausbaus-in-deutschland"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Bundesnetzagentur veröffentlicht Abschlussbericht zum Doppelausbau-Monitoring",
+   "data": {
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250730_Doppelausbau.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "agent",
+   "step": "report",
+   "summary": "model call: DirectReport",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 8360,
+   "output_tokens": 9840,
+   "model_calls": 1
+  },
+  {
+   "seq": 5,
+   "agent": "agent",
+   "step": "report",
+   "summary": "17 sentences written",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

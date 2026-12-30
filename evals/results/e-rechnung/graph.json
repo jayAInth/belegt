@@ -1,0 +1,601 @@
+{
+ "system": "graph",
+ "topic": "e-rechnung",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 59226,
+  "output_tokens": 27516,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "85da99f7e027",
+  "question": "Ab wann müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen ausstellen und empfangen, und welche Ausnahmen gelten?",
+  "title": "E-Rechnungspflicht im deutschen B2B-Geschäft: Fristen, Empfang und Ausnahmen",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Ausstellungspflicht und Fristen",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Ausstellen müssen Unternehmen inländische B2B-E-Rechnungen spätestens ab dem 1. Januar 2028; zu diesem Zeitpunkt enden die Übergangsregelungen für alle Unternehmen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Spätestens ab dem 1. Januar 2028 wird die E-Rechnung für die von der gesetzlichen Verpflichtung erfassten inländischen B2B-Umsätze grundsätzlich verbindlich.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Unternehmen mit einem Gesamtumsatz von mehr als 800.000 Euro im Jahr 2026 können die allgemeine Übergangsregelung für 2027 nicht mehr in Anspruch nehmen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen mit einem Gesamtumsatz von mehr als 800.000 Euro im Jahr 2026 können die allgemeine Übergangsregelung für 2027 nicht mehr in Anspruch nehmen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Unternehmen mit einem Vorjahresumsatz von nicht mehr als 800.000 Euro können die allgemeine Übergangsregelung grundsätzlich noch bis zum 31. Dezember 2027 nutzen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen mit einem Vorjahresumsatz von nicht mehr als 800.000 Euro können die Übergangsregelung grundsätzlich noch bis zum 31. Dezember 2027 nutzen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Für Umsätze vor dem 1. Januar 2027 kann eine bis zum 30. Juni 2027 ausgestellte und übermittelte Rechnung als sonstige Rechnung erteilt werden.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Um den Übergang zur E‑Rechnung zu erleichtern, kann eine bis zum 30. Juni 2027 ausgestellte und übermittelte Rechnung über einen vor dem 1. Januar 2027 ausgeführten Umsatz auch als sonstige Rechnung erteilt werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Eine besondere Übergangsregelung gilt bis Ende 2027 für bestimmte Rechnungen, die mittels elektronischem Datenaustausch (EDI) übermittelt werden.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Eine besondere Übergangsregelung besteht bis Ende 2027 außerdem für bestimmte Rechnungen, die mittels elektronischem Datenaustausch (EDI) übermittelt werden.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Empfangspflicht",
+    "sentences": [
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Inländische Unternehmer müssen grundsätzlich bereits seit dem 1. Januar 2025 in der Lage sein, E-Rechnungen zu empfangen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Inländische Unternehmer müssen grundsätzlich bereits seit dem 1. Januar 2025 in der Lage sein, E-Rechnungen zu empfangen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Ein Unternehmen muss seit dem 1. Januar 2025 den Empfang einer E-Rechnung sicherstellen; dafür reicht bereits ein E-Mail-Postfach aus.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Allerdings muss ein Unternehmen seit dem 1. Januar 2025 den Empfang einer E-Rechnung sicherstellen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Die Übergangsregelungen betreffen nur die Ausstellung, nicht den Empfang, und für den Empfang sind keine Ausnahmen vorgesehen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die Übergangsregelungen betreffen die Ausstellung, nicht jedoch den Empfang von E-Rechnungen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Inländische Unternehmer müssen grundsätzlich bereits seit dem 1. Januar 2025 in der Lage sein, E-Rechnungen zu empfangen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Es sind keine Ausnahmen vorgesehen, da solche immer auch zu Abgrenzungsproblemen und damit einer Verkomplizierung des Steuerrechts führen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Ausnahmen von der Ausstellungspflicht",
+    "sentences": [
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Nicht erfasst sind insbesondere Umsätze an private Endverbraucher (B2C) sowie derzeit grenzüberschreitende B2B-Umsätze.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Nicht unter die verpflichtende E-Rechnungsstellung fallen insbesondere Umsätze an private Endverbraucher (B2C) sowie derzeit grenzüberschreitende B2B-Umsätze.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Ausgenommen sind Rechnungen über Umsätze, die nach § 4 Nummer 8 bis 29 UStG steuerfrei sind.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Ebenfalls ausgenommen sind Rechnungen über Umsätze, die nach § 4 Nummer 8 bis 29 UStG steuerfrei sind.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "Kleinbetragsrechnungen nach § 33 UStDV bis 250 Euro dürfen als sonstige Rechnung übermittelt werden, etwa in Papierform oder als PDF; für Fahrausweise nach § 34 UStDV gilt dieselbe Ausnahme.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Kleinbetragsrechnungen im Sinne des § 33 UStDV mit einem Gesamtbetrag von bis zu 250 Euro können weiterhin als sonstige Rechnung übermittelt werden, beispielsweise in Papierform oder als PDF-Rechnung.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Das Gleiche gilt für Fahrausweise im Sinne des § 34 UStDV.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Leistungen von Kleinunternehmern sind nach § 34a UStDV ausgenommen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Leistungen, die von Kleinunternehmern erbracht werden (§ 34a UStDV),",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Leistungen an juristische Personen, die keine Unternehmer sind, müssen nicht als E-Rechnung ausgestellt werden.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Leistungen an juristische Personen, die nicht Unternehmer sind",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Folgerungen für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A15",
+      "kind": "assessment",
+      "text": "Für B2B-Vertrieb und Marketing ist die Empfangsbereitschaft die unmittelbar relevante Pflicht, weil dafür keine Übergangsfrist gilt.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Inländische Unternehmer müssen grundsätzlich bereits seit dem 1. Januar 2025 in der Lage sein, E-Rechnungen zu empfangen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Die Übergangsregelungen betreffen die Ausstellung, nicht jedoch den Empfang von E-Rechnungen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Es sind keine Ausnahmen vorgesehen, da solche immer auch zu Abgrenzungsproblemen und damit einer Verkomplizierung des Steuerrechts führen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A16",
+      "kind": "assessment",
+      "text": "Anbieter sollten die Umsatzgrenze ihrer Kunden kennen, da für Kunden oberhalb dieser Grenze die Übergangsregelung für 2027 entfällt.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Unternehmen mit einem Gesamtumsatz von mehr als 800.000 Euro im Jahr 2026 können die allgemeine Übergangsregelung für 2027 nicht mehr in Anspruch nehmen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Unternehmen mit einem Vorjahresumsatz von nicht mehr als 800.000 Euro können die Übergangsregelung grundsätzlich noch bis zum 31. Dezember 2027 nutzen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A17",
+      "kind": "assessment",
+      "text": "Im Angebotsprozess lohnt sich eine Prüfung je Kundensegment, weil B2C- und grenzüberschreitende Umsätze nicht erfasst sind.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Nicht unter die verpflichtende E-Rechnungsstellung fallen insbesondere Umsätze an private Endverbraucher (B2C) sowie derzeit grenzüberschreitende B2B-Umsätze.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+    "title": "Fragen und Antworten zur Einführung der obligatorischen (verpflichtenden) E-Rechnung zum 1. Januar 2025",
+    "publisher": "Bundesministerium der Finanzen",
+    "fetched_at": "2026-12-30T16:20:09+00:00",
+    "snapshot": "bd88a69ae3789ddf"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/recht/die-neue-erechnung-ab-2025-6260168",
+    "title": "Die neue E-Rechnung seit 01.01.2025: Wichtige Informationen für den B2B-Bereich",
+    "publisher": "IHK Köln",
+    "fetched_at": "2026-12-30T16:14:23+00:00",
+    "snapshot": "61427fe5b40f9ed6"
+   }
+  ],
+  "removed": [
+   {
+    "id": "A14",
+    "kind": "fact",
+    "text": "Wo keine umsatzsteuerliche Rechnungspflicht besteht, ist die Ausstellung einer Rechnung regelmäßig freiwillig.",
+    "citations": [
+     {
+      "source": "S1",
+      "quote": "In diesen Fällen ist die Ausstellung einer Rechnung aus umsatzsteuerlicher Sicht regelmäßig freiwillig.",
+      "found": true
+     }
+    ],
+    "problems": [
+     "reviewer: Das Zitat bezieht sich nur auf die Fälle, die direkt davor genannt werden: Rechnungen an Endverbraucher (B2C) und 'viele' steuerfreie Umsätze nach § 4 Nr. 8 bis 29 UStG. Der Satz verallgemeinert dies auf 'wo keine umsatzsteuerliche Rechnungspflicht besteht' insgesamt. Diese Ausweitung auf alle Fälle ohne Pflicht wird vom Zitat nicht getragen."
+    ]
+   }
+  ],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1457,
+   "output_tokens": 802,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Ab welchem Datum müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen ausstellen (Ausstellungspflicht), und welche Übergangsfristen oder Stufen gelten dafür je nach Unternehmensgröße?",
+     "Ab welchem Datum müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen empfangen und verarbeiten (Empfangspflicht)?",
+     "Welche Ausnahmen von der E-Rechnungspflicht gelten in Deutschland, etwa für Kleinbetragsrechnungen, Rechnungen an Endverbraucher oder steuerfreie Umsätze?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Fragen und Antworten zur Einführung der obligatorischen (verpflichtenden) E-Rechnung zum 1. Januar 2025",
+   "data": {
+    "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+    "characters": 31740
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Die neue E-Rechnung seit 01.01.2025: Wichtige Informationen für den B2B-Bereich",
+   "data": {
+    "url": "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/recht/die-neue-erechnung-ab-2025-6260168",
+    "characters": 14500
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9103,
+   "output_tokens": 3956,
+   "model_calls": 1
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "6 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Ab welchem Datum müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen ausstellen (Ausstellungspflicht), und welche Übergangsfristen oder Stufen gelten dafür je nach Unternehmensgröße?",
+    "confirmed": 6,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9060,
+   "output_tokens": 1386,
+   "model_calls": 1
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "3 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Ab welchem Datum müssen Unternehmen in Deutschland im B2B-Geschäft E-Rechnungen empfangen und verarbeiten (Empfangspflicht)?",
+    "confirmed": 3,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9106,
+   "output_tokens": 3935,
+   "model_calls": 1
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "8 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche Ausnahmen von der E-Rechnungspflicht gelten in Deutschland, etwa für Kleinbetragsrechnungen, Rechnungen an Endverbraucher oder steuerfreie Umsätze?",
+    "confirmed": 8,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 11,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 4450,
+   "output_tokens": 6790,
+   "model_calls": 1
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "17 sentences from 16 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 13,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 18213,
+   "output_tokens": 6940,
+   "model_calls": 1
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "15 sentences passed, 2 failed",
+   "data": {
+    "failed_code_checks": 1,
+    "failed_review": 1,
+    "failed": [
+     {
+      "text": "Unternehmen mit einem Gesamtumsatz von mehr als 800.000 Euro im Jahr 2026 können die allgemeine Übergangsregelung für 2027 nicht mehr in Anspruch nehmen und müssen ab dem 1. Januar 2027 für betroffene inländische B2B-Umsätze E-Rechnungen ausstellen, sofern keine Ausnahme greift.",
+      "problems": [
+       "number 1 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Wo keine umsatzsteuerliche Rechnungspflicht besteht, ist die Ausstellung einer Rechnung regelmäßig freiwillig.",
+      "problems": [
+       "reviewer: Die Quelle sagt Freiwilligkeit nur für die genannten Fälle B2C-Umsätze und steuerfreie Umsätze. Der Satz verallgemeinert auf alle Fälle ohne Rechnungspflicht; diese Bezugsgruppe ist breiter als die im Zitat genannte."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 15,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 4631,
+   "output_tokens": 1942,
+   "model_calls": 1
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "1 of 2 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 17,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 3206,
+   "output_tokens": 1765,
+   "model_calls": 1
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "16 sentences passed, 1 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 1,
+    "failed": [
+     {
+      "text": "Wo keine umsatzsteuerliche Rechnungspflicht besteht, ist die Ausstellung einer Rechnung regelmäßig freiwillig.",
+      "problems": [
+       "reviewer: Das Zitat bezieht sich nur auf die Fälle, die direkt davor genannt werden: Rechnungen an Endverbraucher (B2C) und 'viele' steuerfreie Umsätze nach § 4 Nr. 8 bis 29 UStG. Der Satz verallgemeinert dies auf 'wo keine umsatzsteuerliche Rechnungspflicht besteht' insgesamt. Diese Ausweitung auf alle Fälle ohne Pflicht wird vom Zitat nicht getragen."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 1, facts left: 13",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 16 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

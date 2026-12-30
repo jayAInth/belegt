@@ -1,0 +1,67 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "a91c25c85a12d2c520d764d4688b24e974b47c5f008f46c671935c0be17b2614",
+ "usage": {
+  "input_tokens": 26524,
+  "output_tokens": 1669
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Anteil, Grundgesamtheit, Jahr und Heiznutzung stehen wörtlich in der Pressemitteilung."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die 31,4 % für Wärmepumpen im Jahr 2015 sind direkt belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Die 83,0 % der 2025 genehmigten Wohngebäude sind direkt belegt."
+  },
+  "A4": {
+   "grade": "partly",
+   "reason": "Die hohe Verbreitung im Neubau ist belegt, die als Tatsache formulierte Verlagerung des Wettbewerbs auf Systemlösungen und Beratung hat aber keine Grundlage in den Ausschnitten."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Beide Anteile für Ein- und Zweifamilienhäuser 2025 stehen wörtlich im Ausschnitt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die 52,7 % für Neubauten mit drei oder mehr Wohnungen sind direkt belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die Einschätzung folgt erkennbar aus dem deutlich niedrigeren Anteil bei Gebäuden mit drei oder mehr Wohnungen (52,7 % gegenüber rund 78 %)."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Erdgas als zweitwichtigste Hauptenergiequelle mit 10,5 % ist direkt belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Der Anteil von 2,2 % bei den genehmigten Wohngebäuden ist direkt belegt."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Rang und Anteil der Fernwärme von 8,3 % stehen im Ausschnitt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die 53,9 % laut Zensus 2022 sind direkt belegt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die 24,7 % für Heizöl laut Zensus 2022 sind direkt belegt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die 4,2 % samt Energiearten und Hinweis auf Wärmepumpen stehen im Ausschnitt."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die als wahrscheinlich gekennzeichnete Folgerung und Empfehlung stützen sich auf die belegte Dominanz von Gas und Heizöl im Bestand."
+  }
+ }
+}

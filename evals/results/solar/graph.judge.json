@@ -1,0 +1,83 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "65c44fca0d912c41e44db8164cac9504beb06b1681bf1e22da81ff123403cf3e",
+ "usage": {
+  "input_tokens": 34018,
+  "output_tokens": 2315
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Der Anstieg der PV-Stromerzeugung um 19,9 % gegenüber dem Vorjahresquartal steht wörtlich in der Quelle."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die Anteile von 26,4 % für Photovoltaik und 28,3 % für Windkraft samt Rangfolge sind belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Der Anteil von 26,4 % und Rang zwei sind direkt belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Höchstwert für ein 3. Quartal und die beiden genannten Ursachen stehen so in der Destatis-Meldung."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Anstieg um 12,2 % und Anteil von 65,4 % der erneuerbaren Stromerzeugung sind belegt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Quelle nennt vorläufige Ergebnisse von Destatis für das 3. Quartal 2026."
+  },
+  "A7": {
+   "grade": "partly",
+   "reason": "Die Zahlen stimmen, aber der Satz nennt nicht, dass es sich nur um den Nettozubau der solaren Strahlungsenergie handelt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Fußnote belegt den geschätzten Gesamtwert von 1.412,5 MW für solare Strahlungsenergie im November 2026."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Abbildung 1 zeigt den monatlichen solaren Nettozubau von November 2025 bis November 2026 mit Ausbaupfad."
+  },
+  "A10": {
+   "grade": "partly",
+   "reason": "Die Fußnote nennt EEG bzw. WindSeeG allgemein für alle Ausbauziele und ordnet der Solarenergie nicht das WindSeeG zu."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und passt zu den belegten Zuwächsen bei Erzeugung und fortlaufendem Zubau, ohne neue Tatsachen einzuführen."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Registrierungsfrist von einem Monat für jede EE-Anlage steht wörtlich in der Quelle."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Aussage zum fehlenden Sanktionsanfall und zur strengeren Vorgängerregelung ist belegt."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Diese Nutzungsmöglichkeit wird in der FAQ genau so aufgeführt."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Die FAQ belegt für Anlagen bis 100 kW den Verkauf an einen Direktvermarkter mit Marktprämie."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die Aussage zu gewöhnlichem und erhöhtem Fördersatz steht wörtlich in der Quelle."
+  },
+  "A17": {
+   "grade": "supported",
+   "reason": "Die Fälligkeitsvoraussetzungen für Förder- und Abschlagszahlungen sind belegt."
+  },
+  "A18": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt erkennbar aus der belegten Fälligkeitsbedingung und der Doppelverstoß-Regel."
+  }
+ }
+}

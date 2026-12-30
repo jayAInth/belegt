@@ -1,0 +1,617 @@
+{
+ "system": "graph",
+ "topic": "e-flotte",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 64062,
+  "output_tokens": 30841,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "22ae235b9655",
+  "question": "Wie entwickelt sich der Absatz von Elektroautos an gewerbliche Halter in Deutschland im Vergleich zu privaten Käufern?",
+  "title": "Elektroautos im November 2026: Private Halter treiben die BEV-Nachfrage, gewerbliche Halter liegen deutlich zurück",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Privat gegenüber gewerblich",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Im November 2026 lag der BEV-Anteil bei privaten Pkw-Neuzulassungen mit 52,2 Prozent deutlich über dem Wert von 28,3 Prozent bei gewerblichen Haltern.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV)",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Plug-in-Hybride kamen im November 2026 bei gewerblichen Haltern auf 14,8 Prozent, bei privaten Neuzulassungen auf 8,0 Prozent.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV) und 8,0 Prozent auf Plug-in-Hybride.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Bei gewerblichen Halterinnen und Haltern lag der BEV-Anteil im November 2026 bei 28,3 Prozent.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Mengen und Gesamtmarkt",
+    "sentences": [
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Im November 2026 wurden 99.389 Elektro-Pkw (BEV) neu zugelassen, 78,3 Prozent mehr als im Vorjahr; ihr Anteil an allen Neuzulassungen betrug 38,0 Prozent. Die Zahl umfasst alle Halter.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "99.389 Einheiten um 78,3 Prozent zu. Ihr Anteil betrug 38,0 Prozent gefolgt von",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Elektro (BEV) | 99.389 | 38,0 | +78,3 | Tesla Model Y | 4.583 | 4,6",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "| Elektro (BEV) | 99.389 | 38,0 | +78,3 |",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Die privaten Pkw-Neuzulassungen stiegen im November 2026 um 23,5 Prozent, ihr Anteil am Neuzulassungsmarkt betrug 40,5 Prozent.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Die Anzahl der privaten Neuzulassungen stieg um 23,5 Prozent,",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "ihr Anteil betrug 40,5 Prozent, gewerbliche Neuzulassungen nahmen um",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Gewerbliche Neuzulassungen von Pkw sanken im November 2026 um 5,6 Prozent.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "ihr Anteil betrug 40,5 Prozent, gewerbliche Neuzulassungen nahmen um",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "gewerbliche Neuzulassungen nahmen um -5,6 Prozent ab.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Der Gesamtmarkt der Pkw-Neuzulassungen wuchs im November 2026 um 4,4 Prozent auf 261.709 Fahrzeuge.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "261.709 Personenkraftwagen (Pkw) wurden im November 2026 neu zugelassen und damit 4,4 Prozent mehr als im Vorjahresmonat.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Elektroantriebe zusammen (BEV, Plug-in-Hybrid, Brennstoffzelle) erreichten im November 2026 einen Anteil von 50,0 Prozent und wuchsen um 48,5 Prozent.",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "| Elektro-Antrieb zusammen | 130.968 | 50,0 | +48,5 |",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Langfristiger Kontext",
+    "sentences": [
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Der Anteil von Fahrzeugen mit Elektroantrieb steigt seit zehn Jahren. Diese Aussage bezieht sich auf alle Elektroantriebe.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Der Anteil von Fahrzeugen mit Elektroantrieb steigt seit zehn Jahren.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Folgerungen für Vertrieb und Marketing",
+    "sentences": [
+     {
+      "id": "A11",
+      "kind": "assessment",
+      "text": "Private Halter sind im November 2026 der stärkere BEV-Markt, während gewerbliche Halter beim Anteil deutlich hinterherliegen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV)",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "assessment",
+      "text": "Vertrieb an gewerbliche Flotten sollte BEV-Angebote gezielt begründen, statt mit allgemeiner Elektro-Nachfrage zu rechnen, weil diese im gewerblichen Segment deutlich schwächer ausfällt.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "gewerbliche Neuzulassungen nahmen um -5,6 Prozent ab.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "assessment",
+      "text": "Marketing sollte Zielgruppen für gewerbliche und private Halter getrennt planen, da sich ihre BEV-Anteile deutlich unterscheiden.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent und von Plug-in-Hybriden bei 14,8 Prozent.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bei gewerblichen Halterinnen und Haltern lagen die Anteile von Pkw mit reinem Elektroantrieb (BEV) bei 28,3 Prozent",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Im November 2026 entfielen bei privaten Pkw-Neuzulassungen 52,2 Prozent auf Pkw mit reinem Elektroantrieb (BEV)",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.kba.de/DE/Statistik/Elektromobilitaet/elektromobilitaet_node.html",
+    "title": "Elektromobilität",
+    "publisher": "KBAWEB",
+    "fetched_at": "2026-12-30T16:18:11+00:00",
+    "snapshot": "8d02fae122adf9fa"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2026/pm_48_2026_fahrzeugzulassungen_11_2026.pdf?__blob=publicationFile&v=8",
+    "title": "www.kba.de",
+    "publisher": "www.kba.de",
+    "fetched_at": "2026-12-30T16:28:29+00:00",
+    "snapshot": "e52edd0b3a607800"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Nr1Segmente/2026/pm49_2026_nr1_seg_11_26_komplett.html",
+    "title": "Pressemitteilungen - Die Nummer 1 der Segmente und die Nummer 1 der alternativen Antriebsarten im November 2026",
+    "publisher": "KBAWEB",
+    "fetched_at": "2026-12-30T16:17:41+00:00",
+    "snapshot": "3a4b548263ae4341"
+   }
+  ],
+  "removed": [
+   {
+    "id": "A5",
+    "kind": "fact",
+    "text": "Die BEV-Zahl von 99.389 Neuzulassungen im November 2026 umfasst alle Halter, nicht nur gewerbliche.",
+    "citations": [
+     {
+      "source": "S2",
+      "quote": "99.389 Einheiten um 78,3 Prozent zu. Ihr Anteil betrug 38,0 Prozent gefolgt von",
+      "found": true
+     }
+    ],
+    "problems": [
+     "reviewer: Die Zitate nennen 99.389 BEV-Neuzulassungen im November 2026 und den Anteil von 38,0 Prozent. Dass die Zahl 'alle Halter' umfasst, steht nicht im Text. Die Quelle trifft dazu keine Aussage zum Halterkreis, der Satz ist eine Schlussfolgerung aus dem Fehlen einer Einschränkung."
+    ]
+   }
+  ],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1448,
+   "output_tokens": 557,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Wie hat sich die Zahl der neu zugelassenen batterieelektrischen Pkw (BEV) bei gewerblichen Haltern (Firmenwagen, Leasing, Flotten) in Deutschland in den letzten Jahren entwickelt, und wie hoch ist ihr Anteil an den Gewerbezulassungen insgesamt?",
+     "Wie hat sich die Zahl der neu zugelassenen Elektroautos an private Halter in Deutschland entwickelt, und welchen Anteil haben Privatkäufer an den BEV-Neuzulassungen insgesamt?",
+     "Welche Faktoren (z. B. Förderprogramme, Dienstwagenbesteuerung, Leasingangebote, Ladeinfrastruktur, Preisentwicklung) treiben den Absatz bei gewerblichen Haltern im Vergleich zu Privatkäufern, und wie wirkt sich das auf den Gesamtmarkt aus?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Elektromobilität",
+   "data": {
+    "url": "https://www.kba.de/DE/Statistik/Elektromobilitaet/elektromobilitaet_node.html",
+    "characters": 11077
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: www.kba.de",
+   "data": {
+    "url": "https://www.kba.de/SharedDocs/Downloads/DE/Pressemitteilungen/2026/pm_48_2026_fahrzeugzulassungen_11_2026.pdf?__blob=publicationFile&v=8",
+    "characters": 9417
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Pressemitteilungen - Die Nummer 1 der Segmente und die Nummer 1 der alternativen Antriebsarten im November 2026",
+   "data": {
+    "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Nr1Segmente/2026/pm49_2026_nr1_seg_11_26_komplett.html",
+    "characters": 4304
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9643,
+   "output_tokens": 3405,
+   "model_calls": 1
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "4 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie hat sich die Zahl der neu zugelassenen batterieelektrischen Pkw (BEV) bei gewerblichen Haltern (Firmenwagen, Leasing, Flotten) in Deutschland in den letzten Jahren entwickelt, und wie hoch ist ihr Anteil an den Gewerbezulassungen insgesamt?",
+    "confirmed": 4,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9662,
+   "output_tokens": 5059,
+   "model_calls": 1
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "5 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie hat sich die Zahl der neu zugelassenen Elektroautos an private Halter in Deutschland entwickelt, und welchen Anteil haben Privatkäufer an den BEV-Neuzulassungen insgesamt?",
+    "confirmed": 5,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 9807,
+   "output_tokens": 4376,
+   "model_calls": 1
+  },
+  {
+   "seq": 11,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche Faktoren (z. B. Förderprogramme, Dienstwagenbesteuerung, Leasingangebote, Ladeinfrastruktur, Preisentwicklung) treiben den Absatz bei gewerblichen Haltern im Vergleich zu Privatkäufern, und wie wirkt sich das auf den Gesamtmarkt aus?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 3954,
+   "output_tokens": 4972,
+   "model_calls": 1
+  },
+  {
+   "seq": 13,
+   "agent": "writer",
+   "step": "write",
+   "summary": "13 sentences from 13 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 19002,
+   "output_tokens": 7906,
+   "model_calls": 1
+  },
+  {
+   "seq": 15,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "9 sentences passed, 4 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 4,
+    "failed": [
+     {
+      "text": "Für gewerbliche Halter liegen nur Werte für den November 2026 vor, eine zeitliche Entwicklung ihrer BEV-Anteile lässt sich aus den Belegen nicht ablesen.",
+      "problems": [
+       "reviewer: Die Zitate zeigen nur Novemberwerte für gewerbliche Halter. Die Aussage, dass es überhaupt keine anderen Werte gibt, wird von den Zitaten nicht getragen; die Umgebung kündigt zudem monatliche Entwicklungen an, die im Ausschnitt nicht vollständig sichtbar sind."
+      ]
+     },
+     {
+      "text": "Die Quelle nennt keine Aufteilung dieser BEV-Zahl nach privaten und gewerblichen Haltern.",
+      "problems": [
+       "reviewer: Die Zitate zeigen nur die BEV-Zeile der Pressetabelle ohne Halteraufteilung. Die Aussage, dass die Quelle insgesamt keine Aufteilung nennt, ist eine Abwesenheitsbehauptung, die durch die Ausschnitte nicht belegt ist; die Elektromobilität-Seite nennt gruppenbezogene Anteile."
+      ]
+     },
+     {
+      "text": "Der Anteil von Fahrzeugen mit Elektroantrieb steigt seit zehn Jahren; diese Aussage gilt für alle Elektroantriebe und nicht gesondert für gewerbliche BEV-Zulassungen.",
+      "problems": [
+       "reviewer: Der erste Teil wird von Zitat 1 gedeckt. Die Aussage, dass dies nicht gesondert für gewerbliche BEV-Zulassungen gilt, steht nicht in den Zitaten und ist eine Abwesenheitsbehauptung."
+      ]
+     },
+     {
+      "text": "Marketing sollte die fehlende Aufteilung der BEV-Zahlen einplanen und Zielgruppen-Annahmen mit einer eigenen Datenbasis prüfen, bevor Budgets festgelegt werden.",
+      "problems": [
+       "reviewer: Als Empfehlung erkennbar, aber die Prämisse „fehlende Aufteilung der BEV-Zahlen“ ist eine Abwesenheitsbehauptung, die aus den Zitaten nicht belegt ist (siehe A5). Die Einschätzung ruht damit auf einer nicht gedeckten Tatsache."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 4606,
+   "output_tokens": 1218,
+   "model_calls": 1
+  },
+  {
+   "seq": 17,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "4 of 4 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5940,
+   "output_tokens": 3348,
+   "model_calls": 1
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "12 sentences passed, 1 failed",
+   "data": {
+    "failed_code_checks": 0,
+    "failed_review": 1,
+    "failed": [
+     {
+      "text": "Die BEV-Zahl von 99.389 Neuzulassungen im November 2026 umfasst alle Halter, nicht nur gewerbliche.",
+      "problems": [
+       "reviewer: Die Zitate nennen 99.389 BEV-Neuzulassungen im November 2026 und den Anteil von 38,0 Prozent. Dass die Zahl 'alle Halter' umfasst, steht nicht im Text. Die Quelle trifft dazu keine Aussage zum Halterkreis, der Satz ist eine Schlussfolgerung aus dem Fehlen einer Einschränkung."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 1, facts left: 9",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 22,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 12 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

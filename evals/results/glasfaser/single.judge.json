@@ -1,0 +1,79 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "059ad48c65fad37a8042fb19ce101714d1de3c8ed73fb5348fdb1c52194023e2",
+ "usage": {
+  "input_tokens": 26192,
+  "output_tokens": 1911
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Der Zuwachs von 1,8 Mio. Haushalten pro Halbjahr ist wörtlich belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die Werte und Kategorien sind wörtlich belegt."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Angabe steht wörtlich im Ausschnitt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Seite nennt genau dieses Buchungsverhalten bei nutzbarer Glasfaser und fehlende Informationen als Teilursache."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die mit „vermutlich“ gekennzeichnete Folgerung passt zu den unversorgten Haushalten je Gemeindetyp und zur Aussage über die Förderung im ländlichen Raum."
+  },
+  "A15": {
+   "grade": "supported",
+   "reason": "Die Einschätzung folgt erkennbar aus der geringen Abdeckung der Incumbents und der belegten Fragmentierung, ohne neue Tatsachen einzuführen."
+  },
+  "A16": {
+   "grade": "supported",
+   "reason": "Die mit „dürften“ gekennzeichnete Folgerung passt zur Nichtbuchung wegen teils fehlender Informationen und zur neutralen Aufklärung."
+  },
+  "A17": {
+   "grade": "partly",
+   "reason": "Die Quelle spricht von ineffizienten Marktergebnissen und davon, dass die Bundesnetzagentur aktuell keine Grundlage für stärkere Markteingriffe sieht, was nicht dasselbe ist wie generell nicht vorgesehene staatliche Eingriffe."
+  }
+ }
+}

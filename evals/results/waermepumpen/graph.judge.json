@@ -1,0 +1,67 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "7c42bded0b5c8ea407c9856c262558f546b7fd93056cf788d40926899a523545",
+ "usage": {
+  "input_tokens": 28053,
+  "output_tokens": 1663
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "Anteil, Bezugsgröße und Jahr stehen so in der Quelle, und die Einordnung als dominierende Technik folgt daraus."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "Die 83,0 % der 2025 genehmigten Wohngebäude mit Wärmepumpe als Hauptheizung sind wörtlich belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "69,4 % der knapp 76 100 im Jahr 2024 fertiggestellten Wohngebäude sind belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "31,4 %, 105 600 Gebäude und die mehr als Verdopplung binnen zehn Jahren stehen in der Quelle."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die erkennbare Folgerung und Empfehlung passt zu den hohen Anteilen bei Fertigstellungen und Genehmigungen und fügt keine unbelegte Tatsache hinzu."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "Beide Anteile für Ein- und Zweifamilienhäuser 2025 sind wörtlich belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Der Anteil von 52,7 % bei Neubauten mit drei oder mehr Wohnungen und der deutlich seltenere Einsatz sind belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "74,1 % und 45,9 % für 2024 stehen so in der Quelle."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Die als Folgerung erkennbare Einschätzung stützt sich auf den deutlich niedrigeren Anteil im Mehrfamilienbau und schiebt keine neue Tatsache unter."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Fernwärme als drittwichtigste Hauptenergiequelle mit 8,3 % ist wörtlich belegt."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Erdgas als zweitwichtigste Hauptenergiequelle mit 10,5 % der fertiggestellten Wohngebäude 2025 ist belegt."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Empfehlung folgt nachvollziehbar aus dem niedrigeren Wärmepumpen-Anteil, neben dem andere Heizquellen existieren."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Verteuerung der Fernwärme um 78,7 % von 2020 bis 2025 ist belegt."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die als Einschätzung erkennbare Folgerung passt zum belegten Preisanstieg der Fernwärme und enthält keine unbelegte Tatsache."
+  }
+ }
+}

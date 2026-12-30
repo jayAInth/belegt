@@ -1,0 +1,67 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "date": "2026-12-30",
+ "report_sha256": "7ef5eeb08a4ab5809ece28818226c4f3c20e61e794d28b29d3ff1b841f993ae2",
+ "usage": {
+  "input_tokens": 26121,
+  "output_tokens": 1381
+ },
+ "grades": {
+  "A1": {
+   "grade": "supported",
+   "reason": "19 452 Fälle und +7,3 % für das 1. bis 3. Quartal 2026 stehen so auf der Seite."
+  },
+  "A2": {
+   "grade": "supported",
+   "reason": "2 200 Fälle und +13,4 % zum Vorjahresmonat sind wörtlich belegt."
+  },
+  "A3": {
+   "grade": "supported",
+   "reason": "Fallzahl, Veränderungsrate und der Vergleich mit 13 253 Fällen im 1. Halbjahr 2013 sind belegt."
+  },
+  "A4": {
+   "grade": "supported",
+   "reason": "Beide Forderungssummen und Zeiträume stimmen mit der Seite überein."
+  },
+  "A5": {
+   "grade": "supported",
+   "reason": "Die Begründung von Destatis wird korrekt wiedergegeben."
+  },
+  "A6": {
+   "grade": "supported",
+   "reason": "54,9 Insolvenzen je 10 000 Unternehmen für die ersten drei Quartale 2026 sind belegt."
+  },
+  "A7": {
+   "grade": "supported",
+   "reason": "Rangfolge und alle drei Werte sind belegt."
+  },
+  "A8": {
+   "grade": "supported",
+   "reason": "Die Halbjahreswerte 71,6, 59,6 und 53,4 und die gleiche Rangfolge sind belegt."
+  },
+  "A9": {
+   "grade": "supported",
+   "reason": "Der methodische Hinweis besagt genau dies; die ausgelassenen »anderen Gründe« sind durch das »nur« mit abgedeckt."
+  },
+  "A10": {
+   "grade": "supported",
+   "reason": "Die Einschätzung ist als Folgerung erkennbar und passt dazu, dass die Sektorwerte Fälle je 10 000 Unternehmen angeben."
+  },
+  "A11": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als solche erkennbar, und die drei Branchen lagen in beiden Zeiträumen tatsächlich vorne."
+  },
+  "A12": {
+   "grade": "supported",
+   "reason": "Die Erfassung nach der ersten Gerichtsentscheidung und der Verzug von annähernd drei Monaten sind wörtlich belegt."
+  },
+  "A13": {
+   "grade": "supported",
+   "reason": "Die Empfehlung ist als Folgerung erkennbar und stützt sich auf den belegten Zeitverzug der Statistik, ohne neue Tatsachen zu behaupten."
+  },
+  "A14": {
+   "grade": "supported",
+   "reason": "Die vorsichtig formulierte Folgerung passt zur Erklärung, dass der Forderungsrückgang auf weniger wirtschaftlich bedeutende Insolvenzfälle zurückgeht."
+  }
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "system": "single",
+ "topic": "ki-nutzung",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 5890,
+  "output_tokens": 19438,
+  "model_calls": 1
+ },
+ "report": {
+  "run_id": "8ac77521a14a",
+  "question": "Wie verbreitet ist künstliche Intelligenz in deutschen Unternehmen, wofür wird sie genutzt, und was hält Unternehmen davon ab?",
+  "title": "KI in deutschen Unternehmen 2026: Verbreitung, Einsatzfelder und Hemmnisse",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:30+00:00",
+  "sections": [
+   {
+    "heading": "Verbreitung",
+    "sentences": [
+     {
+      "id": "A1",
+      "kind": "fact",
+      "text": "Im Jahr 2026 nutzen mehr als jedes dritte Unternehmen (37 %) in Deutschland mit mindestens 10 Beschäftigten Technologien der künstlichen Intelligenz.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Mehr als jedes dritte Unternehmen (37 %) in Deutschland mit mindestens 10 Beschäftigten nutzt im Jahr 2026 Technologien der künstlichen Intelligenz (KI).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "Innerhalb eines Jahres ist die Nutzung von KI um 11 Prozentpunkte gestiegen; 2025 nutzte etwa jedes vierte Unternehmen (26 %) KI.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Innerhalb eines Jahres ist die Nutzung von künstlicher Intelligenz (KI) um 11 Prozentpunkte gestiegen.",
+        "found": false
+       },
+       {
+        "source": "S1",
+        "quote": "2025 nutzte etwa jedes vierte Unternehmen (26 %) KI.",
+        "found": true
+       }
+      ],
+      "problems": [
+       "quote not found on S1",
+       "number 11 is not in the cited quote"
+      ]
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Große Unternehmen ab 250 Beschäftigten setzen KI deutlich häufiger ein als kleine und mittlere Unternehmen: 73 % der Großunternehmen nutzen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Große Unternehmen ab 250 Beschäftigten setzen deutlich häufiger KI-Technologien ein als kleine und mittlere Unternehmen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "So nutzen 73 % der Großunternehmen KI, aber nur 49 % der mittleren Unternehmen mit 50 bis 249 Beschäftigten und 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "In allen Größenklassen wird KI im Vergleich zum Vorjahr häufiger genutzt (Großunternehmen: +16 Prozentpunkte, mittlere Unternehmen: +13 Prozentpunkte, kleine Unternehmen: +10 Prozentpunkte).",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "In allen Größenklassen wird KI im Vergleich zum Vorjahr häufiger genutzt (Großunternehmen: +16 Prozentpunkte, mittlere Unternehmen: +13 Prozentpunkte, kleine Unternehmen: +10 Prozentpunkte).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "assessment",
+      "text": "Weil die Nutzung in allen Größenklassen steigt und kleinere Unternehmen am seltensten KI einsetzen, sollten Anbieter Angebote für diese Zielgruppe gezielt entwickeln.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Große Unternehmen ab 250 Beschäftigten setzen deutlich häufiger KI-Technologien ein als kleine und mittlere Unternehmen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "In allen Größenklassen wird KI im Vergleich zum Vorjahr häufiger genutzt (Großunternehmen: +16 Prozentpunkte, mittlere Unternehmen: +13 Prozentpunkte, kleine Unternehmen: +10 Prozentpunkte).",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Einsatzfelder",
+    "sentences": [
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unternehmen, die KI einsetzen, nutzen am häufigsten Technologien zur Erzeugung von Bildern, Videos, Ton und Audio (59 %), Technologien zur Analyse von Schriftsprache (54 %) und Technologien zur Spracherkennung (45 %).",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Diese Technologien werden vorrangig für Marketing oder Vertrieb (35 %), zur Organisation von Unternehmensverwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %) genutzt.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Diese Technologien werden vorrangig für Marketing oder Vertrieb (35 %), zur Organisation von Unternehmensverwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %) genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "assessment",
+      "text": "Marketing und Vertrieb sind das vorrangige Einsatzfeld; Anbieter von B2B-Lösungen sollten Nutzenargumente und Ansprache deshalb zuerst auf diese Funktionen ausrichten.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Diese Technologien werden vorrangig für Marketing oder Vertrieb (35 %), zur Organisation von Unternehmensverwaltungsprozessen oder das Management (31 %) sowie für Buchführung, Controlling oder Finanzverwaltung (28 %) genutzt.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Hemmnisse",
+    "sentences": [
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Von den Unternehmen, die bisher keine KI-Technologien nutzen, haben 18 % deren Einsatz bereits in Betracht gezogen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Von den Unternehmen, die bisher keine KI-Technologien nutzen, haben 18 % deren Einsatz bereits in Betracht gezogen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "Unternehmen, die den Einsatz erwogen haben, aber bisher nicht nutzen, nennen als häufigste Gründe fehlendes Wissen (65 %), Bedenken hinsichtlich der Wahrung des Datenschutzes und der Privatsphäre (61 %) sowie Unklarheit über die rechtlichen Folgen (60 %).",
+      "citations": [
+       {
+        "source": "S3",
+        "quote": "Anteil in % an allen Unternehmen die Nutzung der Technologien der künstlichen Intelligenz in Betracht gezogen haben, bisher aber nicht nutzen",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Nach den Gründen für den Nichtgebrauch gefragt, nannten diese Unternehmen: Fehlendes Wissen (65 %), Bedenken hinsichtlich der Wahrung des Datenschutzes und der Privatsphäre (61 %), Unklarheit über die rechtlichen Folgen (60 %)",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "Weitere genannte Gründe sind Inkompatibilität mit vorhandenem Bestand an Geräten, Software und Systemen (47 %), Schwierigkeiten mit der Verfügbarkeit oder Qualität der Daten (41 %), zu hohe Kosten (36 %) und ethische Überlegungen (27 %).",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Unklarheit über die rechtlichen Folgen (60 %), Inkompatibilität mit vorhandenem Bestand an Geräten, Software und Systemen (47 %)",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Schwierigkeiten mit der Verfügbarkeit oder Qualität der Daten (41 %), zu hohe Kosten (36 %) und ethische Überlegungen (27 %)",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Von den Unternehmen, die den Einsatz erwogen haben, aber nicht nutzen, halten 18 % KI für nicht sinnvoll.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "18 % dieser Unternehmen schätzen den Einsatz von künstlicher Intelligenz in ihrem Unternehmen als nicht sinnvoll ein.",
+        "found": true
+       },
+       {
+        "source": "S3",
+        "quote": "Anteil in % an allen Unternehmen die Nutzung der Technologien der künstlichen Intelligenz in Betracht gezogen haben, bisher aber nicht nutzen",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "assessment",
+      "text": "Fehlendes Wissen sowie Unsicherheit bei Datenschutz und Rechtsfragen sind die zentralen Hürden; Anbieter sollten deshalb Aufklärung und rechtliche Klarheit früh im Vertriebsprozess verankern.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Nach den Gründen für den Nichtgebrauch gefragt, nannten diese Unternehmen: Fehlendes Wissen (65 %), Bedenken hinsichtlich der Wahrung des Datenschutzes und der Privatsphäre (61 %), Unklarheit über die rechtlichen Folgen (60 %)",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+    "title": "Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:14:51+00:00",
+    "snapshot": "2189dee2cd24e7bf"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html",
+    "title": "Unternehmen mit Nutzung von Technologien der künstlichen Intelligenz nach Beschäftigtengrößenklassen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:18:09+00:00",
+    "snapshot": "2391131bc142fda4"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-gegen-nutzung-kuenstliche-intelligenz.html",
+    "title": "Gründe gegen die Nutzung von Technologien der künstlichen Intelligenz nach Beschäftigtengrößenklassen",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:16:52+00:00",
+    "snapshot": "c63035743e7cb330"
+   }
+  ],
+  "removed": [],
+  "approval": null
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 2,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Unternehmen mit Nutzung von Technologien der künstlichen Intelligenz nach Beschäftigtengrößenklassen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "agent",
+   "step": "open_page",
+   "summary": "opened: Gründe gegen die Nutzung von Technologien der künstlichen Intelligenz nach Beschäftigtengrößenklassen",
+   "data": {
+    "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-gegen-nutzung-kuenstliche-intelligenz.html"
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "agent",
+   "step": "report",
+   "summary": "model call: DirectReport",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5890,
+   "output_tokens": 19438,
+   "model_calls": 1
+  },
+  {
+   "seq": 5,
+   "agent": "agent",
+   "step": "report",
+   "summary": "13 sentences written",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

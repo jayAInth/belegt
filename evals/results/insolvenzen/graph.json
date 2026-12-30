@@ -1,0 +1,676 @@
+{
+ "system": "graph",
+ "topic": "insolvenzen",
+ "run_date": "2026-12-30",
+ "usage": {
+  "input_tokens": 58906,
+  "output_tokens": 35300,
+  "model_calls": 8
+ },
+ "report": {
+  "run_id": "dd1281c10daf",
+  "question": "Wie entwickeln sich Unternehmensinsolvenzen in Deutschland 2026, und in welchen Branchen ist das Ausfallrisiko für Lieferanten am höchsten?",
+  "title": "Unternehmensinsolvenzen in Deutschland 2026: Entwicklung und Branchenrisiko für Lieferanten",
+  "mode": "live",
+  "model": "claude-haiku-5-5",
+  "created_at": "2026-12-30T16:57:31+00:00",
+  "sections": [
+   {
+    "heading": "Entwicklung 2026",
+    "sentences": [
+     {
+      "id": "A2",
+      "kind": "fact",
+      "text": "In den ersten drei Quartalen 2026 wurden 19 452 Unternehmensinsolvenzen beantragt, 7,3 % mehr als im Vorjahreszeitraum.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "In den ersten drei Quartalen des Jahres 2026 wurden 19 452 beantragte Unternehmensinsolvenzen registriert. Das waren 7,3 % mehr als im Vorjahreszeitraum.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A3",
+      "kind": "fact",
+      "text": "Von Januar bis Juni 2026 wurden 12 812 Unternehmensinsolvenzen beantragt, 6,7 % mehr als im Vorjahreszeitraum.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Von Januar bis Juni 2026 wurden 12 812 beantragte Unternehmensinsolvenzen registriert. Das waren 6,7 % mehr als im Vorjahreszeitraum.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A4",
+      "kind": "fact",
+      "text": "Eine höhere Zahl von Unternehmensinsolvenzen im 1. Halbjahr gab es zuletzt im 1. Halbjahr 2013 mit 13 253 Fällen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Eine höhere Zahl von Unternehmensinsolvenzen gab es zuletzt mit 13 253 Fällen im 1. Halbjahr 2013.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A5",
+      "kind": "fact",
+      "text": "Im Juni 2026 wurden 2 266 Unternehmensinsolvenzen beantragt, 15,8 % mehr als im Vorjahresmonat.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Im Juni 2026 haben die deutschen Amtsgerichte 2 266 beantragte Unternehmensinsolvenzen registriert. Wie das Statistische Bundesamt (Destatis) mitteilt, waren das 15,8 % mehr als im Vorjahresmonat.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A6",
+      "kind": "fact",
+      "text": "Im September 2026 wurden 2 200 beantragte Unternehmensinsolvenzen registriert, 13,4 % mehr als im Vorjahresmonat.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Im September 2026 haben die deutschen Amtsgerichte 2 200 beantragte Unternehmensinsolvenzen registriert. Wie das Statistische Bundesamt (Destatis) mitteilt, waren das 13,4 % mehr als im Vorjahresmonat.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A7",
+      "kind": "fact",
+      "text": "Die Forderungen der Gläubiger sanken in den ersten drei Quartalen 2026 auf rund 29,8 Mrd. Euro, nach rund 40,1 Mrd. Euro im Vorjahreszeitraum.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Die Forderungen der Gläubiger aus den für diesen Zeitraum gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro. In den ersten drei Quartalen 2025 hatten die Forderungen bei rund 40,1 Milliarden Euro gelegen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A8",
+      "kind": "fact",
+      "text": "Dass die Forderungen der Gläubiger trotz steigender Fallzahl auf rund 29,8 Mrd. Euro sanken (Vorjahreszeitraum rund 40,1 Mrd. Euro), führt Destatis darauf zurück, dass in den ersten drei Quartalen 2025 mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragt hatten als 2026.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Die Forderungen der Gläubiger aus den für diesen Zeitraum gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro. In den ersten drei Quartalen 2025 hatten die Forderungen bei rund 40,1 Milliarden Euro gelegen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Dieser Rückgang der Forderungen trotz steigender Zahl der Unternehmensinsolvenzen ist darauf zurückzuführen, dass in den ersten drei Quartalen 2025 mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragt hatten als 2026.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A9",
+      "kind": "fact",
+      "text": "Die amtliche Statistik erfasst Anträge erst nach der ersten Entscheidung des Insolvenzgerichts; der tatsächliche Antragszeitpunkt liegt oft annähernd drei Monate früher.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei den Ergebnissen ist zu berücksichtigen, dass die Anträge erst nach der ersten Entscheidung des Insolvenzgerichts in die Statistik einfließen. Der tatsächliche Zeitpunkt des Insolvenzantrags liegt in vielen Fällen annähernd drei Monate davor.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Branchen mit höchster Insolvenzhäufigkeit",
+    "sentences": [
+     {
+      "id": "A10",
+      "kind": "fact",
+      "text": "In den ersten drei Quartalen 2026 hatte der Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen die höchste Insolvenzhäufigkeit.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bezogen auf 10 000 Unternehmen gab es in den ersten drei Quartalen 2026 insgesamt 54,9 Unternehmensinsolvenzen. Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A11",
+      "kind": "fact",
+      "text": "Danach folgten in den ersten drei Quartalen 2026 das Gastgewerbe mit 89,3 Fällen und das Baugewerbe mit 80,9 Insolvenzen.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Danach folgte das Gastgewerbe mit 89,3 Fällen und das Baugewerbe mit 80,9 Insolvenzen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bezogen auf 10 000 Unternehmen gab es in den ersten drei Quartalen 2026 insgesamt 54,9 Unternehmensinsolvenzen. Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A12",
+      "kind": "fact",
+      "text": "Bezogen auf 10 000 Unternehmen gab es in den ersten drei Quartalen 2026 insgesamt 54,9 Unternehmensinsolvenzen über alle Wirtschaftszweige.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bezogen auf 10 000 Unternehmen gab es in den ersten drei Quartalen 2026 insgesamt 54,9 Unternehmensinsolvenzen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A13",
+      "kind": "fact",
+      "text": "Im 1. Halbjahr 2026 hatte der Wirtschaftsabschnitt Verkehr und Lagerei mit 71,6 Fällen je 10 000 Unternehmen die höchste Insolvenzhäufigkeit; danach folgten das Gastgewerbe mit 59,6 Fällen und das Baugewerbe mit 53,4 Insolvenzen.",
+      "citations": [
+       {
+        "source": "S2",
+        "quote": "Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 71,6 Fällen je 10 000 Unternehmen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Danach folgte das Gastgewerbe mit 59,6 Fällen und das Baugewerbe mit 53,4 Insolvenzen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Bezogen auf 10 000 Unternehmen gab es im 1. Halbjahr 2026 insgesamt 36,2 Unternehmensinsolvenzen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   },
+   {
+    "heading": "Folgerungen für das Lieferantenrisiko",
+    "sentences": [
+     {
+      "id": "A15",
+      "kind": "assessment",
+      "text": "Für das Lieferantenmanagement sollten Verkehr und Lagerei, Gastgewerbe und Baugewerbe vorrangig überwacht werden, weil dort die Insolvenzhäufigkeit in beiden Betrachtungszeiträumen am höchsten ist.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Danach folgte das Gastgewerbe mit 89,3 Fällen und das Baugewerbe mit 80,9 Insolvenzen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 71,6 Fällen je 10 000 Unternehmen.",
+        "found": true
+       },
+       {
+        "source": "S2",
+        "quote": "Danach folgte das Gastgewerbe mit 59,6 Fällen und das Baugewerbe mit 53,4 Insolvenzen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Bezogen auf 10 000 Unternehmen gab es in den ersten drei Quartalen 2026 insgesamt 54,9 Unternehmensinsolvenzen. Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A16",
+      "kind": "assessment",
+      "text": "Da die Statistik Anträge erst verzögert erfasst und frühe Warnsignale für Lieferanten fehlen, sollten Einkauf und Vertrieb eigene Frühindikatoren wie Zahlungsverhalten und Bonitätsveränderungen auswerten.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Bei den Ergebnissen ist zu berücksichtigen, dass die Anträge erst nach der ersten Entscheidung des Insolvenzgerichts in die Statistik einfließen. Der tatsächliche Zeitpunkt des Insolvenzantrags liegt in vielen Fällen annähernd drei Monate davor.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Der tatsächliche Zeitpunkt des Insolvenzantrags liegt in vielen Fällen annähernd drei Monate davor.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Die Insolvenzstatistik bildet nur Geschäftsaufgaben ab, die im Zuge eines Insolvenzverfahrens ablaufen, nicht jedoch solche aus anderen Gründen beziehungsweise vor Eintritt akuter Zahlungsschwierigkeiten.",
+        "found": true
+       }
+      ],
+      "problems": []
+     },
+     {
+      "id": "A17",
+      "kind": "assessment",
+      "text": "Fallzahl und Forderungsvolumen sollten getrennt gesteuert werden, denn trotz steigender Fallzahl sind die Forderungen der Gläubiger gesunken und einzelne große Insolvenzen verschieben das Volumen stark.",
+      "citations": [
+       {
+        "source": "S1",
+        "quote": "Die Forderungen der Gläubiger aus den für diesen Zeitraum gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro. In den ersten drei Quartalen 2025 hatten die Forderungen bei rund 40,1 Milliarden Euro gelegen.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Die Forderungen der Gläubiger aus den für diesen Zeitraum gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro.",
+        "found": true
+       },
+       {
+        "source": "S1",
+        "quote": "Dieser Rückgang der Forderungen trotz steigender Zahl der Unternehmensinsolvenzen ist darauf zurückzuführen, dass in den ersten drei Quartalen 2025 mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragt hatten als 2026.",
+        "found": true
+       }
+      ],
+      "problems": []
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
+    "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:37:43+00:00",
+    "snapshot": "6069aa6d105f0f48"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_325_52411.html",
+    "title": "Unternehmensinsolvenzen im Juni 2026: +15,8 % gegenüber Juni 2025",
+    "publisher": "Statistisches Bundesamt",
+    "fetched_at": "2026-12-30T16:38:14+00:00",
+    "snapshot": "7fc92bfd5a01db6c"
+   }
+  ],
+  "removed": [
+   {
+    "id": "A1",
+    "kind": "fact",
+    "text": "In den ersten drei Quartalen 2026 wurden 19 452 Unternehmensinsolvenzen beantragt, 7,3 % mehr als im Vorjahreszeitraum; die höchste Insolvenzhäufigkeit verzeichnete im Zeitraum 1. bis 3. Quartal 2026 der Wirtschaftsabschnitt Verkehr und Lagerei.",
+    "citations": [
+     {
+      "source": "S1",
+      "quote": "In den ersten drei Quartalen des Jahres 2026 wurden 19 452 beantragte Unternehmensinsolvenzen registriert. Das waren 7,3 % mehr als im Vorjahreszeitraum.",
+      "found": true
+     },
+     {
+      "source": "S1",
+      "quote": "Am höchsten war die Insolvenzhäufigkeit im Wirtschaftsabschnitt Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen.",
+      "found": true
+     }
+    ],
+    "problems": [
+     "number 1 is not in the cited quote"
+    ]
+   },
+   {
+    "id": "A14",
+    "kind": "fact",
+    "text": "Veränderungsraten je Wirtschaftszweig nennen die Quellen nicht.",
+    "citations": [
+     {
+      "source": "S1",
+      "quote": "Das waren 7,3 % mehr als im Vorjahreszeitraum.",
+      "found": true
+     }
+    ],
+    "problems": [
+     "reviewer: Der Satz ist eine Negativaussage über die gesamten Quellen. Das Zitat 1 nennt nur die Gesamtveränderung von 7,3 % und sagt nichts über fehlende Veränderungsraten je Wirtschaftszweig. Die Auszüge belegen keine Abwesenheit, und der Satz ist nicht als Einschätzung gekennzeichnet."
+    ]
+   }
+  ],
+  "approval": {
+   "approved": true,
+   "reviewer": "Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "note": "",
+   "drop": []
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "model call: Plan",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 1461,
+   "output_tokens": 548,
+   "model_calls": 1
+  },
+  {
+   "seq": 2,
+   "agent": "planner",
+   "step": "plan",
+   "summary": "3 sub-questions",
+   "data": {
+    "questions": [
+     "Wie entwickeln sich die Unternehmensinsolvenzen in Deutschland im Jahr 2026 insgesamt (Fallzahlen, Veränderung zum Vorjahr, Prognosen)?",
+     "In welchen Branchen in Deutschland steigt das Insolvenzrisiko 2026 am stärksten (Branchenvergleich, Anteil und Veränderung der Insolvenzen je Wirtschaftszweig)?",
+     "Welche Kennzahlen und Frühindikatoren (z. B. Zahlungsausfälle, Creditreform- oder Crif-Ausfallquoten, Lieferantenkredit-Risiko) eignen sich, um das Ausfallrisiko für Lieferanten je Branche in Deutschland 2026 zu bewerten?"
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 3,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
+    "characters": 3278
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 4,
+   "agent": "reader",
+   "step": "open_page",
+   "summary": "opened: Unternehmensinsolvenzen im Juni 2026: +15,8 % gegenüber Juni 2025",
+   "data": {
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_325_52411.html",
+    "characters": 3312
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 5,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5437,
+   "output_tokens": 4069,
+   "model_calls": 1
+  },
+  {
+   "seq": 6,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Wie entwickeln sich die Unternehmensinsolvenzen in Deutschland im Jahr 2026 insgesamt (Fallzahlen, Veränderung zum Vorjahr, Prognosen)?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 7,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5441,
+   "output_tokens": 3469,
+   "model_calls": 1
+  },
+  {
+   "seq": 8,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "In welchen Branchen in Deutschland steigt das Insolvenzrisiko 2026 am stärksten (Branchenvergleich, Anteil und Veränderung der Insolvenzen je Wirtschaftszweig)?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 9,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "model call: Findings",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5479,
+   "output_tokens": 3863,
+   "model_calls": 1
+  },
+  {
+   "seq": 10,
+   "agent": "researcher",
+   "step": "extract",
+   "summary": "7 quotes confirmed on the page, 0 rejected",
+   "data": {
+    "sub_question": "Welche Kennzahlen und Frühindikatoren (z. B. Zahlungsausfälle, Creditreform- oder Crif-Ausfallquoten, Lieferantenkredit-Risiko) eignen sich, um das Ausfallrisiko für Lieferanten je Branche in Deutschland 2026 zu bewerten?",
+    "confirmed": 7,
+    "rejected": 0
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 11,
+   "agent": "writer",
+   "step": "write",
+   "summary": "model call: Draft",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 5488,
+   "output_tokens": 8571,
+   "model_calls": 1
+  },
+  {
+   "seq": 12,
+   "agent": "writer",
+   "step": "write",
+   "summary": "17 sentences from 19 pieces of evidence",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 13,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 18606,
+   "output_tokens": 6122,
+   "model_calls": 1
+  },
+  {
+   "seq": 14,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "9 sentences passed, 8 failed",
+   "data": {
+    "failed_code_checks": 5,
+    "failed_review": 3,
+    "failed": [
+     {
+      "text": "Unternehmensinsolvenzen nehmen 2026 zu, und die höchste Insolvenzhäufigkeit je 10 000 Unternehmen verzeichnet Verkehr und Lagerei.",
+      "problems": [
+       "reviewer: Die Zitate belegen einen Anstieg um 7,3 % und die Spitzenposition von Verkehr und Lagerei nur für die ersten drei Quartale 2026. Der Satz nennt dagegen das Jahr 2026 insgesamt, also einen anderen Zeitraum."
+      ]
+     },
+     {
+      "text": "Im 1. Halbjahr 2026 wurden 12 812 Unternehmensinsolvenzen beantragt, 6,7 % mehr als im Vorjahreszeitraum.",
+      "problems": [
+       "number 1 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Laut Destatis lag dieser Rückgang daran, dass 2025 mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragten.",
+      "problems": [
+       "reviewer: Die Quelle bezieht die Ursache auf die ersten drei Quartale 2025 (Zitat 2). Der Satz nennt nur ‚2025‘ und verliert damit den Zeitraum, was eine andere Aussage ergibt. Die Zuschreibung an Destatis ist dagegen korrekt."
+      ]
+     },
+     {
+      "text": "Im 1. bis 3. Quartal 2026 hatte Verkehr und Lagerei mit 108,9 Fällen je 10 000 Unternehmen die höchste Insolvenzhäufigkeit.",
+      "problems": [
+       "number 1 is not in the cited quote",
+       "number 3 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Es folgten das Gastgewerbe mit 89,3 und das Baugewerbe mit 80,9 Insolvenzen je 10 000 Unternehmen.",
+      "problems": [
+       "number 10000 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Über alle Wirtschaftszweige lag der Wert im 1. bis 3. Quartal 2026 bei 54,9 Unternehmensinsolvenzen je 10 000 Unternehmen.",
+      "problems": [
+       "number 1 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Im 1. Halbjahr 2026 stand Verkehr und Lagerei mit 71,6 Fällen je 10 000 Unternehmen ebenfalls an der Spitze, vor dem Gastgewerbe mit 59,6 und dem Baugewerbe mit 53,4.",
+      "problems": [
+       "number 1 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Veränderungsraten je Wirtschaftszweig nennen die Quellen nicht.",
+      "problems": [
+       "reviewer: Der Satz ist eine Negativaussage über fehlende Veränderungsraten je Wirtschaftszweig. Das Zitat enthält nur die Gesamtveränderung von 7,3 %. Die sichtbaren Ausschnitte zeigen nur Insolvenzhäufigkeiten je Branche, können aber das Fehlen solcher Raten nicht belegen."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 15,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "model call: Revision",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 6362,
+   "output_tokens": 5284,
+   "model_calls": 1
+  },
+  {
+   "seq": 16,
+   "agent": "writer",
+   "step": "revise",
+   "summary": "7 of 8 failed sentences rewritten",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 17,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "model call: Review",
+   "data": {
+    "model": "claude-haiku-5-5"
+   },
+   "input_tokens": 10632,
+   "output_tokens": 3374,
+   "model_calls": 1
+  },
+  {
+   "seq": 18,
+   "agent": "reviewer",
+   "step": "verify",
+   "summary": "15 sentences passed, 2 failed",
+   "data": {
+    "failed_code_checks": 1,
+    "failed_review": 1,
+    "failed": [
+     {
+      "text": "In den ersten drei Quartalen 2026 wurden 19 452 Unternehmensinsolvenzen beantragt, 7,3 % mehr als im Vorjahreszeitraum; die höchste Insolvenzhäufigkeit verzeichnete im Zeitraum 1. bis 3. Quartal 2026 der Wirtschaftsabschnitt Verkehr und Lagerei.",
+      "problems": [
+       "number 1 is not in the cited quote"
+      ]
+     },
+     {
+      "text": "Veränderungsraten je Wirtschaftszweig nennen die Quellen nicht.",
+      "problems": [
+       "reviewer: Der Satz ist eine Negativaussage über die gesamten Quellen. Das Zitat 1 nennt nur die Gesamtveränderung von 7,3 % und sagt nichts über fehlende Veränderungsraten je Wirtschaftszweig. Die Auszüge belegen keine Abwesenheit, und der Satz ist nicht als Einschätzung gekennzeichnet."
+      ]
+     }
+    ]
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 19,
+   "agent": "reviewer",
+   "step": "settle",
+   "summary": "sentences removed: 2, facts left: 12",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 20,
+   "agent": "approval",
+   "step": "approve",
+   "summary": "approved by Auswertungsskript (automatisch, keine menschliche Prüfung)",
+   "data": {
+    "dropped": []
+   },
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  },
+  {
+   "seq": 21,
+   "agent": "publisher",
+   "step": "publish",
+   "summary": "report with 15 sentences",
+   "data": {},
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "model_calls": 0
+  }
+ ]
+}

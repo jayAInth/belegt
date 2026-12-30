@@ -1,0 +1,6 @@
+{
+ "model": "claude-haiku-5-5",
+ "content": "{\"findings\":[{\"source\":\"S1\",\"claim\":\"Der Anteil der Betriebe in Musterland, die 2026 mindestens einen gemieteten Roboter einsetzten, lag bei 18,4 %. Im Jahr 2025 waren es 13,9 %, also ein Anstieg um 4,5 Prozentpunkte.\",\"quote\":\"Im Jahr 2026 setzten 18,4 % der Betriebe in Musterland mindestens einen gemieteten Roboter ein. Im Jahr 2025 waren es 13,9 %.\"},{\"source\":\"S1\",\"claim\":\"Die Nutzung unterscheidet sich stark nach Betriebsgröße: Bei Betrieben mit 250 und mehr Beschäftigten liegt der Anteil bei 41 %, bei Betrieben mit 10 bis 49 Beschäftigten bei 12 %.\",\"quote\":\"Unter den Betrieben mit 250 und mehr Beschäftigten lag der Anteil bei 41 %, unter den Betrieben mit 10 bis 49 Beschäftigten bei 12 %.\"},{\"source\":\"S1\",\"claim\":\"Die Angaben stammen aus einer Befragung von 2 400 Betrieben im April 2026. Die Quelle selbst kennzeichnet die Seite als erfunden und nur zur Vorführung gedacht.\",\"quote\":\"Die Angaben stammen aus einer erfundenen Befragung von 2 400 Betrieben im April 2026.\"}]}",
+ "input_tokens": 2737,
+ "output_tokens": 1360
+}
