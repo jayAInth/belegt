@@ -146,12 +146,12 @@ export function Checks({ lang, job, groups, total, running, look, decide }: Prop
               : t("Geprüft sind Wörter und Zahlen, nicht der Sinn. Ob ein Satz sein Zitat richtig wiedergibt, beurteilen Sie.", "Words and numbers are checked, not meaning. Whether a sentence says the same as its quote is for you to judge.")}
           </p>
           {job.released ? (
-            <button type="button" className="pill" onClick={decide.reopen}>
+            <button key="reopen" type="button" className="pill" onClick={decide.reopen}>
               <PenLine aria-hidden />
               {t("Wieder bearbeiten", "Edit again")}
             </button>
           ) : (
-            <button type="button" className="pill dark" disabled={left === 0} onClick={() => setAsking({})}>
+            <button key="release" type="button" className="pill dark" disabled={left === 0} onClick={() => setAsking({})}>
               <CircleCheck aria-hidden />
               {t("Bericht freigeben", "Release report")}
             </button>
