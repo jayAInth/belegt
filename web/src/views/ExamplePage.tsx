@@ -1,14 +1,13 @@
+import { notFound } from "next/navigation";
 import { ExampleDesk } from "@/components/ExampleDesk";
 import { examples, getRun, studies } from "@/lib/data";
 import { date } from "@/lib/format";
 import { type Lang, words } from "@/lib/lang";
 
-export const exampleIds = () => [...examples, ...studies].map(({ id }) => ({ id }));
-
 export function findExample(id: string) {
   const mine = examples.find((e) => e.id === id);
   if (mine) return { report: mine.saved.report, saved: mine.saved, topic: undefined };
-  const topic = studies.find((s) => s.id === id)!.topic;
+  const topic = studies.find((s) => s.id === id)?.topic ?? notFound();
   return { report: getRun(topic, "graph").report, saved: undefined, topic };
 }
 

@@ -1,10 +1,10 @@
 import { pageMeta } from "@/lib/meta";
-import { ExamplePage, exampleIds, findExample } from "@/views/ExamplePage";
+import { ExamplePage, findExample } from "@/views/ExamplePage";
 
 type Props = { params: Promise<{ id: string }> };
 
-export const dynamicParams = false;
-export const generateStaticParams = exampleIds;
+// Made on the first visit, then cached: AWS Amplify rejects the long routing rules that ready-made pages create.
+export const generateStaticParams = () => [];
 
 export async function generateMetadata({ params }: Props) {
   const { id } = await params;
